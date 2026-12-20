@@ -4,7 +4,7 @@
 
 **Author and owner:** Simona Vargiu (principal investigator). The research question, the B/C determinability design and the decision to build a graded v2 set are hers; she approved the outline of this specification and the constraints of this revision (§5.2, §5.3, §6) on 18 November 2026. The text and the code were drafted with AI assistance (Claude Opus 5.5) at her request, as recorded in [AI_USAGE.md](AI_USAGE.md). Every point in §8 is an open decision that belongs to her.
 
-**Licence:** original IndetBench material, © 2026 Simona Vargiu, under the [PolyForm Noncommercial License 1.0.0](../LICENSE) with the [required notice](../NOTICE). Code: [`src/indetbench/gen_v2.py`](../src/indetbench/gen_v2.py). Tests: [`tests/test_gen_v2.py`](../tests/test_gen_v2.py). Audits: [`results/v2_draft_audit_2026-11-18/`](../results/v2_draft_audit_2026-11-18/README.md).
+**Licence:** original IndetBench material, © 2026 Simona Vargiu, under the [GNU Affero General Public License v3.0 or later](../LICENSE) with the [required notice](../NOTICE). Code: [`src/indetbench/gen_v2.py`](../src/indetbench/gen_v2.py). Tests: [`tests/test_gen_v2.py`](../tests/test_gen_v2.py). Audits: [`results/v2_draft_audit_2026-11-18/`](../results/v2_draft_audit_2026-11-18/README.md).
 
 The v1 benchmark is not changed by any of this. The 800 frozen pairs, their SHA-256, the results and the archives stay as they are; v2 is a separate set. The human reviews required for the v1 alpha are not affected.
 
