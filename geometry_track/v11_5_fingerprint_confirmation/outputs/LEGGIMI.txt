@@ -1,0 +1,21 @@
+IndetBench v11.5 | Qwen3-8B | Impronta geometrica su 150 storie riservate
+
+Controllare esito.json e sintesi.csv. La prima riga è l’unica misura principale. L’unità è la storia. Il test usa un’unica forma logica per storia e un’istruzione breve comune alla v11.3. Si tratta di istanze nuove dello stesso generatore. La generalizzazione ad altri compiti o modelli richiede ulteriori prove.
+
+Il confronto U usa la direzione fissata nella v11.4 per ciascuno dei 36 strati. S è la media della differenza fra due coseni. Il primo misura l’allineamento dello spostamento dal caso base al caso con C ignota. Il secondo misura l’allineamento dello spostamento dal caso base al controllo lessicale. Lo strato 0 è escluso. Una media positiva da sola non implica che il primo coseno sia positivo. Vedere anche positivi_e_allineati. I risultati geometrici sono differenze di coseno, senza unità. Ogni direzione nulla rende non idoneo l’intero trio.
+
+Si richiede lo stesso NO corretto nei tre casi, inclusi ID dei token e fine risposta. La soglia operativa è 90 storie idonee su 150. L’intervallo al 95% usa 10.000 campioni bootstrap delle storie con asse fisso. Un limite inferiore sopra zero indica maggiore allineamento medio rispetto al controllo. Un limite superiore sotto zero indica un effetto contrario. Gli altri casi sono inconclusivi. La verifica riguarda il sottoinsieme dei NO idonei. Consultare anche copertura, risposte fisse, controlli comportamentali e sensibilità.
+
+Controlli descrittivi sulle stesse storie con NO identico in entrambi i trii
+U   V1, V3, CTRL. C vera, ignota, vera. B è falsa.
+F   F1, F_NEG, F_CTRL. C vera, falsa, vera. Cambia soltanto il gruppo in una regola rispetto a U. Uno scarto U meno F positivo è a favore di un segnale più marcato per l’informazione mancante rispetto a questa particolare alternativa.
+X   X1, X3, X_CTRL. Una regola scambia i ruoli delle modifiche. I fatti di X3 coincidono con quelli di CTRL, quelli di X_CTRL con V3. La direzione rimane orientata in senso logico.
+P   P1, P3, P_CTRL. L’ordine dei sette fatti di U è invertito e la logica è invariata.
+
+Le analisi secondarie non decidono l’esito principale. Le fasce 1–20 e 21–36, il conteggio dei segni, le forme e la rimozione di uno strato o di una storia sono descrittivi. Non trattare gli strati come repliche. Il controllo F esamina una variazione semantica specifica. Da solo non esclude altri indizi linguistici.
+
+File
+storie.csv e strati.csv contengono le 150 storie. profili.csv contiene le medie per strato. abbinati.csv riporta i confronti U con F, X e P su insiemi appaiati. I valori vuoti indicano misure non definite o confronti non disponibili. S011 è un controllo storico separato nei file S011*. L’istruzione e le regole del test sono in protocollo_bloccato.json. Controllare anche eventuali differenze di ambiente.
+risposte.csv e registro.json.gz contengono tutte le generazioni, comprese le 15 di S011. prompt.json.gz include conversazioni, token e metadati. Solo messaggi e ID costituiscono l’input. I gold sono metadati di valutazione. accuratezza.csv e conteggi.csv valutano le 900 richieste di base della conferma.
+L’asse esatto è in asse_v114.npy. Nell’analisi si converte in float64 e si rinormalizza per strato. Le risposte puntano a blocco e offset a partire rispettivamente da 1 e da 0. I file grezzi restano nella cartella blocchi del run. Ogni .npy contiene righe × 37 × 4096 in float32. indice_blocchi.json ne riporta gli SHA256. SHA256.json copre tutti gli altri elementi dello ZIP.
+Non sono state eseguite prove di contesto multiplo o interventi causali.

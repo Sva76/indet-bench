@@ -1,0 +1,14 @@
+{
+  "H2_ricostruito.csv": "26c9e2da1480682ec326f6ab77b6b5473f25278be5345a5de99639147eed6b13",
+  "LEGGIMI.md": "4758efb56640d1e0dc09cc770b2574c8e99a640d06e133f66f893f1734922547",
+  "fonti.json": "263729d0d37faa5ccd1f013b1eccdfb9e463528e8c2575d8873c941b489fbec0",
+  "inversioni.csv": "4e0772007a78e073d19feceb9bb9ffb43715a2c1fb6aa25c5b9f6e8ba4bd63e5",
+  "pilota_risposte.csv": "dd0c7044da69b53b2417bbf7974d45c84ce42b1aaaa146e69e081add903b82b6",
+  "protocollo_pilota.json": "04c3e4b0c476405c192df36addcffb1c63e986fb88038a415b38e399b807ba2b",
+  "ricevuta_tecnica_CPU.json": "ace02b265f9cb23788ae9004fcfdcea9f75c612d91665af02fa4ade7f9f125ec",
+  "rilevanza.csv": "fa62d7eaeabf0743229329f671916bb1548238700cad9baad64ac69a40347f87",
+  "sovrapposizione.csv": "a2a29e96c1b68c06bfb1ec8ed22a033fc83708c3eb2382b5302f0dcf0a1bcb59",
+  "testi_v11.csv": "46f76046a057ee02056c69169dfdcc26bb81af0386a399dd5274da1ffad0697e",
+  "testi_v115.csv": "1a0e33e4ad7f2d185b31654851d774bce34f9494772f817404dce5be8a020bbe",
+  "verifica.py": "f92d237d69f4e14a2488f80ddf2a6d148ca85f683432c1000c9110431f76aad5"
+}

@@ -7,7 +7,7 @@ This is the official status of the IndetBench geometry track (v10–v18) on 20 D
 - **Status** distinguishes *confirmed* results (preregistered rule passed), *negative* results (preregistered rule failed, or no evidence found) and *exploratory* observations (decided after seeing the data; to be confirmed independently).
 - **Novelty** is one of *new* (not found in the works we searched), *partly new* (an extension of known results to a new setting) or *known*. It comes from a **targeted, non-systematic search**; a systematic review is still to be done, so a "new" label may fall.
 - Sources marked **(not read in full)** were consulted only through their abstract or an automatic summary of the page. Read them in full before citing them for a specific claim.
-- All post-hoc numbers below are recomputed by [`geometry_track/posthoc/posthoc_analyses.py`](../geometry_track/posthoc/posthoc_analyses.py) into `posthoc_results.json`.
+- Numbers in §3–5a are read from the result and audit files of each run, named in each section. All post-hoc numbers below are recomputed by [`geometry_track/posthoc/posthoc_analyses.py`](../geometry_track/posthoc/posthoc_analyses.py) into `posthoc_results.json`.
 - Models: Qwen3-8B, Llama-3.1-8B-Instruct, Mistral-Nemo-Instruct-2407. Numbers are given in this order.
 
 ## 1. Logical behaviour of the models
@@ -25,33 +25,48 @@ Layer-by-layer activations; vectors, norms, angles and projections; axes A and B
 
 **Novelty: known methods** (probing with controls: [Hewitt & Liang 2019](https://doi.org/10.18653/v1/D19-1275); linear truth directions: [Marks & Tegmark 2024](https://arxiv.org/abs/2310.06824) (not read in full)). They are presented as tools.
 
-## 3. Single syllogisms and composition *(earlier versions, from records; files not in this release)*
+## 3. Single syllogisms and composition (v11.9, Qwen3-8B)
 
-A quintet of syllogisms A–E in all 325 ordered sequences without repetition (5 + 20 + 60 + 120 + 120). The analyses covered pair-level changes, AB vs BA, different pairs, the 120 permutations of the quintet, the distance from the sum of the individual representations, higher-order interactions, position and number of syllogisms, and a logically irrelevant control.
+Files: [`geometry_track/v11_9_composition/`](../geometry_track/v11_9_composition/) (notebook, results, independent audit).
 
-- **Result:** composition changes the geometry a lot, but it does so in the control as well.
+One quintet of syllogisms A–E (stories S119, S130, S141, S147, S171) in all 325 ordered sequences without repetition (5 + 20 + 60 + 120 + 120), 25,320 requests, layers 21–36. The analyses covered pair-level changes, AB vs BA, different pairs, the 120 permutations of the quintet, the distance from the sum of the individual representations, higher-order interactions, position and number of syllogisms, and a logically irrelevant control L (the question asks about another person, so the changed facts do not matter).
+
+- **Result:** composition changes the geometry a lot, and almost equally in the control. With all five syllogisms, the composed change lies 96.9% outside the space spanned by the individual changes (control: 95.9%), and its relative distance from the sum of the individual changes is 0.757 (control: 0.743); the corresponding position-based distance is 0.618 (control: 0.610) (`audit/dati/progressione.csv`). Over the ten order inversions the mean angle is 86.5° with the original subject and 87.2° in the control (descriptive; retrospective check of 19 December).
+- **Limits:** a single quintet; the 120 orders, the layers and the masks are not independent replicates; all measures are descriptive.
 - **Status:** negative for specificity. It is **not shown** that the effect is specific to indeterminacy. The composition law is kept as a separate line of research until its logical specificity is shown.
 
-## 4. Stability of the individual fingerprint *(from records)*
+## 4. Stability of the individual fingerprint (v12.0 and v12.1, Qwen3-8B)
 
-Substitution of names and properties, changes of wording and syntax, paraphrases, and retrieval of the original signature among different representations.
+Files: [`geometry_track/v12_0_single_signature/`](../geometry_track/v12_0_single_signature/) and [`geometry_track/v12_1_relations/`](../geometry_track/v12_1_relations/) (notebooks, results, audit and the 12.1.1 verification).
 
-- **Result:** a unique and stable signature per syllogism is **not demonstrated**: recognisability 8.37% in v12.1, against 8.33% expected by chance.
-- **Status:** negative.
+Reordering (P), paraphrase and reordering (Q), the same with new person names (N), new group names (R), and retrieval of the original signature among alternatives.
 
-## 5. Geometric resonance *(from records)*
+- **v12.0 (66 families, 197 minimal problems, preregistered tests G1 and G2):** both pass with small effects. G1, the original configuration among 8 after paraphrase: 0.140 against 0.125 by chance, 95% CI [0.128, 0.153], Holm-corrected p = 0.014. G2, the subject's correct link among 2 in N: 0.558 against 0.5, [0.528, 0.588], p = 0.0002. The control that swaps two other people stays at chance (0.47–0.50), and the subject's advantage is smaller for UNKNOWN items than for YES and NO items (`audit/dati/diagnostica_R.csv`). Descriptively, a minimal problem is recognised first among its candidates in 46.7% (P), 27.9% (Q) and 12.2% (N) of cases against 6.1% by chance, but a plain word-count comparison recognises them at least as well (100%, 100%, 85%), so this recognition is lexical, not evidence of a logical signature.
+- **v12.1 (72 new families, preregistered test T3):** after the group names change, the configuration that keeps all three people's relations is chosen in 0.489 of cases against 0.5 by chance, [0.475, 0.503], p = 0.93: **failed**. Descriptively, in layers 21–36 the original is first among 12 in 8.37% (N), 7.91% (P) and 8.02% (Q) of cases, against 8.33% by chance; first in all three in 96 of 2,592 (3.7%) (`verification_12_1_1/analisi/fasce_sintesi.csv`). A word-pair method recovers every original, so these first places are descriptive only.
+- **Status:** negative overall. A unique signature that survives paraphrase and a change of names is **not demonstrated**: a small preregistered effect in v12.0 was not confirmed by the stricter v12.1 test.
 
-Interaction between individual representations, isolated vs combined syllogisms, symmetric and antisymmetric components, and search for an order-invariant component.
+## 5. Geometric resonance (v11.8, Qwen3-8B)
 
-- **Result:** in v11.8, **no statistically significant evidence** of a resonance specific to indeterminacy (p = 0.60). This does not show that the phenomenon is absent.
+Files: [`geometry_track/v11_8_resonance/`](../geometry_track/v11_8_resonance/) (notebook, results, audit).
+
+How the signature of an undetermined (I) versus determined (D) syllogism changes as the same problem is embedded among k = 1, 2, 5, 10, 20 others; 66 stories, 9,108 requests; interaction between individual representations, isolated vs combined syllogisms, symmetric and antisymmetric components.
+
+- **Result:** the primary test, the slope of the I−D gap against log₂ k, is 0.0011, 95% CI [−0.0031, 0.0053], p = 0.60: **no statistically significant evidence** of a resonance specific to indeterminacy. Of six Holm-corrected secondary tests only the slope of I alone is significant (0.019, [0.006, 0.032], p = 0.035): the undetermined case depends on context, but not differently from the determined one. This does not show that the phenomenon is absent.
 - **Status:** negative (no evidence).
+
+## 5a. A frozen UNKNOWN axis on new families (v12.0 → v12.1, preregistered, Qwen3-8B)
+
+- **v12.0:** an UNKNOWN axis built while leaving one logical form out put UNKNOWN first in all 66 families (exploratory). It cannot be interpreted: in v12.0 a textual cue (none of the asked person's groups appears in the rules) predicts the expected answer in 7,920 of 7,920 texts.
+- **v12.1** removes the cue (every group appears in the rules, and the same words allow all three answers). The axis frozen in v12.0 puts UNKNOWN first more often than chance in both preregistered tests. T1, same words with different links between groups: 0.440 against 1/3, 95% CI [0.376, 0.503], Holm-corrected p = 0.0017. T2, one token of the question changed: 0.402 against 1/3, [0.375, 0.430], p = 0.00015.
+- **But** the advantage comes almost entirely from YES. Head to head, UNKNOWN beats YES in 0.67 (T1) and 0.63 (T2) of comparisons, but beats NO in only 0.55, [0.49, 0.61], and 0.52, [0.49, 0.54]: not distinguishable from chance (`verification_12_1_1/analisi/testa_a_testa.csv`). The model's first token is UNKNOWN in 12.2% of undetermined texts in version N.
+- **Status:** confirmed against chance (one model, one band of layers); the separation from NO is weak, consistent with the UNKNOWN–NO asymmetry of §10–11.
 
 ## 6. Confounds identified and removed
 
 | Version | Problem found | Outcome |
 |---|---|---|
-| v11 | superficial link between facts and rules | removed in later designs |
-| v12 | confound with YES/NO polarity | removed in later designs |
+| v11 | textual cue: counting how many of the asked person's groups are named in the rules separates "C unknown" from "C determined" in 4,000 of 4,000 texts (retrospective check, 19 December) | removed in later designs |
+| v12.0 | textual cue: none of the asked person's groups in the rules predicts UNKNOWN in 7,920 of 7,920 texts; recognition of the original among reworded texts is reproduced by word matching | removed in v12.1 (§5a); recognition treated as descriptive (§4) |
 | v13 | behavioural difficulty in recognising UNKNOWN | moved to internal-state analysis |
 | v14 | frequency of the properties named in the rules | removed by the P/Q design of v15 |
 | v15 | token length | **the results withstand the control** (a tokenisation influence is not excluded altogether) |
@@ -125,7 +140,7 @@ The component of the "unknown" direction shared with YES−NO was removed. The p
 
 - CPU and GPU notebooks with protocols frozen before each run (SHA-256 checked by the notebook); every notebook was tested on CPU with stand-in models and with positive and negative controls.
 - Complete activations saved; archives verified with SHA-256.
-- Independent recomputation of the statistics; audits of versions v11.5–v18.
+- Independent recomputation of the statistics; audits of versions v11–v18 (the v11.8, v11.9, v12.0 and v12.1 audit packages are in `geometry_track/`, each with its `verifica.py`).
 - Last v15 audit: **194/198 statistics reproduced** within 0.002 (the other 4 are at chance level) and **72/72 vector hashes** matching.
 - Critical review of the conclusions and a first targeted literature search.
 
@@ -135,9 +150,9 @@ The component of the "unknown" direction shared with YES−NO was removed. The p
 |---|---|
 | Geometric representation of syllogistic forms | positive evidence |
 | Geometric transformation during composition | observed, not specific |
-| Unique individual signature | not demonstrated |
+| Unique individual signature | not demonstrated (small preregistered effect in v12.0, not confirmed in v12.1) |
 | Stability under paraphrase | not demonstrated |
-| Abstract geometry of indeterminacy | partial |
+| Abstract geometry of indeterminacy | partial (the v12.0 axis transfers to new families in v12.1, but separates UNKNOWN from YES much more than from NO) |
 | Moment of appearance of the logical information | protocol passed; specificity partial; absolute first instant not tested |
 | Specific resonance | no statistically significant evidence |
 | Mathematical law of composition | to be tested (separate line) |

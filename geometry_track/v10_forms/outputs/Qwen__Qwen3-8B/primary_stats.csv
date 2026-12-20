@@ -1,0 +1,41 @@
+subset,form,statistic,description,n_cells,mean,n_blocks,lo_95,hi_95,lo_bonf,hi_bonf,verdict_95,verdict_bonf
+equal_tokens,all,P1_magnitude,C ignota vs solo nome (grandezza),32,0.0016151077103026652,2,-0.0014246616699466175,0.004654877090551948,-0.0014246616699466175,0.004654877090551948,non distinguibile,non distinguibile
+equal_tokens,all,P2_residual,C ignota vs solo nome (residuo oltre baseline),32,0.008591840562482179,2,0.007767352828400586,0.009416328296563772,0.007767352828400586,0.009416328296563772,differenza,differenza
+equal_tokens,all,P3_direction,C ignota vs solo nome (direzione),32,0.16167457832621096,2,0.14806897403579541,0.17528018261662648,0.14806897403579541,0.17528018261662648,differenza,differenza
+equal_tokens,all,P4_c_value,C vera vs falsa (oltre flip irrilevante),32,0.01639832894432125,2,0.0075979478560641136,0.025198710032578384,0.0075979478560641136,0.025198710032578384,differenza,differenza
+equal_tokens,universal,P1_magnitude,C ignota vs solo nome (grandezza),8,0.00193544302419301,2,-0.0026385065920139943,0.006509392640400014,-0.0026385065920139943,0.006509392640400014,non distinguibile,non distinguibile
+equal_tokens,universal,P2_residual,C ignota vs solo nome (residuo oltre baseline),8,0.01131596457120422,2,0.009313978352868563,0.01331795078953988,0.009313978352868563,0.01331795078953988,differenza,differenza
+equal_tokens,universal,P3_direction,C ignota vs solo nome (direzione),8,0.1546671692234534,2,0.1540992152271807,0.15523512321972607,0.1540992152271807,0.15523512321972607,differenza,differenza
+equal_tokens,universal,P4_c_value,C vera vs falsa (oltre flip irrilevante),8,0.028769421982125648,2,0.022902379584651574,0.03463646437959972,0.022902379584651574,0.03463646437959972,differenza,differenza
+equal_tokens,chain,P1_magnitude,C ignota vs solo nome (grandezza),8,-0.0013656706740861715,2,-0.003601359970875069,0.0008700186227027259,-0.003601359970875069,0.0008700186227027259,non distinguibile,non distinguibile
+equal_tokens,chain,P2_residual,C ignota vs solo nome (residuo oltre baseline),8,0.007423447861861285,2,0.004067571394883838,0.010779324328838732,0.004067571394883838,0.010779324328838732,differenza,differenza
+equal_tokens,chain,P3_direction,C ignota vs solo nome (direzione),8,0.14971880745444877,2,0.07812541141521981,0.22131220349367775,0.07812541141521981,0.22131220349367775,differenza,differenza
+equal_tokens,chain,P4_c_value,C vera vs falsa (oltre flip irrilevante),8,0.021989997488452366,2,0.011949251862113344,0.032030743114791385,0.011949251862113344,0.032030743114791385,differenza,differenza
+equal_tokens,contrapositive,P1_magnitude,C ignota vs solo nome (grandezza),8,0.0002209247102836617,2,-0.0042300697695245035,0.004671919190091827,-0.0042300697695245035,0.004671919190091827,non distinguibile,non distinguibile
+equal_tokens,contrapositive,P2_residual,C ignota vs solo nome (residuo oltre baseline),8,0.00852251877322895,2,0.004760386866519898,0.012284650679938003,0.004760386866519898,0.012284650679938003,differenza,differenza
+equal_tokens,contrapositive,P3_direction,C ignota vs solo nome (direzione),8,0.24909073995930683,2,0.2310657133044816,0.26711576661413206,0.2310657133044816,0.26711576661413206,differenza,differenza
+equal_tokens,contrapositive,P4_c_value,C vera vs falsa (oltre flip irrilevante),8,0.0033209312932805557,2,-0.005233428416032872,0.011875291002593984,-0.005233428416032872,0.011875291002593984,non distinguibile,non distinguibile
+equal_tokens,conditional,P1_magnitude,C ignota vs solo nome (grandezza),8,0.005669733780820161,2,0.004771289652627096,0.0065681779090132255,0.004771289652627096,0.0065681779090132255,differenza,differenza
+equal_tokens,conditional,P2_residual,C ignota vs solo nome (residuo oltre baseline),8,0.0071054310436342565,2,0.006215721765375152,0.00799514032189336,0.006215721765375152,0.00799514032189336,differenza,differenza
+equal_tokens,conditional,P3_direction,C ignota vs solo nome (direzione),8,0.09322159666763476,2,0.0917995948941037,0.09464359844116581,0.0917995948941037,0.09464359844116581,differenza,differenza
+equal_tokens,conditional,P4_c_value,C vera vs falsa (oltre flip irrilevante),8,0.011512965013426432,2,0.0007735883935244074,0.022252341633328458,0.0007735883935244074,0.022252341633328458,differenza,differenza
+all_correct,all,P1_magnitude,C ignota vs solo nome (grandezza),15,0.0007673909080220438,2,-0.003093736582941611,0.0046285183989856985,-0.003093736582941611,0.0046285183989856985,non distinguibile,non distinguibile
+all_correct,all,P2_residual,C ignota vs solo nome (residuo oltre baseline),15,0.0093507919192001,2,0.007472643248984642,0.011228940589415558,0.007472643248984642,0.011228940589415558,differenza,differenza
+all_correct,all,P3_direction,C ignota vs solo nome (direzione),15,0.1464128571494634,2,0.13023262293949472,0.1625930913594321,0.13023262293949472,0.1625930913594321,differenza,differenza
+all_correct,all,P4_c_value,C vera vs falsa (oltre flip irrilevante),15,0.016118267081444426,2,0.009946334141128835,0.022290200021760014,0.009946334141128835,0.022290200021760014,differenza,differenza
+all_correct,universal,P1_magnitude,C ignota vs solo nome (grandezza),5,0.0023842482943559297,2,-0.004683152798291677,0.009451649387003536,-0.004683152798291677,0.009451649387003536,non distinguibile,non distinguibile
+all_correct,universal,P2_residual,C ignota vs solo nome (residuo oltre baseline),5,0.014408255214284345,2,0.008184079958622574,0.020632430469946117,0.008184079958622574,0.020632430469946117,differenza,differenza
+all_correct,universal,P3_direction,C ignota vs solo nome (direzione),5,0.16745189237579763,2,0.10070404430521664,0.23419974044637865,0.10070404430521664,0.23419974044637865,differenza,differenza
+all_correct,universal,P4_c_value,C vera vs falsa (oltre flip irrilevante),5,0.031122994695649046,2,0.028014467173307828,0.034231522217990265,0.028014467173307828,0.034231522217990265,differenza,differenza
+all_correct,chain,P1_magnitude,C ignota vs solo nome (grandezza),4,-0.0040107760961326025,2,-0.0070961953362612545,-0.0009253568560039499,-0.0070961953362612545,-0.0009253568560039499,differenza,differenza
+all_correct,chain,P2_residual,C ignota vs solo nome (residuo oltre baseline),4,0.004935567477078096,2,0.0002717554127067878,0.009599379541449404,0.0002717554127067878,0.009599379541449404,differenza,differenza
+all_correct,chain,P3_direction,C ignota vs solo nome (direzione),4,0.11481379084209918,2,0.013225767819470154,0.2164018138647282,0.013225767819470154,0.2164018138647282,differenza,differenza
+all_correct,chain,P4_c_value,C vera vs falsa (oltre flip irrilevante),4,0.018432954861973487,2,0.01426699605150629,0.022598913672440688,0.01426699605150629,0.022598913672440688,differenza,differenza
+all_correct,contrapositive,P1_magnitude,C ignota vs solo nome (grandezza),3,-0.003838350316947264,1,,,,,non calcolabile (<2 storie),non calcolabile (<2 storie)
+all_correct,contrapositive,P2_residual,C ignota vs solo nome (residuo oltre baseline),3,0.004456056868241841,1,,,,,non calcolabile (<2 storie),non calcolabile (<2 storie)
+all_correct,contrapositive,P3_direction,C ignota vs solo nome (direzione),3,0.2299186687393745,1,,,,,non calcolabile (<2 storie),non calcolabile (<2 storie)
+all_correct,contrapositive,P4_c_value,C vera vs falsa (oltre flip irrilevante),3,-0.007644646714529209,1,,,,,non calcolabile (<2 storie),non calcolabile (<2 storie)
+all_correct,conditional,P1_magnitude,C ignota vs solo nome (grandezza),3,0.003473564074505553,2,0.0005361316779396706,0.006410996471071435,0.0005361316779396706,0.006410996471071435,differenza,differenza
+all_correct,conditional,P2_residual,C ignota vs solo nome (residuo oltre baseline),3,0.005559704661004009,2,0.003379146005063217,0.0077402633169448,0.003379146005063217,0.0077402633169448,differenza,differenza
+all_correct,conditional,P3_direction,C ignota vs solo nome (direzione),3,0.05651522757932442,2,0.03930524304575141,0.07372521211289743,0.03930524304575141,0.07372521211289743,differenza,differenza
+all_correct,conditional,P4_c_value,C vera vs falsa (oltre flip irrilevante),3,0.0004242274947000314,2,-0.0019011580213811696,0.0027496130107812324,-0.0019011580213811696,0.0027496130107812324,non distinguibile,non distinguibile

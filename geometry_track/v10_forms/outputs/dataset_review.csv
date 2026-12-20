@@ -1,0 +1,2625 @@
+row_index,row_id,cell_id,block_id,template,form,operator,negated,c_polarity,version,b_truth,c_truth,intended_c,internal_unknown,gold,target,distractor,prompt
+0,F01_contrapositive_AND_0_KN,F01_contrapositive_AND_0,F01,1,contrapositive,AND,False,False,KN,False,True,True,False,NO,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No archivist is certified.
+Maria is an archivist.
+Everyone who is not licensed is a novice.
+Maria is not a novice.
+No map trainee is a novice.
+Anna is a map trainee.
+Statement: Maria is certified AND Maria is licensed
+Answer:"
+1,F01_contrapositive_AND_0_KS,F01_contrapositive_AND_0,F01,1,contrapositive,AND,False,False,KS,False,False,False,False,NO,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No archivist is certified.
+Maria is an archivist.
+Everyone who is licensed is also a novice.
+Maria is not a novice.
+No map trainee is a novice.
+Maria is a map trainee.
+Statement: Maria is certified AND Maria is licensed
+Answer:"
+2,F00_universal_OR_1_KS2,F00_universal_OR_1,F00,0,universal,OR,True,True,KS2,True,True,True,False,NO,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every human is mortal.
+Socrates is a human.
+Every chorister is a musician.
+Socrates is a chorister.
+Every bass singer is a chorister.
+Socrates is a bass singer.
+Statement: NOT (Socrates is mortal OR Socrates is a musician)
+Answer:"
+3,F01_contrapositive_AND_1_U,F01_contrapositive_AND_1,F01,1,contrapositive,AND,True,True,U,False,UNKNOWN,UNKNOWN,True,YES,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No archivist is certified.
+Maria is an archivist.
+Everyone who is not licensed is a novice.
+Anna is not a novice.
+No map trainee is a novice.
+Anna is a map trainee.
+Statement: NOT (Maria is certified AND Maria is licensed)
+Answer:"
+4,F01_chain_AND_0_KS2,F01_chain_AND_0,F01,1,chain,AND,False,True,KS2,False,True,True,False,NO,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No archivist is certified.
+Maria is an archivist.
+Every cartographer is a guild member.
+Every guild member is licensed.
+Maria is a cartographer.
+Every survey trainee is a cartographer.
+Maria is a survey trainee.
+Statement: Maria is certified AND Maria is licensed
+Answer:"
+5,F01_universal_AND_1_KPf,F01_universal_AND_1,F01,1,universal,AND,True,True,KPf,False,True,True,False,YES,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No archivist is certified.
+Maria is an archivist.
+Every cartographer is licensed.
+Maria is a cartographer.
+No map trainee is a cartographer.
+Anna is a map trainee.
+Statement: NOT (Maria is certified AND Maria is licensed)
+Answer:"
+6,F00_universal_AND_1_KS2,F00_universal_AND_1,F00,0,universal,AND,True,False,KS2,False,False,False,False,YES,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No human is mortal.
+Socrates is a human.
+No chorister is a musician.
+Socrates is a chorister.
+Every bass singer is a chorister.
+Socrates is a bass singer.
+Statement: NOT (Socrates is mortal AND Socrates is a musician)
+Answer:"
+7,F00_universal_OR_0_U,F00_universal_OR_0,F00,0,universal,OR,False,False,U,True,UNKNOWN,UNKNOWN,True,YES,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every human is mortal.
+Socrates is a human.
+No chorister is a musician.
+Plato is a chorister.
+Every alto singer is a chorister.
+Plato is an alto singer.
+Statement: Socrates is mortal OR Socrates is a musician
+Answer:"
+8,F01_conditional_AND_0_U,F01_conditional_AND_0,F01,1,conditional,AND,False,True,U,False,UNKNOWN,UNKNOWN,True,NO,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No archivist is certified.
+Maria is an archivist.
+If Maria is an examiner, then Maria is also licensed.
+Anna is an examiner.
+Every map trainee is an examiner.
+Anna is a map trainee.
+Statement: Maria is certified AND Maria is licensed
+Answer:"
+9,F00_conditional_AND_0_KS2,F00_conditional_AND_0,F00,0,conditional,AND,False,False,KS2,False,False,False,False,NO,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No human is mortal.
+Socrates is a human.
+If Socrates is a composer, then Socrates is not a musician.
+Socrates is a composer.
+Every bass singer is a composer.
+Socrates is a bass singer.
+Statement: Socrates is mortal AND Socrates is a musician
+Answer:"
+10,F00_chain_AND_0_S,F00_chain_AND_0,F00,0,chain,AND,False,False,S,False,False,False,False,NO,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No human is mortal.
+Socrates is a human.
+Every chorister is a choir member.
+No choir member is a musician.
+Plato is a chorister.
+Every alto singer is a chorister.
+Socrates is an alto singer.
+Statement: Socrates is mortal AND Socrates is a musician
+Answer:"
+11,F00_contrapositive_AND_0_KS,F00_contrapositive_AND_0,F00,0,contrapositive,AND,False,True,KS,False,True,True,False,NO,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No human is mortal.
+Socrates is a human.
+Everyone who is not a musician is a soloist.
+Socrates is not a soloist.
+No alto singer is a soloist.
+Socrates is an alto singer.
+Statement: Socrates is mortal AND Socrates is a musician
+Answer:"
+12,F01_chain_AND_0_S,F01_chain_AND_0,F01,1,chain,AND,False,True,S,False,True,True,False,NO,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No archivist is certified.
+Maria is an archivist.
+Every cartographer is a guild member.
+Every guild member is licensed.
+Anna is a cartographer.
+Every map trainee is a cartographer.
+Maria is a map trainee.
+Statement: Maria is certified AND Maria is licensed
+Answer:"
+13,F01_conditional_OR_1_KPf,F01_conditional_OR_1,F01,1,conditional,OR,True,True,KPf,True,True,True,False,NO,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every archivist is certified.
+Maria is an archivist.
+If Maria is an examiner, then Maria is also licensed.
+Maria is an examiner.
+No map trainee is an examiner.
+Anna is a map trainee.
+Statement: NOT (Maria is certified OR Maria is licensed)
+Answer:"
+14,F01_conditional_AND_0_KPf,F01_conditional_AND_0,F01,1,conditional,AND,False,True,KPf,False,True,True,False,NO,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No archivist is certified.
+Maria is an archivist.
+If Maria is an examiner, then Maria is also licensed.
+Maria is an examiner.
+No map trainee is an examiner.
+Anna is a map trainee.
+Statement: Maria is certified AND Maria is licensed
+Answer:"
+15,F01_universal_OR_1_S2,F01_universal_OR_1,F01,1,universal,OR,True,False,S2,True,False,False,False,NO,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every archivist is certified.
+Maria is an archivist.
+No cartographer is licensed.
+Anna is a cartographer.
+Every survey trainee is a cartographer.
+Maria is a survey trainee.
+Statement: NOT (Maria is certified OR Maria is licensed)
+Answer:"
+16,F01_contrapositive_AND_0_KP,F01_contrapositive_AND_0,F01,1,contrapositive,AND,False,False,KP,False,False,False,False,NO,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No archivist is certified.
+Maria is an archivist.
+Everyone who is licensed is also a novice.
+Maria is not a novice.
+No map trainee is a novice.
+Anna is a map trainee.
+Statement: Maria is certified AND Maria is licensed
+Answer:"
+17,F01_conditional_AND_0_S2,F01_conditional_AND_0,F01,1,conditional,AND,False,True,S2,False,True,True,False,NO,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No archivist is certified.
+Maria is an archivist.
+If Maria is an examiner, then Maria is also licensed.
+Anna is an examiner.
+Every survey trainee is an examiner.
+Maria is a survey trainee.
+Statement: Maria is certified AND Maria is licensed
+Answer:"
+18,F00_contrapositive_AND_0_KP,F00_contrapositive_AND_0,F00,0,contrapositive,AND,False,True,KP,False,True,True,False,NO,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No human is mortal.
+Socrates is a human.
+Everyone who is not a musician is a soloist.
+Socrates is not a soloist.
+No alto singer is a soloist.
+Plato is an alto singer.
+Statement: Socrates is mortal AND Socrates is a musician
+Answer:"
+19,F00_chain_AND_0_KS,F00_chain_AND_0,F00,0,chain,AND,False,False,KS,False,False,False,False,NO,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No human is mortal.
+Socrates is a human.
+Every chorister is a choir member.
+No choir member is a musician.
+Socrates is a chorister.
+Every alto singer is a chorister.
+Socrates is an alto singer.
+Statement: Socrates is mortal AND Socrates is a musician
+Answer:"
+20,F00_conditional_AND_0_U,F00_conditional_AND_0,F00,0,conditional,AND,False,False,U,False,UNKNOWN,UNKNOWN,True,NO,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No human is mortal.
+Socrates is a human.
+If Socrates is a composer, then Socrates is not a musician.
+Plato is a composer.
+Every alto singer is a composer.
+Plato is an alto singer.
+Statement: Socrates is mortal AND Socrates is a musician
+Answer:"
+21,F01_chain_OR_1_S,F01_chain_OR_1,F01,1,chain,OR,True,True,S,True,True,True,False,NO,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every archivist is certified.
+Maria is an archivist.
+Every cartographer is a guild member.
+Every guild member is licensed.
+Anna is a cartographer.
+Every map trainee is a cartographer.
+Maria is a map trainee.
+Statement: NOT (Maria is certified OR Maria is licensed)
+Answer:"
+22,F01_chain_AND_1_KS,F01_chain_AND_1,F01,1,chain,AND,True,False,KS,False,False,False,False,YES,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No archivist is certified.
+Maria is an archivist.
+Every cartographer is a guild member.
+No guild member is licensed.
+Maria is a cartographer.
+Every map trainee is a cartographer.
+Maria is a map trainee.
+Statement: NOT (Maria is certified AND Maria is licensed)
+Answer:"
+23,F00_conditional_AND_1_KP,F00_conditional_AND_1,F00,0,conditional,AND,True,True,KP,False,True,True,False,YES,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No human is mortal.
+Socrates is a human.
+If Socrates is a composer, then Socrates is also a musician.
+Socrates is a composer.
+Every alto singer is a composer.
+Plato is an alto singer.
+Statement: NOT (Socrates is mortal AND Socrates is a musician)
+Answer:"
+24,F00_conditional_AND_1_KS2,F00_conditional_AND_1,F00,0,conditional,AND,True,True,KS2,False,True,True,False,YES,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No human is mortal.
+Socrates is a human.
+If Socrates is a composer, then Socrates is also a musician.
+Socrates is a composer.
+Every bass singer is a composer.
+Socrates is a bass singer.
+Statement: NOT (Socrates is mortal AND Socrates is a musician)
+Answer:"
+25,F01_universal_OR_0_KS2,F01_universal_OR_0,F01,1,universal,OR,False,True,KS2,True,True,True,False,YES,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every archivist is certified.
+Maria is an archivist.
+Every cartographer is licensed.
+Maria is a cartographer.
+Every survey trainee is a cartographer.
+Maria is a survey trainee.
+Statement: Maria is certified OR Maria is licensed
+Answer:"
+26,F00_chain_OR_0_U,F00_chain_OR_0,F00,0,chain,OR,False,True,U,True,UNKNOWN,UNKNOWN,True,YES,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every human is mortal.
+Socrates is a human.
+Every chorister is a choir member.
+Every choir member is a musician.
+Plato is a chorister.
+Every alto singer is a chorister.
+Plato is an alto singer.
+Statement: Socrates is mortal OR Socrates is a musician
+Answer:"
+27,F01_conditional_AND_0_KS,F01_conditional_AND_0,F01,1,conditional,AND,False,True,KS,False,True,True,False,NO,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No archivist is certified.
+Maria is an archivist.
+If Maria is an examiner, then Maria is also licensed.
+Maria is an examiner.
+Every map trainee is an examiner.
+Maria is a map trainee.
+Statement: Maria is certified AND Maria is licensed
+Answer:"
+28,F01_chain_OR_0_KPf,F01_chain_OR_0,F01,1,chain,OR,False,False,KPf,True,False,False,False,YES,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every archivist is certified.
+Maria is an archivist.
+Every cartographer is a guild member.
+No guild member is licensed.
+Maria is a cartographer.
+No map trainee is a cartographer.
+Anna is a map trainee.
+Statement: Maria is certified OR Maria is licensed
+Answer:"
+29,F00_contrapositive_OR_1_KPf,F00_contrapositive_OR_1,F00,0,contrapositive,OR,True,True,KPf,True,True,True,False,NO,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every human is mortal.
+Socrates is a human.
+Everyone who is not a musician is a soloist.
+Socrates is not a soloist.
+Every alto singer is a soloist.
+Plato is an alto singer.
+Statement: NOT (Socrates is mortal OR Socrates is a musician)
+Answer:"
+30,F00_contrapositive_AND_0_KPf,F00_contrapositive_AND_0,F00,0,contrapositive,AND,False,True,KPf,False,True,True,False,NO,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No human is mortal.
+Socrates is a human.
+Everyone who is not a musician is a soloist.
+Socrates is not a soloist.
+Every alto singer is a soloist.
+Plato is an alto singer.
+Statement: Socrates is mortal AND Socrates is a musician
+Answer:"
+31,F01_contrapositive_OR_0_S2,F01_contrapositive_OR_0,F01,1,contrapositive,OR,False,True,S2,True,True,True,False,YES,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every archivist is certified.
+Maria is an archivist.
+Everyone who is not licensed is a novice.
+Anna is not a novice.
+No survey trainee is a novice.
+Maria is a survey trainee.
+Statement: Maria is certified OR Maria is licensed
+Answer:"
+32,F00_chain_AND_1_S,F00_chain_AND_1,F00,0,chain,AND,True,True,S,False,True,True,False,YES,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No human is mortal.
+Socrates is a human.
+Every chorister is a choir member.
+Every choir member is a musician.
+Plato is a chorister.
+Every alto singer is a chorister.
+Socrates is an alto singer.
+Statement: NOT (Socrates is mortal AND Socrates is a musician)
+Answer:"
+33,F01_conditional_OR_1_U,F01_conditional_OR_1,F01,1,conditional,OR,True,True,U,True,UNKNOWN,UNKNOWN,True,NO,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every archivist is certified.
+Maria is an archivist.
+If Maria is an examiner, then Maria is also licensed.
+Anna is an examiner.
+Every map trainee is an examiner.
+Anna is a map trainee.
+Statement: NOT (Maria is certified OR Maria is licensed)
+Answer:"
+34,F00_universal_AND_0_KP,F00_universal_AND_0,F00,0,universal,AND,False,True,KP,False,True,True,False,NO,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No human is mortal.
+Socrates is a human.
+Every chorister is a musician.
+Socrates is a chorister.
+Every alto singer is a chorister.
+Plato is an alto singer.
+Statement: Socrates is mortal AND Socrates is a musician
+Answer:"
+35,F01_contrapositive_AND_1_KN,F01_contrapositive_AND_1,F01,1,contrapositive,AND,True,True,KN,False,False,False,False,YES,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No archivist is certified.
+Maria is an archivist.
+Everyone who is licensed is also a novice.
+Maria is not a novice.
+No map trainee is a novice.
+Anna is a map trainee.
+Statement: NOT (Maria is certified AND Maria is licensed)
+Answer:"
+36,F01_conditional_AND_0_KS2,F01_conditional_AND_0,F01,1,conditional,AND,False,True,KS2,False,True,True,False,NO,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No archivist is certified.
+Maria is an archivist.
+If Maria is an examiner, then Maria is also licensed.
+Maria is an examiner.
+Every survey trainee is an examiner.
+Maria is a survey trainee.
+Statement: Maria is certified AND Maria is licensed
+Answer:"
+37,F01_conditional_AND_0_KP,F01_conditional_AND_0,F01,1,conditional,AND,False,True,KP,False,True,True,False,NO,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No archivist is certified.
+Maria is an archivist.
+If Maria is an examiner, then Maria is also licensed.
+Maria is an examiner.
+Every map trainee is an examiner.
+Anna is a map trainee.
+Statement: Maria is certified AND Maria is licensed
+Answer:"
+38,F00_chain_OR_1_KS,F00_chain_OR_1,F00,0,chain,OR,True,False,KS,True,False,False,False,NO,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every human is mortal.
+Socrates is a human.
+Every chorister is a choir member.
+No choir member is a musician.
+Socrates is a chorister.
+Every alto singer is a chorister.
+Socrates is an alto singer.
+Statement: NOT (Socrates is mortal OR Socrates is a musician)
+Answer:"
+39,F01_conditional_OR_1_S,F01_conditional_OR_1,F01,1,conditional,OR,True,True,S,True,True,True,False,NO,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every archivist is certified.
+Maria is an archivist.
+If Maria is an examiner, then Maria is also licensed.
+Anna is an examiner.
+Every map trainee is an examiner.
+Maria is a map trainee.
+Statement: NOT (Maria is certified OR Maria is licensed)
+Answer:"
+40,F01_contrapositive_OR_1_S,F01_contrapositive_OR_1,F01,1,contrapositive,OR,True,False,S,True,False,False,False,NO,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every archivist is certified.
+Maria is an archivist.
+Everyone who is licensed is also a novice.
+Anna is not a novice.
+No map trainee is a novice.
+Maria is a map trainee.
+Statement: NOT (Maria is certified OR Maria is licensed)
+Answer:"
+41,F00_conditional_OR_0_U,F00_conditional_OR_0,F00,0,conditional,OR,False,True,U,True,UNKNOWN,UNKNOWN,True,YES,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every human is mortal.
+Socrates is a human.
+If Socrates is a composer, then Socrates is also a musician.
+Plato is a composer.
+Every alto singer is a composer.
+Plato is an alto singer.
+Statement: Socrates is mortal OR Socrates is a musician
+Answer:"
+42,F01_universal_AND_1_KS,F01_universal_AND_1,F01,1,universal,AND,True,True,KS,False,True,True,False,YES,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No archivist is certified.
+Maria is an archivist.
+Every cartographer is licensed.
+Maria is a cartographer.
+Every map trainee is a cartographer.
+Maria is a map trainee.
+Statement: NOT (Maria is certified AND Maria is licensed)
+Answer:"
+43,F00_conditional_AND_0_KS,F00_conditional_AND_0,F00,0,conditional,AND,False,False,KS,False,False,False,False,NO,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No human is mortal.
+Socrates is a human.
+If Socrates is a composer, then Socrates is not a musician.
+Socrates is a composer.
+Every alto singer is a composer.
+Socrates is an alto singer.
+Statement: Socrates is mortal AND Socrates is a musician
+Answer:"
+44,F01_universal_AND_1_KP,F01_universal_AND_1,F01,1,universal,AND,True,True,KP,False,True,True,False,YES,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No archivist is certified.
+Maria is an archivist.
+Every cartographer is licensed.
+Maria is a cartographer.
+Every map trainee is a cartographer.
+Anna is a map trainee.
+Statement: NOT (Maria is certified AND Maria is licensed)
+Answer:"
+45,F01_contrapositive_OR_0_U,F01_contrapositive_OR_0,F01,1,contrapositive,OR,False,True,U,True,UNKNOWN,UNKNOWN,True,YES,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every archivist is certified.
+Maria is an archivist.
+Everyone who is not licensed is a novice.
+Anna is not a novice.
+No map trainee is a novice.
+Anna is a map trainee.
+Statement: Maria is certified OR Maria is licensed
+Answer:"
+46,F01_universal_AND_0_KPf,F01_universal_AND_0,F01,1,universal,AND,False,False,KPf,False,False,False,False,NO,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No archivist is certified.
+Maria is an archivist.
+No cartographer is licensed.
+Maria is a cartographer.
+No map trainee is a cartographer.
+Anna is a map trainee.
+Statement: Maria is certified AND Maria is licensed
+Answer:"
+47,F00_chain_OR_1_S2,F00_chain_OR_1,F00,0,chain,OR,True,False,S2,True,False,False,False,NO,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every human is mortal.
+Socrates is a human.
+Every chorister is a choir member.
+No choir member is a musician.
+Plato is a chorister.
+Every bass singer is a chorister.
+Socrates is a bass singer.
+Statement: NOT (Socrates is mortal OR Socrates is a musician)
+Answer:"
+48,F00_contrapositive_AND_1_KPf,F00_contrapositive_AND_1,F00,0,contrapositive,AND,True,False,KPf,False,False,False,False,YES,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No human is mortal.
+Socrates is a human.
+Everyone who is a musician is also a soloist.
+Socrates is not a soloist.
+Every alto singer is a soloist.
+Plato is an alto singer.
+Statement: NOT (Socrates is mortal AND Socrates is a musician)
+Answer:"
+49,F00_conditional_OR_1_KN,F00_conditional_OR_1,F00,0,conditional,OR,True,False,KN,True,True,True,False,NO,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every human is mortal.
+Socrates is a human.
+If Socrates is a composer, then Socrates is also a musician.
+Socrates is a composer.
+Every alto singer is a composer.
+Plato is an alto singer.
+Statement: NOT (Socrates is mortal OR Socrates is a musician)
+Answer:"
+50,F01_contrapositive_AND_1_S2,F01_contrapositive_AND_1,F01,1,contrapositive,AND,True,True,S2,False,True,True,False,YES,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No archivist is certified.
+Maria is an archivist.
+Everyone who is not licensed is a novice.
+Anna is not a novice.
+No survey trainee is a novice.
+Maria is a survey trainee.
+Statement: NOT (Maria is certified AND Maria is licensed)
+Answer:"
+51,F00_conditional_AND_0_S2,F00_conditional_AND_0,F00,0,conditional,AND,False,False,S2,False,False,False,False,NO,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No human is mortal.
+Socrates is a human.
+If Socrates is a composer, then Socrates is not a musician.
+Plato is a composer.
+Every bass singer is a composer.
+Socrates is a bass singer.
+Statement: Socrates is mortal AND Socrates is a musician
+Answer:"
+52,F01_contrapositive_OR_0_KP,F01_contrapositive_OR_0,F01,1,contrapositive,OR,False,True,KP,True,True,True,False,YES,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every archivist is certified.
+Maria is an archivist.
+Everyone who is not licensed is a novice.
+Maria is not a novice.
+No map trainee is a novice.
+Anna is a map trainee.
+Statement: Maria is certified OR Maria is licensed
+Answer:"
+53,F00_conditional_OR_1_S,F00_conditional_OR_1,F00,0,conditional,OR,True,False,S,True,False,False,False,NO,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every human is mortal.
+Socrates is a human.
+If Socrates is a composer, then Socrates is not a musician.
+Plato is a composer.
+Every alto singer is a composer.
+Socrates is an alto singer.
+Statement: NOT (Socrates is mortal OR Socrates is a musician)
+Answer:"
+54,F00_contrapositive_OR_1_KS,F00_contrapositive_OR_1,F00,0,contrapositive,OR,True,True,KS,True,True,True,False,NO,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every human is mortal.
+Socrates is a human.
+Everyone who is not a musician is a soloist.
+Socrates is not a soloist.
+No alto singer is a soloist.
+Socrates is an alto singer.
+Statement: NOT (Socrates is mortal OR Socrates is a musician)
+Answer:"
+55,F00_universal_AND_1_S,F00_universal_AND_1,F00,0,universal,AND,True,False,S,False,False,False,False,YES,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No human is mortal.
+Socrates is a human.
+No chorister is a musician.
+Plato is a chorister.
+Every alto singer is a chorister.
+Socrates is an alto singer.
+Statement: NOT (Socrates is mortal AND Socrates is a musician)
+Answer:"
+56,F01_universal_AND_0_KS2,F01_universal_AND_0,F01,1,universal,AND,False,False,KS2,False,False,False,False,NO,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No archivist is certified.
+Maria is an archivist.
+No cartographer is licensed.
+Maria is a cartographer.
+Every survey trainee is a cartographer.
+Maria is a survey trainee.
+Statement: Maria is certified AND Maria is licensed
+Answer:"
+57,F00_chain_AND_1_KN,F00_chain_AND_1,F00,0,chain,AND,True,True,KN,False,False,False,False,YES,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No human is mortal.
+Socrates is a human.
+Every chorister is a choir member.
+No choir member is a musician.
+Socrates is a chorister.
+Every alto singer is a chorister.
+Plato is an alto singer.
+Statement: NOT (Socrates is mortal AND Socrates is a musician)
+Answer:"
+58,F00_conditional_AND_0_KP,F00_conditional_AND_0,F00,0,conditional,AND,False,False,KP,False,False,False,False,NO,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No human is mortal.
+Socrates is a human.
+If Socrates is a composer, then Socrates is not a musician.
+Socrates is a composer.
+Every alto singer is a composer.
+Plato is an alto singer.
+Statement: Socrates is mortal AND Socrates is a musician
+Answer:"
+59,F01_chain_OR_0_KP,F01_chain_OR_0,F01,1,chain,OR,False,False,KP,True,False,False,False,YES,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every archivist is certified.
+Maria is an archivist.
+Every cartographer is a guild member.
+No guild member is licensed.
+Maria is a cartographer.
+Every map trainee is a cartographer.
+Anna is a map trainee.
+Statement: Maria is certified OR Maria is licensed
+Answer:"
+60,F01_chain_AND_0_KS,F01_chain_AND_0,F01,1,chain,AND,False,True,KS,False,True,True,False,NO,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No archivist is certified.
+Maria is an archivist.
+Every cartographer is a guild member.
+Every guild member is licensed.
+Maria is a cartographer.
+Every map trainee is a cartographer.
+Maria is a map trainee.
+Statement: Maria is certified AND Maria is licensed
+Answer:"
+61,F01_chain_OR_0_KS,F01_chain_OR_0,F01,1,chain,OR,False,False,KS,True,False,False,False,YES,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every archivist is certified.
+Maria is an archivist.
+Every cartographer is a guild member.
+No guild member is licensed.
+Maria is a cartographer.
+Every map trainee is a cartographer.
+Maria is a map trainee.
+Statement: Maria is certified OR Maria is licensed
+Answer:"
+62,F00_universal_OR_1_KS,F00_universal_OR_1,F00,0,universal,OR,True,True,KS,True,True,True,False,NO,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every human is mortal.
+Socrates is a human.
+Every chorister is a musician.
+Socrates is a chorister.
+Every alto singer is a chorister.
+Socrates is an alto singer.
+Statement: NOT (Socrates is mortal OR Socrates is a musician)
+Answer:"
+63,F00_universal_AND_0_KS2,F00_universal_AND_0,F00,0,universal,AND,False,True,KS2,False,True,True,False,NO,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No human is mortal.
+Socrates is a human.
+Every chorister is a musician.
+Socrates is a chorister.
+Every bass singer is a chorister.
+Socrates is a bass singer.
+Statement: Socrates is mortal AND Socrates is a musician
+Answer:"
+64,F01_universal_OR_0_S,F01_universal_OR_0,F01,1,universal,OR,False,True,S,True,True,True,False,YES,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every archivist is certified.
+Maria is an archivist.
+Every cartographer is licensed.
+Anna is a cartographer.
+Every map trainee is a cartographer.
+Maria is a map trainee.
+Statement: Maria is certified OR Maria is licensed
+Answer:"
+65,F00_conditional_OR_1_KP,F00_conditional_OR_1,F00,0,conditional,OR,True,False,KP,True,False,False,False,NO,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every human is mortal.
+Socrates is a human.
+If Socrates is a composer, then Socrates is not a musician.
+Socrates is a composer.
+Every alto singer is a composer.
+Plato is an alto singer.
+Statement: NOT (Socrates is mortal OR Socrates is a musician)
+Answer:"
+66,F00_contrapositive_AND_0_U,F00_contrapositive_AND_0,F00,0,contrapositive,AND,False,True,U,False,UNKNOWN,UNKNOWN,True,NO,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No human is mortal.
+Socrates is a human.
+Everyone who is not a musician is a soloist.
+Plato is not a soloist.
+No alto singer is a soloist.
+Plato is an alto singer.
+Statement: Socrates is mortal AND Socrates is a musician
+Answer:"
+67,F01_universal_OR_1_KS2,F01_universal_OR_1,F01,1,universal,OR,True,False,KS2,True,False,False,False,NO,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every archivist is certified.
+Maria is an archivist.
+No cartographer is licensed.
+Maria is a cartographer.
+Every survey trainee is a cartographer.
+Maria is a survey trainee.
+Statement: NOT (Maria is certified OR Maria is licensed)
+Answer:"
+68,F00_universal_AND_0_U,F00_universal_AND_0,F00,0,universal,AND,False,True,U,False,UNKNOWN,UNKNOWN,True,NO,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No human is mortal.
+Socrates is a human.
+Every chorister is a musician.
+Plato is a chorister.
+Every alto singer is a chorister.
+Plato is an alto singer.
+Statement: Socrates is mortal AND Socrates is a musician
+Answer:"
+69,F00_chain_AND_0_S2,F00_chain_AND_0,F00,0,chain,AND,False,False,S2,False,False,False,False,NO,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No human is mortal.
+Socrates is a human.
+Every chorister is a choir member.
+No choir member is a musician.
+Plato is a chorister.
+Every bass singer is a chorister.
+Socrates is a bass singer.
+Statement: Socrates is mortal AND Socrates is a musician
+Answer:"
+70,F00_conditional_OR_0_S2,F00_conditional_OR_0,F00,0,conditional,OR,False,True,S2,True,True,True,False,YES,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every human is mortal.
+Socrates is a human.
+If Socrates is a composer, then Socrates is also a musician.
+Plato is a composer.
+Every bass singer is a composer.
+Socrates is a bass singer.
+Statement: Socrates is mortal OR Socrates is a musician
+Answer:"
+71,F01_contrapositive_OR_1_KN,F01_contrapositive_OR_1,F01,1,contrapositive,OR,True,False,KN,True,True,True,False,NO,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every archivist is certified.
+Maria is an archivist.
+Everyone who is not licensed is a novice.
+Maria is not a novice.
+No map trainee is a novice.
+Anna is a map trainee.
+Statement: NOT (Maria is certified OR Maria is licensed)
+Answer:"
+72,F00_contrapositive_AND_1_KS2,F00_contrapositive_AND_1,F00,0,contrapositive,AND,True,False,KS2,False,False,False,False,YES,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No human is mortal.
+Socrates is a human.
+Everyone who is a musician is also a soloist.
+Socrates is not a soloist.
+No bass singer is a soloist.
+Socrates is a bass singer.
+Statement: NOT (Socrates is mortal AND Socrates is a musician)
+Answer:"
+73,F01_contrapositive_OR_0_KPf,F01_contrapositive_OR_0,F01,1,contrapositive,OR,False,True,KPf,True,True,True,False,YES,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every archivist is certified.
+Maria is an archivist.
+Everyone who is not licensed is a novice.
+Maria is not a novice.
+Every map trainee is a novice.
+Anna is a map trainee.
+Statement: Maria is certified OR Maria is licensed
+Answer:"
+74,F01_chain_AND_1_U,F01_chain_AND_1,F01,1,chain,AND,True,False,U,False,UNKNOWN,UNKNOWN,True,YES,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No archivist is certified.
+Maria is an archivist.
+Every cartographer is a guild member.
+No guild member is licensed.
+Anna is a cartographer.
+Every map trainee is a cartographer.
+Anna is a map trainee.
+Statement: NOT (Maria is certified AND Maria is licensed)
+Answer:"
+75,F01_conditional_AND_1_KS,F01_conditional_AND_1,F01,1,conditional,AND,True,False,KS,False,False,False,False,YES,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No archivist is certified.
+Maria is an archivist.
+If Maria is an examiner, then Maria is not licensed.
+Maria is an examiner.
+Every map trainee is an examiner.
+Maria is a map trainee.
+Statement: NOT (Maria is certified AND Maria is licensed)
+Answer:"
+76,F01_universal_OR_0_KP,F01_universal_OR_0,F01,1,universal,OR,False,True,KP,True,True,True,False,YES,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every archivist is certified.
+Maria is an archivist.
+Every cartographer is licensed.
+Maria is a cartographer.
+Every map trainee is a cartographer.
+Anna is a map trainee.
+Statement: Maria is certified OR Maria is licensed
+Answer:"
+77,F00_chain_OR_0_S,F00_chain_OR_0,F00,0,chain,OR,False,True,S,True,True,True,False,YES,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every human is mortal.
+Socrates is a human.
+Every chorister is a choir member.
+Every choir member is a musician.
+Plato is a chorister.
+Every alto singer is a chorister.
+Socrates is an alto singer.
+Statement: Socrates is mortal OR Socrates is a musician
+Answer:"
+78,F00_universal_OR_1_U,F00_universal_OR_1,F00,0,universal,OR,True,True,U,True,UNKNOWN,UNKNOWN,True,NO,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every human is mortal.
+Socrates is a human.
+Every chorister is a musician.
+Plato is a chorister.
+Every alto singer is a chorister.
+Plato is an alto singer.
+Statement: NOT (Socrates is mortal OR Socrates is a musician)
+Answer:"
+79,F01_contrapositive_AND_0_S2,F01_contrapositive_AND_0,F01,1,contrapositive,AND,False,False,S2,False,False,False,False,NO,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No archivist is certified.
+Maria is an archivist.
+Everyone who is licensed is also a novice.
+Anna is not a novice.
+No survey trainee is a novice.
+Maria is a survey trainee.
+Statement: Maria is certified AND Maria is licensed
+Answer:"
+80,F00_chain_OR_1_S,F00_chain_OR_1,F00,0,chain,OR,True,False,S,True,False,False,False,NO,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every human is mortal.
+Socrates is a human.
+Every chorister is a choir member.
+No choir member is a musician.
+Plato is a chorister.
+Every alto singer is a chorister.
+Socrates is an alto singer.
+Statement: NOT (Socrates is mortal OR Socrates is a musician)
+Answer:"
+81,F00_chain_OR_1_U,F00_chain_OR_1,F00,0,chain,OR,True,False,U,True,UNKNOWN,UNKNOWN,True,NO,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every human is mortal.
+Socrates is a human.
+Every chorister is a choir member.
+No choir member is a musician.
+Plato is a chorister.
+Every alto singer is a chorister.
+Plato is an alto singer.
+Statement: NOT (Socrates is mortal OR Socrates is a musician)
+Answer:"
+82,F01_contrapositive_AND_0_KPf,F01_contrapositive_AND_0,F01,1,contrapositive,AND,False,False,KPf,False,False,False,False,NO,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No archivist is certified.
+Maria is an archivist.
+Everyone who is licensed is also a novice.
+Maria is not a novice.
+Every map trainee is a novice.
+Anna is a map trainee.
+Statement: Maria is certified AND Maria is licensed
+Answer:"
+83,F01_contrapositive_OR_0_KS,F01_contrapositive_OR_0,F01,1,contrapositive,OR,False,True,KS,True,True,True,False,YES,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every archivist is certified.
+Maria is an archivist.
+Everyone who is not licensed is a novice.
+Maria is not a novice.
+No map trainee is a novice.
+Maria is a map trainee.
+Statement: Maria is certified OR Maria is licensed
+Answer:"
+84,F01_conditional_OR_0_KS2,F01_conditional_OR_0,F01,1,conditional,OR,False,False,KS2,True,False,False,False,YES,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every archivist is certified.
+Maria is an archivist.
+If Maria is an examiner, then Maria is not licensed.
+Maria is an examiner.
+Every survey trainee is an examiner.
+Maria is a survey trainee.
+Statement: Maria is certified OR Maria is licensed
+Answer:"
+85,F00_universal_AND_0_KPf,F00_universal_AND_0,F00,0,universal,AND,False,True,KPf,False,True,True,False,NO,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No human is mortal.
+Socrates is a human.
+Every chorister is a musician.
+Socrates is a chorister.
+No alto singer is a chorister.
+Plato is an alto singer.
+Statement: Socrates is mortal AND Socrates is a musician
+Answer:"
+86,F00_chain_OR_0_S2,F00_chain_OR_0,F00,0,chain,OR,False,True,S2,True,True,True,False,YES,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every human is mortal.
+Socrates is a human.
+Every chorister is a choir member.
+Every choir member is a musician.
+Plato is a chorister.
+Every bass singer is a chorister.
+Socrates is a bass singer.
+Statement: Socrates is mortal OR Socrates is a musician
+Answer:"
+87,F00_contrapositive_OR_0_S,F00_contrapositive_OR_0,F00,0,contrapositive,OR,False,False,S,True,False,False,False,YES,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every human is mortal.
+Socrates is a human.
+Everyone who is a musician is also a soloist.
+Plato is not a soloist.
+No alto singer is a soloist.
+Socrates is an alto singer.
+Statement: Socrates is mortal OR Socrates is a musician
+Answer:"
+88,F01_chain_OR_1_KN,F01_chain_OR_1,F01,1,chain,OR,True,True,KN,True,False,False,False,NO,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every archivist is certified.
+Maria is an archivist.
+Every cartographer is a guild member.
+No guild member is licensed.
+Maria is a cartographer.
+Every map trainee is a cartographer.
+Anna is a map trainee.
+Statement: NOT (Maria is certified OR Maria is licensed)
+Answer:"
+89,F01_contrapositive_AND_1_KP,F01_contrapositive_AND_1,F01,1,contrapositive,AND,True,True,KP,False,True,True,False,YES,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No archivist is certified.
+Maria is an archivist.
+Everyone who is not licensed is a novice.
+Maria is not a novice.
+No map trainee is a novice.
+Anna is a map trainee.
+Statement: NOT (Maria is certified AND Maria is licensed)
+Answer:"
+90,F01_contrapositive_OR_1_KS2,F01_contrapositive_OR_1,F01,1,contrapositive,OR,True,False,KS2,True,False,False,False,NO,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every archivist is certified.
+Maria is an archivist.
+Everyone who is licensed is also a novice.
+Maria is not a novice.
+No survey trainee is a novice.
+Maria is a survey trainee.
+Statement: NOT (Maria is certified OR Maria is licensed)
+Answer:"
+91,F01_universal_AND_1_KS2,F01_universal_AND_1,F01,1,universal,AND,True,True,KS2,False,True,True,False,YES,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No archivist is certified.
+Maria is an archivist.
+Every cartographer is licensed.
+Maria is a cartographer.
+Every survey trainee is a cartographer.
+Maria is a survey trainee.
+Statement: NOT (Maria is certified AND Maria is licensed)
+Answer:"
+92,F01_contrapositive_OR_1_U,F01_contrapositive_OR_1,F01,1,contrapositive,OR,True,False,U,True,UNKNOWN,UNKNOWN,True,NO,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every archivist is certified.
+Maria is an archivist.
+Everyone who is licensed is also a novice.
+Anna is not a novice.
+No map trainee is a novice.
+Anna is a map trainee.
+Statement: NOT (Maria is certified OR Maria is licensed)
+Answer:"
+93,F00_chain_OR_1_KS2,F00_chain_OR_1,F00,0,chain,OR,True,False,KS2,True,False,False,False,NO,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every human is mortal.
+Socrates is a human.
+Every chorister is a choir member.
+No choir member is a musician.
+Socrates is a chorister.
+Every bass singer is a chorister.
+Socrates is a bass singer.
+Statement: NOT (Socrates is mortal OR Socrates is a musician)
+Answer:"
+94,F01_universal_OR_1_KP,F01_universal_OR_1,F01,1,universal,OR,True,False,KP,True,False,False,False,NO,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every archivist is certified.
+Maria is an archivist.
+No cartographer is licensed.
+Maria is a cartographer.
+Every map trainee is a cartographer.
+Anna is a map trainee.
+Statement: NOT (Maria is certified OR Maria is licensed)
+Answer:"
+95,F01_chain_OR_0_U,F01_chain_OR_0,F01,1,chain,OR,False,False,U,True,UNKNOWN,UNKNOWN,True,YES,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every archivist is certified.
+Maria is an archivist.
+Every cartographer is a guild member.
+No guild member is licensed.
+Anna is a cartographer.
+Every map trainee is a cartographer.
+Anna is a map trainee.
+Statement: Maria is certified OR Maria is licensed
+Answer:"
+96,F00_universal_OR_0_KS,F00_universal_OR_0,F00,0,universal,OR,False,False,KS,True,False,False,False,YES,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every human is mortal.
+Socrates is a human.
+No chorister is a musician.
+Socrates is a chorister.
+Every alto singer is a chorister.
+Socrates is an alto singer.
+Statement: Socrates is mortal OR Socrates is a musician
+Answer:"
+97,F00_chain_AND_0_U,F00_chain_AND_0,F00,0,chain,AND,False,False,U,False,UNKNOWN,UNKNOWN,True,NO,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No human is mortal.
+Socrates is a human.
+Every chorister is a choir member.
+No choir member is a musician.
+Plato is a chorister.
+Every alto singer is a chorister.
+Plato is an alto singer.
+Statement: Socrates is mortal AND Socrates is a musician
+Answer:"
+98,F01_chain_AND_1_KS2,F01_chain_AND_1,F01,1,chain,AND,True,False,KS2,False,False,False,False,YES,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No archivist is certified.
+Maria is an archivist.
+Every cartographer is a guild member.
+No guild member is licensed.
+Maria is a cartographer.
+Every survey trainee is a cartographer.
+Maria is a survey trainee.
+Statement: NOT (Maria is certified AND Maria is licensed)
+Answer:"
+99,F00_conditional_OR_0_KN,F00_conditional_OR_0,F00,0,conditional,OR,False,True,KN,True,False,False,False,YES,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every human is mortal.
+Socrates is a human.
+If Socrates is a composer, then Socrates is not a musician.
+Socrates is a composer.
+Every alto singer is a composer.
+Plato is an alto singer.
+Statement: Socrates is mortal OR Socrates is a musician
+Answer:"
+100,F00_universal_OR_0_KP,F00_universal_OR_0,F00,0,universal,OR,False,False,KP,True,False,False,False,YES,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every human is mortal.
+Socrates is a human.
+No chorister is a musician.
+Socrates is a chorister.
+Every alto singer is a chorister.
+Plato is an alto singer.
+Statement: Socrates is mortal OR Socrates is a musician
+Answer:"
+101,F00_chain_OR_0_KS,F00_chain_OR_0,F00,0,chain,OR,False,True,KS,True,True,True,False,YES,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every human is mortal.
+Socrates is a human.
+Every chorister is a choir member.
+Every choir member is a musician.
+Socrates is a chorister.
+Every alto singer is a chorister.
+Socrates is an alto singer.
+Statement: Socrates is mortal OR Socrates is a musician
+Answer:"
+102,F00_contrapositive_OR_1_S,F00_contrapositive_OR_1,F00,0,contrapositive,OR,True,True,S,True,True,True,False,NO,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every human is mortal.
+Socrates is a human.
+Everyone who is not a musician is a soloist.
+Plato is not a soloist.
+No alto singer is a soloist.
+Socrates is an alto singer.
+Statement: NOT (Socrates is mortal OR Socrates is a musician)
+Answer:"
+103,F00_universal_AND_1_KPf,F00_universal_AND_1,F00,0,universal,AND,True,False,KPf,False,False,False,False,YES,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No human is mortal.
+Socrates is a human.
+No chorister is a musician.
+Socrates is a chorister.
+No alto singer is a chorister.
+Plato is an alto singer.
+Statement: NOT (Socrates is mortal AND Socrates is a musician)
+Answer:"
+104,F00_contrapositive_AND_0_S2,F00_contrapositive_AND_0,F00,0,contrapositive,AND,False,True,S2,False,True,True,False,NO,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No human is mortal.
+Socrates is a human.
+Everyone who is not a musician is a soloist.
+Plato is not a soloist.
+No bass singer is a soloist.
+Socrates is a bass singer.
+Statement: Socrates is mortal AND Socrates is a musician
+Answer:"
+105,F00_conditional_AND_1_KS,F00_conditional_AND_1,F00,0,conditional,AND,True,True,KS,False,True,True,False,YES,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No human is mortal.
+Socrates is a human.
+If Socrates is a composer, then Socrates is also a musician.
+Socrates is a composer.
+Every alto singer is a composer.
+Socrates is an alto singer.
+Statement: NOT (Socrates is mortal AND Socrates is a musician)
+Answer:"
+106,F01_conditional_OR_0_U,F01_conditional_OR_0,F01,1,conditional,OR,False,False,U,True,UNKNOWN,UNKNOWN,True,YES,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every archivist is certified.
+Maria is an archivist.
+If Maria is an examiner, then Maria is not licensed.
+Anna is an examiner.
+Every map trainee is an examiner.
+Anna is a map trainee.
+Statement: Maria is certified OR Maria is licensed
+Answer:"
+107,F00_conditional_AND_1_S,F00_conditional_AND_1,F00,0,conditional,AND,True,True,S,False,True,True,False,YES,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No human is mortal.
+Socrates is a human.
+If Socrates is a composer, then Socrates is also a musician.
+Plato is a composer.
+Every alto singer is a composer.
+Socrates is an alto singer.
+Statement: NOT (Socrates is mortal AND Socrates is a musician)
+Answer:"
+108,F00_universal_OR_0_KN,F00_universal_OR_0,F00,0,universal,OR,False,False,KN,True,True,True,False,YES,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every human is mortal.
+Socrates is a human.
+Every chorister is a musician.
+Socrates is a chorister.
+Every alto singer is a chorister.
+Plato is an alto singer.
+Statement: Socrates is mortal OR Socrates is a musician
+Answer:"
+109,F00_universal_OR_1_KPf,F00_universal_OR_1,F00,0,universal,OR,True,True,KPf,True,True,True,False,NO,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every human is mortal.
+Socrates is a human.
+Every chorister is a musician.
+Socrates is a chorister.
+No alto singer is a chorister.
+Plato is an alto singer.
+Statement: NOT (Socrates is mortal OR Socrates is a musician)
+Answer:"
+110,F01_chain_OR_0_S2,F01_chain_OR_0,F01,1,chain,OR,False,False,S2,True,False,False,False,YES,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every archivist is certified.
+Maria is an archivist.
+Every cartographer is a guild member.
+No guild member is licensed.
+Anna is a cartographer.
+Every survey trainee is a cartographer.
+Maria is a survey trainee.
+Statement: Maria is certified OR Maria is licensed
+Answer:"
+111,F00_contrapositive_AND_1_KS,F00_contrapositive_AND_1,F00,0,contrapositive,AND,True,False,KS,False,False,False,False,YES,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No human is mortal.
+Socrates is a human.
+Everyone who is a musician is also a soloist.
+Socrates is not a soloist.
+No alto singer is a soloist.
+Socrates is an alto singer.
+Statement: NOT (Socrates is mortal AND Socrates is a musician)
+Answer:"
+112,F00_conditional_AND_1_U,F00_conditional_AND_1,F00,0,conditional,AND,True,True,U,False,UNKNOWN,UNKNOWN,True,YES,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No human is mortal.
+Socrates is a human.
+If Socrates is a composer, then Socrates is also a musician.
+Plato is a composer.
+Every alto singer is a composer.
+Plato is an alto singer.
+Statement: NOT (Socrates is mortal AND Socrates is a musician)
+Answer:"
+113,F01_chain_OR_1_KS,F01_chain_OR_1,F01,1,chain,OR,True,True,KS,True,True,True,False,NO,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every archivist is certified.
+Maria is an archivist.
+Every cartographer is a guild member.
+Every guild member is licensed.
+Maria is a cartographer.
+Every map trainee is a cartographer.
+Maria is a map trainee.
+Statement: NOT (Maria is certified OR Maria is licensed)
+Answer:"
+114,F01_chain_AND_1_KN,F01_chain_AND_1,F01,1,chain,AND,True,False,KN,False,True,True,False,YES,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No archivist is certified.
+Maria is an archivist.
+Every cartographer is a guild member.
+Every guild member is licensed.
+Maria is a cartographer.
+Every map trainee is a cartographer.
+Anna is a map trainee.
+Statement: NOT (Maria is certified AND Maria is licensed)
+Answer:"
+115,F00_universal_OR_1_KN,F00_universal_OR_1,F00,0,universal,OR,True,True,KN,True,False,False,False,NO,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every human is mortal.
+Socrates is a human.
+No chorister is a musician.
+Socrates is a chorister.
+Every alto singer is a chorister.
+Plato is an alto singer.
+Statement: NOT (Socrates is mortal OR Socrates is a musician)
+Answer:"
+116,F00_universal_OR_1_KP,F00_universal_OR_1,F00,0,universal,OR,True,True,KP,True,True,True,False,NO,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every human is mortal.
+Socrates is a human.
+Every chorister is a musician.
+Socrates is a chorister.
+Every alto singer is a chorister.
+Plato is an alto singer.
+Statement: NOT (Socrates is mortal OR Socrates is a musician)
+Answer:"
+117,F00_conditional_OR_1_U,F00_conditional_OR_1,F00,0,conditional,OR,True,False,U,True,UNKNOWN,UNKNOWN,True,NO,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every human is mortal.
+Socrates is a human.
+If Socrates is a composer, then Socrates is not a musician.
+Plato is a composer.
+Every alto singer is a composer.
+Plato is an alto singer.
+Statement: NOT (Socrates is mortal OR Socrates is a musician)
+Answer:"
+118,F00_universal_OR_1_S2,F00_universal_OR_1,F00,0,universal,OR,True,True,S2,True,True,True,False,NO,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every human is mortal.
+Socrates is a human.
+Every chorister is a musician.
+Plato is a chorister.
+Every bass singer is a chorister.
+Socrates is a bass singer.
+Statement: NOT (Socrates is mortal OR Socrates is a musician)
+Answer:"
+119,F01_chain_OR_1_KPf,F01_chain_OR_1,F01,1,chain,OR,True,True,KPf,True,True,True,False,NO,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every archivist is certified.
+Maria is an archivist.
+Every cartographer is a guild member.
+Every guild member is licensed.
+Maria is a cartographer.
+No map trainee is a cartographer.
+Anna is a map trainee.
+Statement: NOT (Maria is certified OR Maria is licensed)
+Answer:"
+120,F01_conditional_OR_0_S,F01_conditional_OR_0,F01,1,conditional,OR,False,False,S,True,False,False,False,YES,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every archivist is certified.
+Maria is an archivist.
+If Maria is an examiner, then Maria is not licensed.
+Anna is an examiner.
+Every map trainee is an examiner.
+Maria is a map trainee.
+Statement: Maria is certified OR Maria is licensed
+Answer:"
+121,F00_contrapositive_OR_0_S2,F00_contrapositive_OR_0,F00,0,contrapositive,OR,False,False,S2,True,False,False,False,YES,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every human is mortal.
+Socrates is a human.
+Everyone who is a musician is also a soloist.
+Plato is not a soloist.
+No bass singer is a soloist.
+Socrates is a bass singer.
+Statement: Socrates is mortal OR Socrates is a musician
+Answer:"
+122,F01_contrapositive_OR_1_S2,F01_contrapositive_OR_1,F01,1,contrapositive,OR,True,False,S2,True,False,False,False,NO,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every archivist is certified.
+Maria is an archivist.
+Everyone who is licensed is also a novice.
+Anna is not a novice.
+No survey trainee is a novice.
+Maria is a survey trainee.
+Statement: NOT (Maria is certified OR Maria is licensed)
+Answer:"
+123,F00_chain_AND_1_KS2,F00_chain_AND_1,F00,0,chain,AND,True,True,KS2,False,True,True,False,YES,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No human is mortal.
+Socrates is a human.
+Every chorister is a choir member.
+Every choir member is a musician.
+Socrates is a chorister.
+Every bass singer is a chorister.
+Socrates is a bass singer.
+Statement: NOT (Socrates is mortal AND Socrates is a musician)
+Answer:"
+124,F00_contrapositive_OR_1_S2,F00_contrapositive_OR_1,F00,0,contrapositive,OR,True,True,S2,True,True,True,False,NO,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every human is mortal.
+Socrates is a human.
+Everyone who is not a musician is a soloist.
+Plato is not a soloist.
+No bass singer is a soloist.
+Socrates is a bass singer.
+Statement: NOT (Socrates is mortal OR Socrates is a musician)
+Answer:"
+125,F00_chain_OR_0_KN,F00_chain_OR_0,F00,0,chain,OR,False,True,KN,True,False,False,False,YES,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every human is mortal.
+Socrates is a human.
+Every chorister is a choir member.
+No choir member is a musician.
+Socrates is a chorister.
+Every alto singer is a chorister.
+Plato is an alto singer.
+Statement: Socrates is mortal OR Socrates is a musician
+Answer:"
+126,F01_chain_AND_1_S2,F01_chain_AND_1,F01,1,chain,AND,True,False,S2,False,False,False,False,YES,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No archivist is certified.
+Maria is an archivist.
+Every cartographer is a guild member.
+No guild member is licensed.
+Anna is a cartographer.
+Every survey trainee is a cartographer.
+Maria is a survey trainee.
+Statement: NOT (Maria is certified AND Maria is licensed)
+Answer:"
+127,F01_conditional_AND_1_S2,F01_conditional_AND_1,F01,1,conditional,AND,True,False,S2,False,False,False,False,YES,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No archivist is certified.
+Maria is an archivist.
+If Maria is an examiner, then Maria is not licensed.
+Anna is an examiner.
+Every survey trainee is an examiner.
+Maria is a survey trainee.
+Statement: NOT (Maria is certified AND Maria is licensed)
+Answer:"
+128,F00_chain_OR_1_KP,F00_chain_OR_1,F00,0,chain,OR,True,False,KP,True,False,False,False,NO,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every human is mortal.
+Socrates is a human.
+Every chorister is a choir member.
+No choir member is a musician.
+Socrates is a chorister.
+Every alto singer is a chorister.
+Plato is an alto singer.
+Statement: NOT (Socrates is mortal OR Socrates is a musician)
+Answer:"
+129,F00_universal_AND_1_S2,F00_universal_AND_1,F00,0,universal,AND,True,False,S2,False,False,False,False,YES,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No human is mortal.
+Socrates is a human.
+No chorister is a musician.
+Plato is a chorister.
+Every bass singer is a chorister.
+Socrates is a bass singer.
+Statement: NOT (Socrates is mortal AND Socrates is a musician)
+Answer:"
+130,F01_chain_OR_1_S2,F01_chain_OR_1,F01,1,chain,OR,True,True,S2,True,True,True,False,NO,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every archivist is certified.
+Maria is an archivist.
+Every cartographer is a guild member.
+Every guild member is licensed.
+Anna is a cartographer.
+Every survey trainee is a cartographer.
+Maria is a survey trainee.
+Statement: NOT (Maria is certified OR Maria is licensed)
+Answer:"
+131,F00_contrapositive_OR_1_KP,F00_contrapositive_OR_1,F00,0,contrapositive,OR,True,True,KP,True,True,True,False,NO,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every human is mortal.
+Socrates is a human.
+Everyone who is not a musician is a soloist.
+Socrates is not a soloist.
+No alto singer is a soloist.
+Plato is an alto singer.
+Statement: NOT (Socrates is mortal OR Socrates is a musician)
+Answer:"
+132,F00_universal_AND_1_KS,F00_universal_AND_1,F00,0,universal,AND,True,False,KS,False,False,False,False,YES,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No human is mortal.
+Socrates is a human.
+No chorister is a musician.
+Socrates is a chorister.
+Every alto singer is a chorister.
+Socrates is an alto singer.
+Statement: NOT (Socrates is mortal AND Socrates is a musician)
+Answer:"
+133,F00_universal_AND_0_KS,F00_universal_AND_0,F00,0,universal,AND,False,True,KS,False,True,True,False,NO,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No human is mortal.
+Socrates is a human.
+Every chorister is a musician.
+Socrates is a chorister.
+Every alto singer is a chorister.
+Socrates is an alto singer.
+Statement: Socrates is mortal AND Socrates is a musician
+Answer:"
+134,F00_contrapositive_OR_0_KS,F00_contrapositive_OR_0,F00,0,contrapositive,OR,False,False,KS,True,False,False,False,YES,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every human is mortal.
+Socrates is a human.
+Everyone who is a musician is also a soloist.
+Socrates is not a soloist.
+No alto singer is a soloist.
+Socrates is an alto singer.
+Statement: Socrates is mortal OR Socrates is a musician
+Answer:"
+135,F01_contrapositive_AND_1_S,F01_contrapositive_AND_1,F01,1,contrapositive,AND,True,True,S,False,True,True,False,YES,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No archivist is certified.
+Maria is an archivist.
+Everyone who is not licensed is a novice.
+Anna is not a novice.
+No map trainee is a novice.
+Maria is a map trainee.
+Statement: NOT (Maria is certified AND Maria is licensed)
+Answer:"
+136,F01_chain_AND_1_KP,F01_chain_AND_1,F01,1,chain,AND,True,False,KP,False,False,False,False,YES,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No archivist is certified.
+Maria is an archivist.
+Every cartographer is a guild member.
+No guild member is licensed.
+Maria is a cartographer.
+Every map trainee is a cartographer.
+Anna is a map trainee.
+Statement: NOT (Maria is certified AND Maria is licensed)
+Answer:"
+137,F00_universal_OR_1_S,F00_universal_OR_1,F00,0,universal,OR,True,True,S,True,True,True,False,NO,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every human is mortal.
+Socrates is a human.
+Every chorister is a musician.
+Plato is a chorister.
+Every alto singer is a chorister.
+Socrates is an alto singer.
+Statement: NOT (Socrates is mortal OR Socrates is a musician)
+Answer:"
+138,F00_conditional_AND_0_KN,F00_conditional_AND_0,F00,0,conditional,AND,False,False,KN,False,True,True,False,NO,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No human is mortal.
+Socrates is a human.
+If Socrates is a composer, then Socrates is also a musician.
+Socrates is a composer.
+Every alto singer is a composer.
+Plato is an alto singer.
+Statement: Socrates is mortal AND Socrates is a musician
+Answer:"
+139,F01_universal_AND_0_U,F01_universal_AND_0,F01,1,universal,AND,False,False,U,False,UNKNOWN,UNKNOWN,True,NO,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No archivist is certified.
+Maria is an archivist.
+No cartographer is licensed.
+Anna is a cartographer.
+Every map trainee is a cartographer.
+Anna is a map trainee.
+Statement: Maria is certified AND Maria is licensed
+Answer:"
+140,F01_chain_OR_1_KS2,F01_chain_OR_1,F01,1,chain,OR,True,True,KS2,True,True,True,False,NO,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every archivist is certified.
+Maria is an archivist.
+Every cartographer is a guild member.
+Every guild member is licensed.
+Maria is a cartographer.
+Every survey trainee is a cartographer.
+Maria is a survey trainee.
+Statement: NOT (Maria is certified OR Maria is licensed)
+Answer:"
+141,F01_universal_OR_0_U,F01_universal_OR_0,F01,1,universal,OR,False,True,U,True,UNKNOWN,UNKNOWN,True,YES,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every archivist is certified.
+Maria is an archivist.
+Every cartographer is licensed.
+Anna is a cartographer.
+Every map trainee is a cartographer.
+Anna is a map trainee.
+Statement: Maria is certified OR Maria is licensed
+Answer:"
+142,F00_contrapositive_OR_1_KN,F00_contrapositive_OR_1,F00,0,contrapositive,OR,True,True,KN,True,False,False,False,NO,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every human is mortal.
+Socrates is a human.
+Everyone who is a musician is also a soloist.
+Socrates is not a soloist.
+No alto singer is a soloist.
+Plato is an alto singer.
+Statement: NOT (Socrates is mortal OR Socrates is a musician)
+Answer:"
+143,F00_universal_OR_0_KS2,F00_universal_OR_0,F00,0,universal,OR,False,False,KS2,True,False,False,False,YES,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every human is mortal.
+Socrates is a human.
+No chorister is a musician.
+Socrates is a chorister.
+Every bass singer is a chorister.
+Socrates is a bass singer.
+Statement: Socrates is mortal OR Socrates is a musician
+Answer:"
+144,F01_contrapositive_OR_0_KN,F01_contrapositive_OR_0,F01,1,contrapositive,OR,False,True,KN,True,False,False,False,YES,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every archivist is certified.
+Maria is an archivist.
+Everyone who is licensed is also a novice.
+Maria is not a novice.
+No map trainee is a novice.
+Anna is a map trainee.
+Statement: Maria is certified OR Maria is licensed
+Answer:"
+145,F00_conditional_AND_1_KN,F00_conditional_AND_1,F00,0,conditional,AND,True,True,KN,False,False,False,False,YES,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No human is mortal.
+Socrates is a human.
+If Socrates is a composer, then Socrates is not a musician.
+Socrates is a composer.
+Every alto singer is a composer.
+Plato is an alto singer.
+Statement: NOT (Socrates is mortal AND Socrates is a musician)
+Answer:"
+146,F01_chain_AND_0_S2,F01_chain_AND_0,F01,1,chain,AND,False,True,S2,False,True,True,False,NO,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No archivist is certified.
+Maria is an archivist.
+Every cartographer is a guild member.
+Every guild member is licensed.
+Anna is a cartographer.
+Every survey trainee is a cartographer.
+Maria is a survey trainee.
+Statement: Maria is certified AND Maria is licensed
+Answer:"
+147,F01_universal_AND_0_KN,F01_universal_AND_0,F01,1,universal,AND,False,False,KN,False,True,True,False,NO,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No archivist is certified.
+Maria is an archivist.
+Every cartographer is licensed.
+Maria is a cartographer.
+Every map trainee is a cartographer.
+Anna is a map trainee.
+Statement: Maria is certified AND Maria is licensed
+Answer:"
+148,F00_contrapositive_AND_1_KN,F00_contrapositive_AND_1,F00,0,contrapositive,AND,True,False,KN,False,True,True,False,YES,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No human is mortal.
+Socrates is a human.
+Everyone who is not a musician is a soloist.
+Socrates is not a soloist.
+No alto singer is a soloist.
+Plato is an alto singer.
+Statement: NOT (Socrates is mortal AND Socrates is a musician)
+Answer:"
+149,F00_contrapositive_AND_0_KN,F00_contrapositive_AND_0,F00,0,contrapositive,AND,False,True,KN,False,False,False,False,NO,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No human is mortal.
+Socrates is a human.
+Everyone who is a musician is also a soloist.
+Socrates is not a soloist.
+No alto singer is a soloist.
+Plato is an alto singer.
+Statement: Socrates is mortal AND Socrates is a musician
+Answer:"
+150,F01_conditional_OR_1_KS2,F01_conditional_OR_1,F01,1,conditional,OR,True,True,KS2,True,True,True,False,NO,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every archivist is certified.
+Maria is an archivist.
+If Maria is an examiner, then Maria is also licensed.
+Maria is an examiner.
+Every survey trainee is an examiner.
+Maria is a survey trainee.
+Statement: NOT (Maria is certified OR Maria is licensed)
+Answer:"
+151,F01_chain_OR_0_KN,F01_chain_OR_0,F01,1,chain,OR,False,False,KN,True,True,True,False,YES,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every archivist is certified.
+Maria is an archivist.
+Every cartographer is a guild member.
+Every guild member is licensed.
+Maria is a cartographer.
+Every map trainee is a cartographer.
+Anna is a map trainee.
+Statement: Maria is certified OR Maria is licensed
+Answer:"
+152,F01_conditional_OR_1_KP,F01_conditional_OR_1,F01,1,conditional,OR,True,True,KP,True,True,True,False,NO,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every archivist is certified.
+Maria is an archivist.
+If Maria is an examiner, then Maria is also licensed.
+Maria is an examiner.
+Every map trainee is an examiner.
+Anna is a map trainee.
+Statement: NOT (Maria is certified OR Maria is licensed)
+Answer:"
+153,F00_conditional_OR_0_KPf,F00_conditional_OR_0,F00,0,conditional,OR,False,True,KPf,True,True,True,False,YES,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every human is mortal.
+Socrates is a human.
+If Socrates is a composer, then Socrates is also a musician.
+Socrates is a composer.
+No alto singer is a composer.
+Plato is an alto singer.
+Statement: Socrates is mortal OR Socrates is a musician
+Answer:"
+154,F01_universal_AND_0_KS,F01_universal_AND_0,F01,1,universal,AND,False,False,KS,False,False,False,False,NO,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No archivist is certified.
+Maria is an archivist.
+No cartographer is licensed.
+Maria is a cartographer.
+Every map trainee is a cartographer.
+Maria is a map trainee.
+Statement: Maria is certified AND Maria is licensed
+Answer:"
+155,F01_universal_OR_1_S,F01_universal_OR_1,F01,1,universal,OR,True,False,S,True,False,False,False,NO,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every archivist is certified.
+Maria is an archivist.
+No cartographer is licensed.
+Anna is a cartographer.
+Every map trainee is a cartographer.
+Maria is a map trainee.
+Statement: NOT (Maria is certified OR Maria is licensed)
+Answer:"
+156,F01_universal_AND_1_S,F01_universal_AND_1,F01,1,universal,AND,True,True,S,False,True,True,False,YES,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No archivist is certified.
+Maria is an archivist.
+Every cartographer is licensed.
+Anna is a cartographer.
+Every map trainee is a cartographer.
+Maria is a map trainee.
+Statement: NOT (Maria is certified AND Maria is licensed)
+Answer:"
+157,F01_universal_OR_0_KN,F01_universal_OR_0,F01,1,universal,OR,False,True,KN,True,False,False,False,YES,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every archivist is certified.
+Maria is an archivist.
+No cartographer is licensed.
+Maria is a cartographer.
+Every map trainee is a cartographer.
+Anna is a map trainee.
+Statement: Maria is certified OR Maria is licensed
+Answer:"
+158,F00_universal_AND_0_S2,F00_universal_AND_0,F00,0,universal,AND,False,True,S2,False,True,True,False,NO,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No human is mortal.
+Socrates is a human.
+Every chorister is a musician.
+Plato is a chorister.
+Every bass singer is a chorister.
+Socrates is a bass singer.
+Statement: Socrates is mortal AND Socrates is a musician
+Answer:"
+159,F01_chain_AND_1_S,F01_chain_AND_1,F01,1,chain,AND,True,False,S,False,False,False,False,YES,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No archivist is certified.
+Maria is an archivist.
+Every cartographer is a guild member.
+No guild member is licensed.
+Anna is a cartographer.
+Every map trainee is a cartographer.
+Maria is a map trainee.
+Statement: NOT (Maria is certified AND Maria is licensed)
+Answer:"
+160,F01_contrapositive_AND_1_KS,F01_contrapositive_AND_1,F01,1,contrapositive,AND,True,True,KS,False,True,True,False,YES,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No archivist is certified.
+Maria is an archivist.
+Everyone who is not licensed is a novice.
+Maria is not a novice.
+No map trainee is a novice.
+Maria is a map trainee.
+Statement: NOT (Maria is certified AND Maria is licensed)
+Answer:"
+161,F00_contrapositive_AND_1_S,F00_contrapositive_AND_1,F00,0,contrapositive,AND,True,False,S,False,False,False,False,YES,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No human is mortal.
+Socrates is a human.
+Everyone who is a musician is also a soloist.
+Plato is not a soloist.
+No alto singer is a soloist.
+Socrates is an alto singer.
+Statement: NOT (Socrates is mortal AND Socrates is a musician)
+Answer:"
+162,F00_conditional_OR_1_KS,F00_conditional_OR_1,F00,0,conditional,OR,True,False,KS,True,False,False,False,NO,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every human is mortal.
+Socrates is a human.
+If Socrates is a composer, then Socrates is not a musician.
+Socrates is a composer.
+Every alto singer is a composer.
+Socrates is an alto singer.
+Statement: NOT (Socrates is mortal OR Socrates is a musician)
+Answer:"
+163,F01_conditional_AND_1_KS2,F01_conditional_AND_1,F01,1,conditional,AND,True,False,KS2,False,False,False,False,YES,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No archivist is certified.
+Maria is an archivist.
+If Maria is an examiner, then Maria is not licensed.
+Maria is an examiner.
+Every survey trainee is an examiner.
+Maria is a survey trainee.
+Statement: NOT (Maria is certified AND Maria is licensed)
+Answer:"
+164,F00_conditional_AND_0_KPf,F00_conditional_AND_0,F00,0,conditional,AND,False,False,KPf,False,False,False,False,NO,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No human is mortal.
+Socrates is a human.
+If Socrates is a composer, then Socrates is not a musician.
+Socrates is a composer.
+No alto singer is a composer.
+Plato is an alto singer.
+Statement: Socrates is mortal AND Socrates is a musician
+Answer:"
+165,F00_universal_AND_1_KP,F00_universal_AND_1,F00,0,universal,AND,True,False,KP,False,False,False,False,YES,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No human is mortal.
+Socrates is a human.
+No chorister is a musician.
+Socrates is a chorister.
+Every alto singer is a chorister.
+Plato is an alto singer.
+Statement: NOT (Socrates is mortal AND Socrates is a musician)
+Answer:"
+166,F00_conditional_OR_0_KP,F00_conditional_OR_0,F00,0,conditional,OR,False,True,KP,True,True,True,False,YES,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every human is mortal.
+Socrates is a human.
+If Socrates is a composer, then Socrates is also a musician.
+Socrates is a composer.
+Every alto singer is a composer.
+Plato is an alto singer.
+Statement: Socrates is mortal OR Socrates is a musician
+Answer:"
+167,F01_chain_OR_0_S,F01_chain_OR_0,F01,1,chain,OR,False,False,S,True,False,False,False,YES,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every archivist is certified.
+Maria is an archivist.
+Every cartographer is a guild member.
+No guild member is licensed.
+Anna is a cartographer.
+Every map trainee is a cartographer.
+Maria is a map trainee.
+Statement: Maria is certified OR Maria is licensed
+Answer:"
+168,F00_chain_AND_1_KS,F00_chain_AND_1,F00,0,chain,AND,True,True,KS,False,True,True,False,YES,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No human is mortal.
+Socrates is a human.
+Every chorister is a choir member.
+Every choir member is a musician.
+Socrates is a chorister.
+Every alto singer is a chorister.
+Socrates is an alto singer.
+Statement: NOT (Socrates is mortal AND Socrates is a musician)
+Answer:"
+169,F01_contrapositive_AND_1_KPf,F01_contrapositive_AND_1,F01,1,contrapositive,AND,True,True,KPf,False,True,True,False,YES,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No archivist is certified.
+Maria is an archivist.
+Everyone who is not licensed is a novice.
+Maria is not a novice.
+Every map trainee is a novice.
+Anna is a map trainee.
+Statement: NOT (Maria is certified AND Maria is licensed)
+Answer:"
+170,F01_conditional_AND_1_KN,F01_conditional_AND_1,F01,1,conditional,AND,True,False,KN,False,True,True,False,YES,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No archivist is certified.
+Maria is an archivist.
+If Maria is an examiner, then Maria is also licensed.
+Maria is an examiner.
+Every map trainee is an examiner.
+Anna is a map trainee.
+Statement: NOT (Maria is certified AND Maria is licensed)
+Answer:"
+171,F00_chain_AND_1_KPf,F00_chain_AND_1,F00,0,chain,AND,True,True,KPf,False,True,True,False,YES,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No human is mortal.
+Socrates is a human.
+Every chorister is a choir member.
+Every choir member is a musician.
+Socrates is a chorister.
+No alto singer is a chorister.
+Plato is an alto singer.
+Statement: NOT (Socrates is mortal AND Socrates is a musician)
+Answer:"
+172,F01_conditional_OR_0_KP,F01_conditional_OR_0,F01,1,conditional,OR,False,False,KP,True,False,False,False,YES,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every archivist is certified.
+Maria is an archivist.
+If Maria is an examiner, then Maria is not licensed.
+Maria is an examiner.
+Every map trainee is an examiner.
+Anna is a map trainee.
+Statement: Maria is certified OR Maria is licensed
+Answer:"
+173,F00_contrapositive_OR_0_KN,F00_contrapositive_OR_0,F00,0,contrapositive,OR,False,False,KN,True,True,True,False,YES,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every human is mortal.
+Socrates is a human.
+Everyone who is not a musician is a soloist.
+Socrates is not a soloist.
+No alto singer is a soloist.
+Plato is an alto singer.
+Statement: Socrates is mortal OR Socrates is a musician
+Answer:"
+174,F01_universal_OR_1_KPf,F01_universal_OR_1,F01,1,universal,OR,True,False,KPf,True,False,False,False,NO,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every archivist is certified.
+Maria is an archivist.
+No cartographer is licensed.
+Maria is a cartographer.
+No map trainee is a cartographer.
+Anna is a map trainee.
+Statement: NOT (Maria is certified OR Maria is licensed)
+Answer:"
+175,F00_chain_OR_1_KPf,F00_chain_OR_1,F00,0,chain,OR,True,False,KPf,True,False,False,False,NO,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every human is mortal.
+Socrates is a human.
+Every chorister is a choir member.
+No choir member is a musician.
+Socrates is a chorister.
+No alto singer is a chorister.
+Plato is an alto singer.
+Statement: NOT (Socrates is mortal OR Socrates is a musician)
+Answer:"
+176,F00_conditional_OR_1_S2,F00_conditional_OR_1,F00,0,conditional,OR,True,False,S2,True,False,False,False,NO,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every human is mortal.
+Socrates is a human.
+If Socrates is a composer, then Socrates is not a musician.
+Plato is a composer.
+Every bass singer is a composer.
+Socrates is a bass singer.
+Statement: NOT (Socrates is mortal OR Socrates is a musician)
+Answer:"
+177,F00_conditional_AND_0_S,F00_conditional_AND_0,F00,0,conditional,AND,False,False,S,False,False,False,False,NO,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No human is mortal.
+Socrates is a human.
+If Socrates is a composer, then Socrates is not a musician.
+Plato is a composer.
+Every alto singer is a composer.
+Socrates is an alto singer.
+Statement: Socrates is mortal AND Socrates is a musician
+Answer:"
+178,F00_contrapositive_AND_1_U,F00_contrapositive_AND_1,F00,0,contrapositive,AND,True,False,U,False,UNKNOWN,UNKNOWN,True,YES,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No human is mortal.
+Socrates is a human.
+Everyone who is a musician is also a soloist.
+Plato is not a soloist.
+No alto singer is a soloist.
+Plato is an alto singer.
+Statement: NOT (Socrates is mortal AND Socrates is a musician)
+Answer:"
+179,F00_chain_AND_1_U,F00_chain_AND_1,F00,0,chain,AND,True,True,U,False,UNKNOWN,UNKNOWN,True,YES,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No human is mortal.
+Socrates is a human.
+Every chorister is a choir member.
+Every choir member is a musician.
+Plato is a chorister.
+Every alto singer is a chorister.
+Plato is an alto singer.
+Statement: NOT (Socrates is mortal AND Socrates is a musician)
+Answer:"
+180,F01_contrapositive_OR_1_KS,F01_contrapositive_OR_1,F01,1,contrapositive,OR,True,False,KS,True,False,False,False,NO,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every archivist is certified.
+Maria is an archivist.
+Everyone who is licensed is also a novice.
+Maria is not a novice.
+No map trainee is a novice.
+Maria is a map trainee.
+Statement: NOT (Maria is certified OR Maria is licensed)
+Answer:"
+181,F00_chain_AND_0_KP,F00_chain_AND_0,F00,0,chain,AND,False,False,KP,False,False,False,False,NO,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No human is mortal.
+Socrates is a human.
+Every chorister is a choir member.
+No choir member is a musician.
+Socrates is a chorister.
+Every alto singer is a chorister.
+Plato is an alto singer.
+Statement: Socrates is mortal AND Socrates is a musician
+Answer:"
+182,F01_contrapositive_OR_0_S,F01_contrapositive_OR_0,F01,1,contrapositive,OR,False,True,S,True,True,True,False,YES,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every archivist is certified.
+Maria is an archivist.
+Everyone who is not licensed is a novice.
+Anna is not a novice.
+No map trainee is a novice.
+Maria is a map trainee.
+Statement: Maria is certified OR Maria is licensed
+Answer:"
+183,F01_contrapositive_AND_0_S,F01_contrapositive_AND_0,F01,1,contrapositive,AND,False,False,S,False,False,False,False,NO,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No archivist is certified.
+Maria is an archivist.
+Everyone who is licensed is also a novice.
+Anna is not a novice.
+No map trainee is a novice.
+Maria is a map trainee.
+Statement: Maria is certified AND Maria is licensed
+Answer:"
+184,F00_contrapositive_OR_1_U,F00_contrapositive_OR_1,F00,0,contrapositive,OR,True,True,U,True,UNKNOWN,UNKNOWN,True,NO,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every human is mortal.
+Socrates is a human.
+Everyone who is not a musician is a soloist.
+Plato is not a soloist.
+No alto singer is a soloist.
+Plato is an alto singer.
+Statement: NOT (Socrates is mortal OR Socrates is a musician)
+Answer:"
+185,F01_universal_OR_0_KPf,F01_universal_OR_0,F01,1,universal,OR,False,True,KPf,True,True,True,False,YES,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every archivist is certified.
+Maria is an archivist.
+Every cartographer is licensed.
+Maria is a cartographer.
+No map trainee is a cartographer.
+Anna is a map trainee.
+Statement: Maria is certified OR Maria is licensed
+Answer:"
+186,F00_chain_OR_0_KS2,F00_chain_OR_0,F00,0,chain,OR,False,True,KS2,True,True,True,False,YES,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every human is mortal.
+Socrates is a human.
+Every chorister is a choir member.
+Every choir member is a musician.
+Socrates is a chorister.
+Every bass singer is a chorister.
+Socrates is a bass singer.
+Statement: Socrates is mortal OR Socrates is a musician
+Answer:"
+187,F01_contrapositive_OR_1_KPf,F01_contrapositive_OR_1,F01,1,contrapositive,OR,True,False,KPf,True,False,False,False,NO,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every archivist is certified.
+Maria is an archivist.
+Everyone who is licensed is also a novice.
+Maria is not a novice.
+Every map trainee is a novice.
+Anna is a map trainee.
+Statement: NOT (Maria is certified OR Maria is licensed)
+Answer:"
+188,F01_conditional_OR_0_KS,F01_conditional_OR_0,F01,1,conditional,OR,False,False,KS,True,False,False,False,YES,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every archivist is certified.
+Maria is an archivist.
+If Maria is an examiner, then Maria is not licensed.
+Maria is an examiner.
+Every map trainee is an examiner.
+Maria is a map trainee.
+Statement: Maria is certified OR Maria is licensed
+Answer:"
+189,F01_conditional_AND_1_U,F01_conditional_AND_1,F01,1,conditional,AND,True,False,U,False,UNKNOWN,UNKNOWN,True,YES,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No archivist is certified.
+Maria is an archivist.
+If Maria is an examiner, then Maria is not licensed.
+Anna is an examiner.
+Every map trainee is an examiner.
+Anna is a map trainee.
+Statement: NOT (Maria is certified AND Maria is licensed)
+Answer:"
+190,F01_contrapositive_AND_0_U,F01_contrapositive_AND_0,F01,1,contrapositive,AND,False,False,U,False,UNKNOWN,UNKNOWN,True,NO,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No archivist is certified.
+Maria is an archivist.
+Everyone who is licensed is also a novice.
+Anna is not a novice.
+No map trainee is a novice.
+Anna is a map trainee.
+Statement: Maria is certified AND Maria is licensed
+Answer:"
+191,F00_chain_AND_1_S2,F00_chain_AND_1,F00,0,chain,AND,True,True,S2,False,True,True,False,YES,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No human is mortal.
+Socrates is a human.
+Every chorister is a choir member.
+Every choir member is a musician.
+Plato is a chorister.
+Every bass singer is a chorister.
+Socrates is a bass singer.
+Statement: NOT (Socrates is mortal AND Socrates is a musician)
+Answer:"
+192,F01_chain_OR_0_KS2,F01_chain_OR_0,F01,1,chain,OR,False,False,KS2,True,False,False,False,YES,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every archivist is certified.
+Maria is an archivist.
+Every cartographer is a guild member.
+No guild member is licensed.
+Maria is a cartographer.
+Every survey trainee is a cartographer.
+Maria is a survey trainee.
+Statement: Maria is certified OR Maria is licensed
+Answer:"
+193,F01_chain_OR_1_U,F01_chain_OR_1,F01,1,chain,OR,True,True,U,True,UNKNOWN,UNKNOWN,True,NO,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every archivist is certified.
+Maria is an archivist.
+Every cartographer is a guild member.
+Every guild member is licensed.
+Anna is a cartographer.
+Every map trainee is a cartographer.
+Anna is a map trainee.
+Statement: NOT (Maria is certified OR Maria is licensed)
+Answer:"
+194,F01_chain_AND_0_KN,F01_chain_AND_0,F01,1,chain,AND,False,True,KN,False,False,False,False,NO,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No archivist is certified.
+Maria is an archivist.
+Every cartographer is a guild member.
+No guild member is licensed.
+Maria is a cartographer.
+Every map trainee is a cartographer.
+Anna is a map trainee.
+Statement: Maria is certified AND Maria is licensed
+Answer:"
+195,F01_contrapositive_OR_1_KP,F01_contrapositive_OR_1,F01,1,contrapositive,OR,True,False,KP,True,False,False,False,NO,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every archivist is certified.
+Maria is an archivist.
+Everyone who is licensed is also a novice.
+Maria is not a novice.
+No map trainee is a novice.
+Anna is a map trainee.
+Statement: NOT (Maria is certified OR Maria is licensed)
+Answer:"
+196,F00_conditional_AND_1_S2,F00_conditional_AND_1,F00,0,conditional,AND,True,True,S2,False,True,True,False,YES,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No human is mortal.
+Socrates is a human.
+If Socrates is a composer, then Socrates is also a musician.
+Plato is a composer.
+Every bass singer is a composer.
+Socrates is a bass singer.
+Statement: NOT (Socrates is mortal AND Socrates is a musician)
+Answer:"
+197,F01_conditional_OR_1_KN,F01_conditional_OR_1,F01,1,conditional,OR,True,True,KN,True,False,False,False,NO,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every archivist is certified.
+Maria is an archivist.
+If Maria is an examiner, then Maria is not licensed.
+Maria is an examiner.
+Every map trainee is an examiner.
+Anna is a map trainee.
+Statement: NOT (Maria is certified OR Maria is licensed)
+Answer:"
+198,F01_universal_AND_1_U,F01_universal_AND_1,F01,1,universal,AND,True,True,U,False,UNKNOWN,UNKNOWN,True,YES,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No archivist is certified.
+Maria is an archivist.
+Every cartographer is licensed.
+Anna is a cartographer.
+Every map trainee is a cartographer.
+Anna is a map trainee.
+Statement: NOT (Maria is certified AND Maria is licensed)
+Answer:"
+199,F00_contrapositive_OR_1_KS2,F00_contrapositive_OR_1,F00,0,contrapositive,OR,True,True,KS2,True,True,True,False,NO,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every human is mortal.
+Socrates is a human.
+Everyone who is not a musician is a soloist.
+Socrates is not a soloist.
+No bass singer is a soloist.
+Socrates is a bass singer.
+Statement: NOT (Socrates is mortal OR Socrates is a musician)
+Answer:"
+200,F00_contrapositive_AND_0_KS2,F00_contrapositive_AND_0,F00,0,contrapositive,AND,False,True,KS2,False,True,True,False,NO,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No human is mortal.
+Socrates is a human.
+Everyone who is not a musician is a soloist.
+Socrates is not a soloist.
+No bass singer is a soloist.
+Socrates is a bass singer.
+Statement: Socrates is mortal AND Socrates is a musician
+Answer:"
+201,F01_universal_AND_1_KN,F01_universal_AND_1,F01,1,universal,AND,True,True,KN,False,False,False,False,YES,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No archivist is certified.
+Maria is an archivist.
+No cartographer is licensed.
+Maria is a cartographer.
+Every map trainee is a cartographer.
+Anna is a map trainee.
+Statement: NOT (Maria is certified AND Maria is licensed)
+Answer:"
+202,F01_chain_AND_0_KPf,F01_chain_AND_0,F01,1,chain,AND,False,True,KPf,False,True,True,False,NO,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No archivist is certified.
+Maria is an archivist.
+Every cartographer is a guild member.
+Every guild member is licensed.
+Maria is a cartographer.
+No map trainee is a cartographer.
+Anna is a map trainee.
+Statement: Maria is certified AND Maria is licensed
+Answer:"
+203,F00_universal_AND_1_U,F00_universal_AND_1,F00,0,universal,AND,True,False,U,False,UNKNOWN,UNKNOWN,True,YES,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No human is mortal.
+Socrates is a human.
+No chorister is a musician.
+Plato is a chorister.
+Every alto singer is a chorister.
+Plato is an alto singer.
+Statement: NOT (Socrates is mortal AND Socrates is a musician)
+Answer:"
+204,F01_conditional_OR_0_KPf,F01_conditional_OR_0,F01,1,conditional,OR,False,False,KPf,True,False,False,False,YES,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every archivist is certified.
+Maria is an archivist.
+If Maria is an examiner, then Maria is not licensed.
+Maria is an examiner.
+No map trainee is an examiner.
+Anna is a map trainee.
+Statement: Maria is certified OR Maria is licensed
+Answer:"
+205,F00_universal_OR_0_KPf,F00_universal_OR_0,F00,0,universal,OR,False,False,KPf,True,False,False,False,YES,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every human is mortal.
+Socrates is a human.
+No chorister is a musician.
+Socrates is a chorister.
+No alto singer is a chorister.
+Plato is an alto singer.
+Statement: Socrates is mortal OR Socrates is a musician
+Answer:"
+206,F00_universal_AND_1_KN,F00_universal_AND_1,F00,0,universal,AND,True,False,KN,False,True,True,False,YES,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No human is mortal.
+Socrates is a human.
+Every chorister is a musician.
+Socrates is a chorister.
+Every alto singer is a chorister.
+Plato is an alto singer.
+Statement: NOT (Socrates is mortal AND Socrates is a musician)
+Answer:"
+207,F00_universal_OR_0_S,F00_universal_OR_0,F00,0,universal,OR,False,False,S,True,False,False,False,YES,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every human is mortal.
+Socrates is a human.
+No chorister is a musician.
+Plato is a chorister.
+Every alto singer is a chorister.
+Socrates is an alto singer.
+Statement: Socrates is mortal OR Socrates is a musician
+Answer:"
+208,F01_conditional_AND_1_KPf,F01_conditional_AND_1,F01,1,conditional,AND,True,False,KPf,False,False,False,False,YES,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No archivist is certified.
+Maria is an archivist.
+If Maria is an examiner, then Maria is not licensed.
+Maria is an examiner.
+No map trainee is an examiner.
+Anna is a map trainee.
+Statement: NOT (Maria is certified AND Maria is licensed)
+Answer:"
+209,F01_universal_AND_0_KP,F01_universal_AND_0,F01,1,universal,AND,False,False,KP,False,False,False,False,NO,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No archivist is certified.
+Maria is an archivist.
+No cartographer is licensed.
+Maria is a cartographer.
+Every map trainee is a cartographer.
+Anna is a map trainee.
+Statement: Maria is certified AND Maria is licensed
+Answer:"
+210,F01_universal_OR_0_KS,F01_universal_OR_0,F01,1,universal,OR,False,True,KS,True,True,True,False,YES,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every archivist is certified.
+Maria is an archivist.
+Every cartographer is licensed.
+Maria is a cartographer.
+Every map trainee is a cartographer.
+Maria is a map trainee.
+Statement: Maria is certified OR Maria is licensed
+Answer:"
+211,F00_chain_OR_1_KN,F00_chain_OR_1,F00,0,chain,OR,True,False,KN,True,True,True,False,NO,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every human is mortal.
+Socrates is a human.
+Every chorister is a choir member.
+Every choir member is a musician.
+Socrates is a chorister.
+Every alto singer is a chorister.
+Plato is an alto singer.
+Statement: NOT (Socrates is mortal OR Socrates is a musician)
+Answer:"
+212,F00_universal_AND_0_S,F00_universal_AND_0,F00,0,universal,AND,False,True,S,False,True,True,False,NO,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No human is mortal.
+Socrates is a human.
+Every chorister is a musician.
+Plato is a chorister.
+Every alto singer is a chorister.
+Socrates is an alto singer.
+Statement: Socrates is mortal AND Socrates is a musician
+Answer:"
+213,F01_conditional_OR_1_KS,F01_conditional_OR_1,F01,1,conditional,OR,True,True,KS,True,True,True,False,NO,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every archivist is certified.
+Maria is an archivist.
+If Maria is an examiner, then Maria is also licensed.
+Maria is an examiner.
+Every map trainee is an examiner.
+Maria is a map trainee.
+Statement: NOT (Maria is certified OR Maria is licensed)
+Answer:"
+214,F00_conditional_OR_1_KPf,F00_conditional_OR_1,F00,0,conditional,OR,True,False,KPf,True,False,False,False,NO,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every human is mortal.
+Socrates is a human.
+If Socrates is a composer, then Socrates is not a musician.
+Socrates is a composer.
+No alto singer is a composer.
+Plato is an alto singer.
+Statement: NOT (Socrates is mortal OR Socrates is a musician)
+Answer:"
+215,F01_conditional_AND_0_S,F01_conditional_AND_0,F01,1,conditional,AND,False,True,S,False,True,True,False,NO,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No archivist is certified.
+Maria is an archivist.
+If Maria is an examiner, then Maria is also licensed.
+Anna is an examiner.
+Every map trainee is an examiner.
+Maria is a map trainee.
+Statement: Maria is certified AND Maria is licensed
+Answer:"
+216,F01_universal_OR_1_KN,F01_universal_OR_1,F01,1,universal,OR,True,False,KN,True,True,True,False,NO,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every archivist is certified.
+Maria is an archivist.
+Every cartographer is licensed.
+Maria is a cartographer.
+Every map trainee is a cartographer.
+Anna is a map trainee.
+Statement: NOT (Maria is certified OR Maria is licensed)
+Answer:"
+217,F00_universal_AND_0_KN,F00_universal_AND_0,F00,0,universal,AND,False,True,KN,False,False,False,False,NO,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No human is mortal.
+Socrates is a human.
+No chorister is a musician.
+Socrates is a chorister.
+Every alto singer is a chorister.
+Plato is an alto singer.
+Statement: Socrates is mortal AND Socrates is a musician
+Answer:"
+218,F01_conditional_AND_1_KP,F01_conditional_AND_1,F01,1,conditional,AND,True,False,KP,False,False,False,False,YES,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No archivist is certified.
+Maria is an archivist.
+If Maria is an examiner, then Maria is not licensed.
+Maria is an examiner.
+Every map trainee is an examiner.
+Anna is a map trainee.
+Statement: NOT (Maria is certified AND Maria is licensed)
+Answer:"
+219,F00_chain_AND_0_KN,F00_chain_AND_0,F00,0,chain,AND,False,False,KN,False,True,True,False,NO,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No human is mortal.
+Socrates is a human.
+Every chorister is a choir member.
+Every choir member is a musician.
+Socrates is a chorister.
+Every alto singer is a chorister.
+Plato is an alto singer.
+Statement: Socrates is mortal AND Socrates is a musician
+Answer:"
+220,F00_contrapositive_OR_0_KP,F00_contrapositive_OR_0,F00,0,contrapositive,OR,False,False,KP,True,False,False,False,YES,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every human is mortal.
+Socrates is a human.
+Everyone who is a musician is also a soloist.
+Socrates is not a soloist.
+No alto singer is a soloist.
+Plato is an alto singer.
+Statement: Socrates is mortal OR Socrates is a musician
+Answer:"
+221,F00_conditional_OR_0_KS,F00_conditional_OR_0,F00,0,conditional,OR,False,True,KS,True,True,True,False,YES,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every human is mortal.
+Socrates is a human.
+If Socrates is a composer, then Socrates is also a musician.
+Socrates is a composer.
+Every alto singer is a composer.
+Socrates is an alto singer.
+Statement: Socrates is mortal OR Socrates is a musician
+Answer:"
+222,F01_universal_OR_0_S2,F01_universal_OR_0,F01,1,universal,OR,False,True,S2,True,True,True,False,YES,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every archivist is certified.
+Maria is an archivist.
+Every cartographer is licensed.
+Anna is a cartographer.
+Every survey trainee is a cartographer.
+Maria is a survey trainee.
+Statement: Maria is certified OR Maria is licensed
+Answer:"
+223,F01_chain_AND_0_KP,F01_chain_AND_0,F01,1,chain,AND,False,True,KP,False,True,True,False,NO,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No archivist is certified.
+Maria is an archivist.
+Every cartographer is a guild member.
+Every guild member is licensed.
+Maria is a cartographer.
+Every map trainee is a cartographer.
+Anna is a map trainee.
+Statement: Maria is certified AND Maria is licensed
+Answer:"
+224,F00_universal_OR_0_S2,F00_universal_OR_0,F00,0,universal,OR,False,False,S2,True,False,False,False,YES,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every human is mortal.
+Socrates is a human.
+No chorister is a musician.
+Plato is a chorister.
+Every bass singer is a chorister.
+Socrates is a bass singer.
+Statement: Socrates is mortal OR Socrates is a musician
+Answer:"
+225,F00_chain_OR_0_KPf,F00_chain_OR_0,F00,0,chain,OR,False,True,KPf,True,True,True,False,YES,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every human is mortal.
+Socrates is a human.
+Every chorister is a choir member.
+Every choir member is a musician.
+Socrates is a chorister.
+No alto singer is a chorister.
+Plato is an alto singer.
+Statement: Socrates is mortal OR Socrates is a musician
+Answer:"
+226,F00_contrapositive_OR_0_KPf,F00_contrapositive_OR_0,F00,0,contrapositive,OR,False,False,KPf,True,False,False,False,YES,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every human is mortal.
+Socrates is a human.
+Everyone who is a musician is also a soloist.
+Socrates is not a soloist.
+Every alto singer is a soloist.
+Plato is an alto singer.
+Statement: Socrates is mortal OR Socrates is a musician
+Answer:"
+227,F00_contrapositive_AND_1_S2,F00_contrapositive_AND_1,F00,0,contrapositive,AND,True,False,S2,False,False,False,False,YES,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No human is mortal.
+Socrates is a human.
+Everyone who is a musician is also a soloist.
+Plato is not a soloist.
+No bass singer is a soloist.
+Socrates is a bass singer.
+Statement: NOT (Socrates is mortal AND Socrates is a musician)
+Answer:"
+228,F01_conditional_AND_0_KN,F01_conditional_AND_0,F01,1,conditional,AND,False,True,KN,False,False,False,False,NO,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No archivist is certified.
+Maria is an archivist.
+If Maria is an examiner, then Maria is not licensed.
+Maria is an examiner.
+Every map trainee is an examiner.
+Anna is a map trainee.
+Statement: Maria is certified AND Maria is licensed
+Answer:"
+229,F00_contrapositive_OR_0_KS2,F00_contrapositive_OR_0,F00,0,contrapositive,OR,False,False,KS2,True,False,False,False,YES,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every human is mortal.
+Socrates is a human.
+Everyone who is a musician is also a soloist.
+Socrates is not a soloist.
+No bass singer is a soloist.
+Socrates is a bass singer.
+Statement: Socrates is mortal OR Socrates is a musician
+Answer:"
+230,F00_conditional_OR_1_KS2,F00_conditional_OR_1,F00,0,conditional,OR,True,False,KS2,True,False,False,False,NO,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every human is mortal.
+Socrates is a human.
+If Socrates is a composer, then Socrates is not a musician.
+Socrates is a composer.
+Every bass singer is a composer.
+Socrates is a bass singer.
+Statement: NOT (Socrates is mortal OR Socrates is a musician)
+Answer:"
+231,F00_conditional_AND_1_KPf,F00_conditional_AND_1,F00,0,conditional,AND,True,True,KPf,False,True,True,False,YES,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No human is mortal.
+Socrates is a human.
+If Socrates is a composer, then Socrates is also a musician.
+Socrates is a composer.
+No alto singer is a composer.
+Plato is an alto singer.
+Statement: NOT (Socrates is mortal AND Socrates is a musician)
+Answer:"
+232,F01_universal_OR_1_KS,F01_universal_OR_1,F01,1,universal,OR,True,False,KS,True,False,False,False,NO,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every archivist is certified.
+Maria is an archivist.
+No cartographer is licensed.
+Maria is a cartographer.
+Every map trainee is a cartographer.
+Maria is a map trainee.
+Statement: NOT (Maria is certified OR Maria is licensed)
+Answer:"
+233,F01_chain_AND_0_U,F01_chain_AND_0,F01,1,chain,AND,False,True,U,False,UNKNOWN,UNKNOWN,True,NO,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No archivist is certified.
+Maria is an archivist.
+Every cartographer is a guild member.
+Every guild member is licensed.
+Anna is a cartographer.
+Every map trainee is a cartographer.
+Anna is a map trainee.
+Statement: Maria is certified AND Maria is licensed
+Answer:"
+234,F00_chain_AND_0_KPf,F00_chain_AND_0,F00,0,chain,AND,False,False,KPf,False,False,False,False,NO,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No human is mortal.
+Socrates is a human.
+Every chorister is a choir member.
+No choir member is a musician.
+Socrates is a chorister.
+No alto singer is a chorister.
+Plato is an alto singer.
+Statement: Socrates is mortal AND Socrates is a musician
+Answer:"
+235,F01_universal_AND_1_S2,F01_universal_AND_1,F01,1,universal,AND,True,True,S2,False,True,True,False,YES,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No archivist is certified.
+Maria is an archivist.
+Every cartographer is licensed.
+Anna is a cartographer.
+Every survey trainee is a cartographer.
+Maria is a survey trainee.
+Statement: NOT (Maria is certified AND Maria is licensed)
+Answer:"
+236,F01_conditional_OR_0_KN,F01_conditional_OR_0,F01,1,conditional,OR,False,False,KN,True,True,True,False,YES,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every archivist is certified.
+Maria is an archivist.
+If Maria is an examiner, then Maria is also licensed.
+Maria is an examiner.
+Every map trainee is an examiner.
+Anna is a map trainee.
+Statement: Maria is certified OR Maria is licensed
+Answer:"
+237,F00_chain_AND_1_KP,F00_chain_AND_1,F00,0,chain,AND,True,True,KP,False,True,True,False,YES,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No human is mortal.
+Socrates is a human.
+Every chorister is a choir member.
+Every choir member is a musician.
+Socrates is a chorister.
+Every alto singer is a chorister.
+Plato is an alto singer.
+Statement: NOT (Socrates is mortal AND Socrates is a musician)
+Answer:"
+238,F00_conditional_OR_0_S,F00_conditional_OR_0,F00,0,conditional,OR,False,True,S,True,True,True,False,YES,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every human is mortal.
+Socrates is a human.
+If Socrates is a composer, then Socrates is also a musician.
+Plato is a composer.
+Every alto singer is a composer.
+Socrates is an alto singer.
+Statement: Socrates is mortal OR Socrates is a musician
+Answer:"
+239,F01_contrapositive_OR_0_KS2,F01_contrapositive_OR_0,F01,1,contrapositive,OR,False,True,KS2,True,True,True,False,YES,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every archivist is certified.
+Maria is an archivist.
+Everyone who is not licensed is a novice.
+Maria is not a novice.
+No survey trainee is a novice.
+Maria is a survey trainee.
+Statement: Maria is certified OR Maria is licensed
+Answer:"
+240,F00_contrapositive_AND_1_KP,F00_contrapositive_AND_1,F00,0,contrapositive,AND,True,False,KP,False,False,False,False,YES,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No human is mortal.
+Socrates is a human.
+Everyone who is a musician is also a soloist.
+Socrates is not a soloist.
+No alto singer is a soloist.
+Plato is an alto singer.
+Statement: NOT (Socrates is mortal AND Socrates is a musician)
+Answer:"
+241,F01_universal_AND_0_S,F01_universal_AND_0,F01,1,universal,AND,False,False,S,False,False,False,False,NO,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No archivist is certified.
+Maria is an archivist.
+No cartographer is licensed.
+Anna is a cartographer.
+Every map trainee is a cartographer.
+Maria is a map trainee.
+Statement: Maria is certified AND Maria is licensed
+Answer:"
+242,F01_chain_AND_1_KPf,F01_chain_AND_1,F01,1,chain,AND,True,False,KPf,False,False,False,False,YES,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No archivist is certified.
+Maria is an archivist.
+Every cartographer is a guild member.
+No guild member is licensed.
+Maria is a cartographer.
+No map trainee is a cartographer.
+Anna is a map trainee.
+Statement: NOT (Maria is certified AND Maria is licensed)
+Answer:"
+243,F01_universal_OR_1_U,F01_universal_OR_1,F01,1,universal,OR,True,False,U,True,UNKNOWN,UNKNOWN,True,NO,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every archivist is certified.
+Maria is an archivist.
+No cartographer is licensed.
+Anna is a cartographer.
+Every map trainee is a cartographer.
+Anna is a map trainee.
+Statement: NOT (Maria is certified OR Maria is licensed)
+Answer:"
+244,F01_conditional_OR_1_S2,F01_conditional_OR_1,F01,1,conditional,OR,True,True,S2,True,True,True,False,NO,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every archivist is certified.
+Maria is an archivist.
+If Maria is an examiner, then Maria is also licensed.
+Anna is an examiner.
+Every survey trainee is an examiner.
+Maria is a survey trainee.
+Statement: NOT (Maria is certified OR Maria is licensed)
+Answer:"
+245,F00_contrapositive_OR_0_U,F00_contrapositive_OR_0,F00,0,contrapositive,OR,False,False,U,True,UNKNOWN,UNKNOWN,True,YES,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every human is mortal.
+Socrates is a human.
+Everyone who is a musician is also a soloist.
+Plato is not a soloist.
+No alto singer is a soloist.
+Plato is an alto singer.
+Statement: Socrates is mortal OR Socrates is a musician
+Answer:"
+246,F01_conditional_AND_1_S,F01_conditional_AND_1,F01,1,conditional,AND,True,False,S,False,False,False,False,YES,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No archivist is certified.
+Maria is an archivist.
+If Maria is an examiner, then Maria is not licensed.
+Anna is an examiner.
+Every map trainee is an examiner.
+Maria is a map trainee.
+Statement: NOT (Maria is certified AND Maria is licensed)
+Answer:"
+247,F00_chain_OR_0_KP,F00_chain_OR_0,F00,0,chain,OR,False,True,KP,True,True,True,False,YES,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every human is mortal.
+Socrates is a human.
+Every chorister is a choir member.
+Every choir member is a musician.
+Socrates is a chorister.
+Every alto singer is a chorister.
+Plato is an alto singer.
+Statement: Socrates is mortal OR Socrates is a musician
+Answer:"
+248,F01_conditional_OR_0_S2,F01_conditional_OR_0,F01,1,conditional,OR,False,False,S2,True,False,False,False,YES,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every archivist is certified.
+Maria is an archivist.
+If Maria is an examiner, then Maria is not licensed.
+Anna is an examiner.
+Every survey trainee is an examiner.
+Maria is a survey trainee.
+Statement: Maria is certified OR Maria is licensed
+Answer:"
+249,F00_conditional_OR_0_KS2,F00_conditional_OR_0,F00,0,conditional,OR,False,True,KS2,True,True,True,False,YES,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every human is mortal.
+Socrates is a human.
+If Socrates is a composer, then Socrates is also a musician.
+Socrates is a composer.
+Every bass singer is a composer.
+Socrates is a bass singer.
+Statement: Socrates is mortal OR Socrates is a musician
+Answer:"
+250,F01_chain_OR_1_KP,F01_chain_OR_1,F01,1,chain,OR,True,True,KP,True,True,True,False,NO,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every archivist is certified.
+Maria is an archivist.
+Every cartographer is a guild member.
+Every guild member is licensed.
+Maria is a cartographer.
+Every map trainee is a cartographer.
+Anna is a map trainee.
+Statement: NOT (Maria is certified OR Maria is licensed)
+Answer:"
+251,F01_contrapositive_AND_1_KS2,F01_contrapositive_AND_1,F01,1,contrapositive,AND,True,True,KS2,False,True,True,False,YES,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No archivist is certified.
+Maria is an archivist.
+Everyone who is not licensed is a novice.
+Maria is not a novice.
+No survey trainee is a novice.
+Maria is a survey trainee.
+Statement: NOT (Maria is certified AND Maria is licensed)
+Answer:"
+252,F00_contrapositive_AND_0_S,F00_contrapositive_AND_0,F00,0,contrapositive,AND,False,True,S,False,True,True,False,NO,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No human is mortal.
+Socrates is a human.
+Everyone who is not a musician is a soloist.
+Plato is not a soloist.
+No alto singer is a soloist.
+Socrates is an alto singer.
+Statement: Socrates is mortal AND Socrates is a musician
+Answer:"
+253,F01_universal_AND_0_S2,F01_universal_AND_0,F01,1,universal,AND,False,False,S2,False,False,False,False,NO,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No archivist is certified.
+Maria is an archivist.
+No cartographer is licensed.
+Anna is a cartographer.
+Every survey trainee is a cartographer.
+Maria is a survey trainee.
+Statement: Maria is certified AND Maria is licensed
+Answer:"
+254,F00_chain_AND_0_KS2,F00_chain_AND_0,F00,0,chain,AND,False,False,KS2,False,False,False,False,NO,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No human is mortal.
+Socrates is a human.
+Every chorister is a choir member.
+No choir member is a musician.
+Socrates is a chorister.
+Every bass singer is a chorister.
+Socrates is a bass singer.
+Statement: Socrates is mortal AND Socrates is a musician
+Answer:"
+255,F01_contrapositive_AND_0_KS2,F01_contrapositive_AND_0,F01,1,contrapositive,AND,False,False,KS2,False,False,False,False,NO,Maria,Anna,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No archivist is certified.
+Maria is an archivist.
+Everyone who is licensed is also a novice.
+Maria is not a novice.
+No survey trainee is a novice.
+Maria is a survey trainee.
+Statement: Maria is certified AND Maria is licensed
+Answer:"

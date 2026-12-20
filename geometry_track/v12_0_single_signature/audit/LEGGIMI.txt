@@ -1,0 +1,33 @@
+INDETBENCH v12.0     /     Qwen3-8B     /     18 dicembre 2026
+Verifica dei risultati su 66 famiglie
+
+Come riprodurre le tabelle
+--------------------------
+Estrarre questo archivio in una cartella vuota. Mettervi anche lo ZIP originale completo, lasciandolo compresso. In un ambiente Python 3 con NumPy e pandas eseguire il comando seguente.
+
+python verifica.py IndetBench_v12_0_COMPLETO_66_20261218T171310971491Z.zip risultati
+
+L'analisi usa la CPU. Non servono pesi, connessione o GPU. Lo script controlla l'hash del file originale prima di leggerlo. Scrive CSV e JSON nella cartella risultati. Per riprodurre anche il nome in verifica.json usare il nome sopra. Il file SHA256.json di questo pacchetto contiene i digest dei suoi membri, escluso il manifest stesso. I 26 hash menzionati nel rapporto riguardano lo ZIP originale. Non sono inclusi né lo ZIP originale né pesi del modello.
+
+Quale domanda affronta ogni pannello
+------------------------------------
+M contiene una sola via deduttiva. H aggiunge contesto preso dalle storie precedenti. R scambia i legami tra persone e gruppi. La firma è lo stato dell'ultimo token prima della risposta, con 4.096 coordinate per strato. Si confrontano i coseni medi fra strati. L'originale O viene confrontato con P (riordino), Q (parafrasi e riordino) e N (come Q cambiando anche i nomi delle persone). La fascia primaria comprende gli strati da 21 a 36. La misura del comportamento riguarda il primo token del modello.
+
+I due test principali sono G1 e G2 nel pannello R. Il primo cerca la configurazione originale fra otto candidati per Q. Il secondo cerca in N il collegamento corretto del soggetto interrogato fra due alternative. In ciascuna famiglia la forma e l'etichetta attesa sono costanti all'interno di ogni confronto. Le 1.584 scelte per test derivano dalle stesse 66 famiglie. Le analisi per forma, strato, sottogruppo, singolo sillogismo ed esito sono descrittive o esplorative.
+
+test_primari.csv riproduce le permutazioni unilaterali del protocollo con 19.999 campioni, correzione +1 e Holm su due test. G1 usa una traslazione XOR uniforme fra otto possibilità, comune alle tre etichette dentro ciascuna famiglia. G2 conserva o inverte le due scelte per tutta la famiglia. Gli intervalli al 95% sono percentili su 10.000 campioni bootstrap di famiglie. Il seme è 20261218. Le colonne p_esatto e p_esatto_Holm sono una verifica aggiuntiva. Per ogni famiglia si ottengono le frequenze dei conteggi di successi possibili. La convoluzione delle 66 distribuzioni indipendenti sotto il nullo restituisce la distribuzione dell'intera somma. Si somma la coda inclusa l'osservazione. I calcoli usano la precisione numerica float64. Il valore esatto e quello Monte Carlo possono differire.
+
+Come orientarsi nella cartella dati
+------------------------------------
+• verifica.json riassume i controlli di integrità, gli ambienti, le coperture e gli scarti numerici.
+• test_primari.csv, diagnostica_R.csv, riconoscimento_per_fascia.csv e profilo_strati.csv derivano dalle matrici R_coseni.npz. La colonna vantaggio è la differenza fra scambi del soggetto e scambi di terzi. I pareggi entro 1e-12 dividono il credito.
+• stabilita_minimi.csv e stabilita_per_fascia.csv usano i margini di M_H_dettaglio.csv. Per il primo posto senza pareggi serve un margine maggiore di 1e-12 contro la migliore alternativa della stessa forma ed etichetta. stabili_21_36.csv elenca i 18 problemi primi in tutte e tre le modifiche della fascia principale. sintesi_M_H.csv contiene anche il confronto testuale del notebook, diverso dal controllo sui gruppi descritto sotto.
+• ripetizioni.csv e duplicato_originale.csv documentano il testo minimo NO condiviso da S054 e S190. La versione N ha nomi diversi. Le letture rimangono entrambe nei file. Per le 197 identità riunite consideriamo riuscita una prova sul duplicato quando hanno successo entrambe le letture.
+• primo_token.csv e risposte_sintesi.csv descrivono il primo token selezionato. identita_e_risposte.csv incrocia per ogni identità i recuperi P/Q/N e le risposte corrette in O/P/Q/N. incrocio_identita_risposte.csv ne riassume la tabella a doppia entrata. Le righe di M nelle tabelle non deduplicate sono 198 per versione.
+• confronto_R_probabilita.csv controlla i punteggi R esportati e aggiunge il confronto con la probabilità assegnata a UNKNOWN. assi_R_sui_minimi_O.csv applica ai vettori M originali normalizzati l'asse R appreso sulle altre forme, strato per strato, e calcola la media delle proiezioni. UNKNOWN ottiene il primo posto nella famiglia quando supera sia YES sia NO. Questo confronto presuppone che le tre alternative siano disponibili insieme nell'analisi, mentre la presentazione a Qwen rimane individuale.
+• controllo_gruppi.csv e controllo_gruppi_sintesi.csv verificano un indizio testuale scoperto nell'analisi successiva. Dai fatti si estraggono i nomi dei gruppi della persona nella domanda. Se nessuno è presente nelle regole, si predice UNKNOWN. Il criterio binario è esatto in tutte le 7.920 letture di questo archivio. Il controllo non classifica YES contro NO e non rivela la procedura effettivamente seguita da Qwen.
+• esempi_futuri_non_eseguiti.csv contiene sei permutazioni proposte per una prova futura. L'inventario delle parole è identico, il gruppo di Sam compare nelle regole di tutte le versioni e cambia il collegamento intermedio. Le etichette sono dedotte dalle premesse. Nessuno di questi esempi entra nei risultati osservati.
+
+Perimetro
+---------
+Le matrici R permettono il ricalcolo dei due test. I vettori disponibili coprono i minimi originali M. La graduatoria R di trasferimento è stata controllata a partire dai punteggi e quella individuale M dai margini. Per un ricalcolo di tutti i coseni e degli assi di trasferimento servirebbero gli stati delle altre varianti. Il confronto separato con il piano CPU originale conferma che sei degli otto file omonimi sono identici (protocollo.json, famiglie.json, dati.gz, esempi_S119.csv, stimoli.csv, minimi.csv). Sono aggiornati SHA256.json e LEGGIMI.txt. Il campione è stato usato anche in precedenza. Le analisi riguardano Qwen3-8B e i testi inglesi qui usati. La specificità per l'indeterminatezza, la stabilità su altre riformulazioni e la causalità restano aperte.

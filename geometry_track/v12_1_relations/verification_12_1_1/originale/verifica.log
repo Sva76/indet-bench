@@ -1,0 +1,18 @@
+Controlli CPU superati  ·  18144 testi distinti  ·  504 gruppi di 36  ·  3590172 token ricostruiti
+La vecchia regola identifica 0 dei 6048 UNKNOWN.
+Il riscontro con il tokenizzatore ufficiale avviene prima di caricare i pesi.
+Piano 77d5340b190945df · Qwen3-8B · asse congelato 22f3f28c2813
+Test interni superati su pareggi, segnale ideale, segno inverso e controlli con un solo indizio.
+Confronti testuali. P, Q e N hanno 12 alternative. R distingue due assegnazioni di proprietà.
+          caso  trigrammi  coppie_parole
+vista                                   
+N      0.08333    0.08333            1.0
+P      0.08333    0.08333            1.0
+Q      0.08333    0.08333            1.0
+R      0.50000    0.50000            0.5
+test  famiglie  confronti    quota     caso  vantaggio  IC95_basso  IC95_alto  estremi  p_unilaterale  p_esatto  p_Holm  p_esatto_Holm  supera
+  T1        72        864 0.439815 0.333333   0.106481    0.376157   0.503472       16        0.00085  0.000569 0.00170       0.001139    True
+  T2        72       2592 0.401620 0.333333   0.068287    0.374614   0.429784        0        0.00005  0.000002 0.00015       0.000006    True
+  T3        72       2592 0.489198 0.500000  -0.010802    0.474537   0.503472    18692        0.93465  0.931691 0.93465       0.931691   False
+L’asse congelato supera entrambe le prove su UNKNOWN e batte entrambe le alternative in media. Il riconoscimento delle tre relazioni dopo il cambio dei gruppi non supera il criterio fissato.
+Verifica conclusa {'piano': '77d5340b190945df', 'archivio': 'IndetBench_v12_1_COMPLETO_72_20261219T083733472732Z.zip', 'file_verificati': 26, 'verifica_logica': 18144, 'token_previsti': 3590172, 'famiglie': 72, 'completo': True, 'risultati_riprodotti': ['famiglia', 'terne', 'identita', 'fasce', 'strati', 'primo_token', 'comportamento', 'primari', 'riallineamenti', 'diagnostica']}

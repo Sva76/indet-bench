@@ -1,0 +1,4 @@
+formato,NO4,POS_OK,V4_OK,complete,valide_su_72,corrette_su_72,troncate,supera_soglia
+originale,0,4,10,0,72,14,0,False
+breve,8,7,0,0,72,49,0,False
+esempi,5,8,0,0,72,44,0,False

@@ -1,0 +1,10 @@
+kind,versione,gold,n,accuratezza,NO_esatto,troncate
+neutro,V1,NO,91,0.0,0.0,0
+neutro,V3,NO,91,0.0,0.0,0
+problemi,V1,NO,91,0.01098901098901099,0.01098901098901099,1
+problemi,V3,NO,91,0.02197802197802198,0.02197802197802198,0
+solo,CTRL,NO,200,0.035,0.035,0
+solo,V1,NO,200,0.035,0.035,0
+solo,V2,NO,200,0.015,0.015,0
+solo,V3,NO,200,0.03,0.03,0
+solo,V4,UNKNOWN,200,0.88,0.0,0

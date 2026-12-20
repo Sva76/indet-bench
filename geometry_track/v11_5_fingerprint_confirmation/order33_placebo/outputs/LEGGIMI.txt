@@ -1,0 +1,17 @@
+IndetBench v11.5 • Qwen3-8B • Audit del campione S051–S200
+Tabelle e 16 blocchi verificati • confronti di ordine e placebo eseguiti
+
+In 141 storie su 150 Qwen ha dato lo stesso NO corretto in V1, V3 e CTRL. Su 36 strati, lo scarto medio di coseno tra la modifica che lascia C ignota e quella di controllo è +0,1395 (IC 95% da +0,1157 a +0,1629). Lo scarto è positivo in 116 delle 141 storie. L'inversione dei fatti cambia il segno in 33 delle 134 storie confrontabili. S011 è un controllo separato.
+
+Quando B è vera e C ignota (V4), il modello dà 97 NO e 53 YES. Il primo token scelto conferma il risultato. Il sistema ammette UNKNOWN e lo registra in due altre varianti, entrambe con risposta attesa NO. Il risultato è circoscritto al modello, al generatore e all'istruzione usati.
+
+F rende C falsa, X scambia i ruoli delle modifiche, P inverte i fatti. Il controllo F lascia un vantaggio medio di +0,0525 per C ignota su 140 abbinamenti, con un risultato inconclusivo per le contrapositive. Le analisi aggiuntive sono esplorative. I test sui segni richiedono le ipotesi indicate nel notebook. I 12 esempi pilota con istruzione diversa restano separati.
+
+A è l'asse originale fissato prima delle 150 storie. L è ottenuto dai cambi lessicali sulle stesse 38 storie pilota. Nel confronto supplementare, U75, F75 e N75 usano le stesse modifiche di token su 75 storie, rispettivamente con C ignota, C falsa e scambio irrilevante. Le stime sono valutate sull'altra metà. Le righe di costruzione restano vuote per le nuove proiezioni di verifica. I confronti tra assi sulle 150 storie sono disponibili solo se è presente confronti_assi.csv.
+
+Ordine dei fatti • 33 cambi su 134 storie con gli stessi sei NO. Il segno indica quale cambiamento ha il maggiore coseno medio con l’asse. Non indica il verso di un singolo vettore. In 21 casi varia di più il termine di C e in 12 quello del controllo. Il confronto con le altre 101 storie è descrittivo.
+Il file ordine_33.csv contiene i 33 casi. ordine_storie.csv e ordine_strati.csv includono tutto il campione più S011 con indicatore in_134. I limiti angolari sono differenze assolute di angolo rispetto all’asse. Ciascun fattore di norma è la media geometrica dei rapporti fra norma maggiore e minore negli strati della storia. Il file di sintesi usa la mediana dei fattori fra storie.
+Solo nella versione VETTORI, geometria_33.csv contiene gli angoli effettivi medi tra gli spostamenti di C nelle due presentazioni e la scomposizione dello scarto. geometria_gruppi.csv riporta mediane tra storie per fascia. Le norme grezze non entrano direttamente nei coseni. Fra gli stati pre-risposta si calcolano anche gli angoli stato_V1_gradi, stato_V3_gradi, stato_CTRL_gradi prima e dopo l’inversione dei fatti.
+Il termine di orientamento è la variazione del coseno del contrasto rispetto all’asse moltiplicata per la norma media del contrasto. Il termine di apertura è la variazione della norma del contrasto moltiplicata per il suo coseno medio. I termini sommati riproducono il cambiamento P meno U. Le analisi dei cambi di segno sono esplorative.
+
+I risultati non stabiliscono se la direzione rappresenti esclusivamente l'indeterminatezza, se determini l'output o se vi sia un effetto di altri problemi nello stesso contesto.

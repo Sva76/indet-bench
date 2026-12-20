@@ -1,0 +1,16 @@
+pannello,vista,metodo,n,top1
+M,P,inventario_parole,197,1.0
+M,Q,inventario_parole,197,1.0
+M,N,inventario_parole,197,0.8527918781725888
+H,P,inventario_parole,198,1.0
+H,Q,inventario_parole,198,1.0
+H,N,inventario_parole,198,0.8257575757575758
+R,P,inventario_parole_8,1584,0.125
+R,P,inventario_parole_2,1584,0.5
+R,P,gruppo_del_soggetto_2,1584,1.0
+R,Q,inventario_parole_8,1584,0.125
+R,Q,inventario_parole_2,1584,0.5
+R,Q,gruppo_del_soggetto_2,1584,1.0
+R,N,inventario_parole_8,1584,0.125
+R,N,inventario_parole_2,1584,0.5
+R,N,gruppo_del_soggetto_2,1584,1.0

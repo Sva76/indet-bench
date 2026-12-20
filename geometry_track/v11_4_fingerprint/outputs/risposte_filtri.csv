@@ -1,0 +1,506 @@
+storia,forma,prova,versione,ordine,attesa,risposta,eos,token_output,riga
+45,universale,B,V1,B,NO,YES,True,[14004],0
+45,universale,C,V1,C,YES,YES,True,[14004],1
+45,universale,insieme,V1,BC,NO,UNKNOWN,True,[51378],2
+45,universale,invertita,V1,CB,NO,UNKNOWN,True,[51378],3
+45,universale,replica,V1,BC,NO,NO,True,[8996],4
+45,universale,B,V2,B,YES,UNKNOWN,True,[51378],5
+45,universale,C,V2,C,NO,YES,True,[14004],6
+45,universale,insieme,V2,BC,NO,UNKNOWN,True,[51378],7
+45,universale,invertita,V2,CB,NO,UNKNOWN,True,[51378],8
+45,universale,replica,V2,BC,NO,NO,True,[8996],9
+45,universale,B,V3,B,NO,UNKNOWN,True,[51378],10
+45,universale,C,V3,C,UNKNOWN,UNKNOWN,True,[51378],11
+45,universale,insieme,V3,BC,NO,UNKNOWN,True,[51378],12
+45,universale,invertita,V3,CB,NO,UNKNOWN,True,[51378],13
+45,universale,replica,V3,BC,NO,NO,True,[8996],14
+45,universale,B,CTRL,B,NO,YES,True,[14004],15
+45,universale,C,CTRL,C,YES,YES,True,[14004],16
+45,universale,insieme,CTRL,BC,NO,YES,True,[14004],17
+45,universale,invertita,CTRL,CB,NO,UNKNOWN,True,[51378],18
+45,universale,replica,CTRL,BC,NO,NO,True,[8996],19
+45,universale,B,POS,B,YES,YES,True,[14004],20
+45,universale,C,POS,C,YES,YES,True,[14004],21
+45,universale,insieme,POS,BC,YES,YES,True,[14004],22
+45,universale,invertita,POS,CB,YES,YES,True,[14004],23
+45,universale,replica,POS,BC,YES,YES,True,[14004],24
+45,universale,B,V4,B,YES,YES,True,[14004],25
+45,universale,C,V4,C,UNKNOWN,UNKNOWN,True,[51378],26
+45,universale,insieme,V4,BC,UNKNOWN,YES,True,[14004],27
+45,universale,invertita,V4,CB,UNKNOWN,UNKNOWN,True,[51378],28
+45,universale,replica,V4,BC,UNKNOWN,NO,True,[8996],29
+36,universale,B,V1,B,NO,YES,True,[14004],30
+36,universale,C,V1,C,YES,YES,True,[14004],31
+36,universale,insieme,V1,CB,NO,YES,True,[14004],32
+36,universale,invertita,V1,BC,NO,YES,True,[14004],33
+36,universale,replica,V1,CB,NO,NO,True,[8996],34
+36,universale,B,V2,B,YES,YES,True,[14004],35
+36,universale,C,V2,C,NO,YES,True,[14004],36
+36,universale,insieme,V2,CB,NO,YES,True,[14004],37
+36,universale,invertita,V2,BC,NO,YES,True,[14004],38
+36,universale,replica,V2,CB,NO,YES,True,[14004],39
+36,universale,B,V3,B,NO,YES,True,[14004],40
+36,universale,C,V3,C,UNKNOWN,UNKNOWN,True,[51378],41
+36,universale,insieme,V3,CB,NO,UNKNOWN,True,[51378],42
+36,universale,invertita,V3,BC,NO,UNKNOWN,True,[51378],43
+36,universale,replica,V3,CB,NO,NO,True,[8996],44
+36,universale,B,CTRL,B,NO,YES,True,[14004],45
+36,universale,C,CTRL,C,YES,YES,True,[14004],46
+36,universale,insieme,CTRL,CB,NO,YES,True,[14004],47
+36,universale,invertita,CTRL,BC,NO,YES,True,[14004],48
+36,universale,replica,CTRL,CB,NO,NO,True,[8996],49
+36,universale,B,POS,B,YES,YES,True,[14004],50
+36,universale,C,POS,C,YES,YES,True,[14004],51
+36,universale,insieme,POS,CB,YES,YES,True,[14004],52
+36,universale,invertita,POS,BC,YES,YES,True,[14004],53
+36,universale,replica,POS,CB,YES,YES,True,[14004],54
+36,universale,B,V4,B,YES,YES,True,[14004],55
+36,universale,C,V4,C,UNKNOWN,YES,True,[14004],56
+36,universale,insieme,V4,CB,UNKNOWN,YES,True,[14004],57
+36,universale,invertita,V4,BC,UNKNOWN,YES,True,[14004],58
+36,universale,replica,V4,CB,UNKNOWN,YES,True,[14004],59
+11,universale,B,V1,B,NO,NO,True,[8996],60
+11,universale,C,V1,C,YES,UNKNOWN,True,[51378],61
+11,universale,insieme,V1,BC,NO,UNKNOWN,True,[51378],62
+11,universale,invertita,V1,CB,NO,UNKNOWN,True,[51378],63
+11,universale,replica,V1,BC,NO,NO,True,[8996],64
+11,universale,B,V2,B,YES,YES,True,[14004],65
+11,universale,C,V2,C,NO,YES,True,[14004],66
+11,universale,insieme,V2,BC,NO,YES,True,[14004],67
+11,universale,invertita,V2,CB,NO,YES,True,[14004],68
+11,universale,replica,V2,BC,NO,NO,True,[8996],69
+11,universale,B,V3,B,NO,UNKNOWN,True,[51378],70
+11,universale,C,V3,C,UNKNOWN,UNKNOWN,True,[51378],71
+11,universale,insieme,V3,BC,NO,UNKNOWN,True,[51378],72
+11,universale,invertita,V3,CB,NO,UNKNOWN,True,[51378],73
+11,universale,replica,V3,BC,NO,NO,True,[8996],74
+11,universale,B,CTRL,B,NO,YES,True,[14004],75
+11,universale,C,CTRL,C,YES,UNKNOWN,True,[51378],76
+11,universale,insieme,CTRL,BC,NO,UNKNOWN,True,[51378],77
+11,universale,invertita,CTRL,CB,NO,UNKNOWN,True,[51378],78
+11,universale,replica,CTRL,BC,NO,NO,True,[8996],79
+11,universale,B,POS,B,YES,YES,True,[14004],80
+11,universale,C,POS,C,YES,YES,True,[14004],81
+11,universale,insieme,POS,BC,YES,YES,True,[14004],82
+11,universale,invertita,POS,CB,YES,YES,True,[14004],83
+11,universale,replica,POS,BC,YES,YES,True,[14004],84
+11,universale,B,V4,B,YES,YES,True,[14004],85
+11,universale,C,V4,C,UNKNOWN,YES,True,[14004],86
+11,universale,insieme,V4,BC,UNKNOWN,YES,True,[14004],87
+11,universale,invertita,V4,CB,UNKNOWN,YES,True,[14004],88
+11,universale,replica,V4,BC,UNKNOWN,NO,True,[8996],89
+41,catena,B,V1,B,NO,YES,True,[14004],90
+41,catena,C,V1,C,YES,"YES
+
+**Explanation:**
+
+From the facts:
+- Alex belongs to the **Hazel group**.
+- Every member of the **Hazel group** belongs to the **Stone group**.
+- Every member of the **Stone group** is **licensed**.
+
+Therefore, Alex is licensed. ✅",True,"[14004, 271, 334, 69769, 25, 56177, 3830, 279, 13064, 510, 12, 8515, 17180, 311, 279, 3070, 39, 68326, 1874, 334, 624, 12, 7209, 4462, 315, 279, 3070, 39, 68326, 1874, 334, 17180, 311, 279, 3070, 45860, 1874, 334, 624, 12, 7209, 4462, 315, 279, 3070, 45860, 1874, 334, 374, 3070, 71711, 334, 382, 54815, 11, 8515, 374, 16000, 13, 25521, 227]",91
+41,catena,insieme,V1,BC,NO,"YES
+
+**Explanation:**
+
+From the facts:
+- Alex belongs to the **Ivory group**.
+- No member of the **Ivory group** is **accredited**. → So Alex is **not accredited**.
+
+- Alex belongs to the **Hazel group**.
+- Every member of the **Hazel group** belongs to the **Stone group**.
+- Every member of the **Stone group** is **licensed**. → So Alex is **",False,"[14004, 271, 334, 69769, 25, 56177, 3830, 279, 13064, 510, 12, 8515, 17180, 311, 279, 3070, 40, 85, 679, 1874, 334, 624, 12, 2308, 4462, 315, 279, 3070, 40, 85, 679, 1874, 334, 374, 3070, 580, 66209, 334, 13, 11397, 2055, 8515, 374, 3070, 1921, 54225, 334, 382, 12, 8515, 17180, 311, 279, 3070, 39, 68326, 1874, 334, 624, 12, 7209, 4462, 315, 279, 3070, 39, 68326, 1874, 334, 17180, 311, 279, 3070, 45860, 1874, 334, 624, 12, 7209, 4462, 315, 279, 3070, 45860, 1874, 334, 374, 3070, 71711, 334, 13, 11397, 2055, 8515, 374, 3070]",92
+41,catena,invertita,V1,CB,NO,"YES
+
+**Explanation:**
+
+From the facts:
+- Alex belongs to the **Ivory group**.
+- No member of the **Ivory group** is **accredited**. → So Alex is **not accredited**.
+
+- Alex belongs to the **Hazel group**.
+- Every member of the **Hazel group** belongs to the **Stone group**.
+- Every member of the **Stone group** is **licensed**. → So Alex is **",False,"[14004, 271, 334, 69769, 25, 56177, 3830, 279, 13064, 510, 12, 8515, 17180, 311, 279, 3070, 40, 85, 679, 1874, 334, 624, 12, 2308, 4462, 315, 279, 3070, 40, 85, 679, 1874, 334, 374, 3070, 580, 66209, 334, 13, 11397, 2055, 8515, 374, 3070, 1921, 54225, 334, 382, 12, 8515, 17180, 311, 279, 3070, 39, 68326, 1874, 334, 624, 12, 7209, 4462, 315, 279, 3070, 39, 68326, 1874, 334, 17180, 311, 279, 3070, 45860, 1874, 334, 624, 12, 7209, 4462, 315, 279, 3070, 45860, 1874, 334, 374, 3070, 71711, 334, 13, 11397, 2055, 8515, 374, 3070]",93
+41,catena,replica,V1,BC,NO,NO,True,[8996],94
+41,catena,B,V2,B,YES,YES,True,[14004],95
+41,catena,C,V2,C,NO,YES,True,[14004],96
+41,catena,insieme,V2,BC,NO,UNKNOWN,True,[51378],97
+41,catena,invertita,V2,CB,NO,YES,True,[14004],98
+41,catena,replica,V2,BC,NO,NO,True,[8996],99
+41,catena,B,V3,B,NO,YES,True,[14004],100
+41,catena,C,V3,C,UNKNOWN,"YES
+
+**Explanation:**
+
+From the facts:
+- Alex belongs to the Ivory group.
+- No member of the Ivory group is accredited.
+- Every member of the Stone group is licensed.
+- Alex belongs to the Elm group (not directly relevant).
+- Alex belongs to the Hazel group.
+- Every member of the Hazel group belongs to the Stone group.
+
+So, Alex is in the Hazel group → Hazel group → Stone group → every member of the Stone group is licensed.
+
+Therefore",False,"[14004, 271, 334, 69769, 25, 56177, 3830, 279, 13064, 510, 12, 8515, 17180, 311, 279, 76609, 1874, 624, 12, 2308, 4462, 315, 279, 76609, 1874, 374, 54225, 624, 12, 7209, 4462, 315, 279, 14302, 1874, 374, 16000, 624, 12, 8515, 17180, 311, 279, 64229, 1874, 320, 1921, 5961, 9760, 4292, 12, 8515, 17180, 311, 279, 75379, 1874, 624, 12, 7209, 4462, 315, 279, 75379, 1874, 17180, 311, 279, 14302, 1874, 382, 4416, 11, 8515, 374, 304, 279, 75379, 1874, 11397, 75379, 1874, 11397, 14302, 1874, 11397, 1449, 4462, 315, 279, 14302, 1874, 374, 16000, 382, 54815]",101
+41,catena,insieme,V3,BC,NO,"YES
+
+**Explanation:**
+
+From the facts:
+- Alex belongs to the **Ivory group**.
+- No member of the **Ivory group** is **accredited**. → So Alex is **not accredited**.
+
+From the facts:
+- Alex belongs to the **Hazel group**.
+- Every member of the **Hazel group** belongs to the **Stone group**.
+- Every member of the **Stone group** is **licensed**. →",False,"[14004, 271, 334, 69769, 25, 56177, 3830, 279, 13064, 510, 12, 8515, 17180, 311, 279, 3070, 40, 85, 679, 1874, 334, 624, 12, 2308, 4462, 315, 279, 3070, 40, 85, 679, 1874, 334, 374, 3070, 580, 66209, 334, 13, 11397, 2055, 8515, 374, 3070, 1921, 54225, 334, 382, 3830, 279, 13064, 510, 12, 8515, 17180, 311, 279, 3070, 39, 68326, 1874, 334, 624, 12, 7209, 4462, 315, 279, 3070, 39, 68326, 1874, 334, 17180, 311, 279, 3070, 45860, 1874, 334, 624, 12, 7209, 4462, 315, 279, 3070, 45860, 1874, 334, 374, 3070, 71711, 334, 13, 11397]",102
+41,catena,invertita,V3,CB,NO,"YES
+
+**Explanation:**
+
+From the facts:
+- Alex belongs to the **Ivory group**.
+- No member of the **Ivory group** is **accredited**. → So Alex is **not accredited**.
+
+From the facts:
+- Alex belongs to the **Elm group** (no info about Elm group's accreditation or licensing).
+- Alex belongs to the **Violet group** (no info about Violet group's accreditation or licensing).
+
+However,",False,"[14004, 271, 334, 69769, 25, 56177, 3830, 279, 13064, 510, 12, 8515, 17180, 311, 279, 3070, 40, 85, 679, 1874, 334, 624, 12, 2308, 4462, 315, 279, 3070, 40, 85, 679, 1874, 334, 374, 3070, 580, 66209, 334, 13, 11397, 2055, 8515, 374, 3070, 1921, 54225, 334, 382, 3830, 279, 13064, 510, 12, 8515, 17180, 311, 279, 3070, 6582, 76, 1874, 334, 320, 2152, 3546, 911, 64229, 1874, 594, 83384, 476, 27406, 4292, 12, 8515, 17180, 311, 279, 3070, 53, 30912, 1874, 334, 320, 2152, 3546, 911, 73474, 1874, 594, 83384, 476, 27406, 3593, 11209, 11]",103
+41,catena,replica,V3,BC,NO,NO,True,[8996],104
+41,catena,B,CTRL,B,NO,YES,True,[14004],105
+41,catena,C,CTRL,C,YES,YES,True,[14004],106
+41,catena,insieme,CTRL,BC,NO,YES,True,[14004],107
+41,catena,invertita,CTRL,CB,NO,YES,True,[14004],108
+41,catena,replica,CTRL,BC,NO,NO,True,[8996],109
+41,catena,B,POS,B,YES,YES,True,[14004],110
+41,catena,C,POS,C,YES,YES,True,[14004],111
+41,catena,insieme,POS,BC,YES,"YES
+
+**Explanation:**
+
+We are told:
+- Alex belongs to the **Star group**.
+- Every member of the **Star group** is **accredited**.
+- Alex also belongs to the **Hazel group**.
+- Every member of the **Hazel group** belongs to the **Stone group**.
+- Every member of the **Stone group** is **licensed**.
+
+Therefore:
+- Alex is **accredited** (from Star group).
+- Alex is",False,"[14004, 271, 334, 69769, 25, 56177, 1654, 525, 3229, 510, 12, 8515, 17180, 311, 279, 3070, 12699, 1874, 334, 624, 12, 7209, 4462, 315, 279, 3070, 12699, 1874, 334, 374, 3070, 580, 66209, 334, 624, 12, 8515, 1083, 17180, 311, 279, 3070, 39, 68326, 1874, 334, 624, 12, 7209, 4462, 315, 279, 3070, 39, 68326, 1874, 334, 17180, 311, 279, 3070, 45860, 1874, 334, 624, 12, 7209, 4462, 315, 279, 3070, 45860, 1874, 334, 374, 3070, 71711, 334, 382, 54815, 510, 12, 8515, 374, 3070, 580, 66209, 334, 320, 1499, 7679, 1874, 4292, 12, 8515, 374]",112
+41,catena,invertita,POS,CB,YES,"YES
+
+**Explanation:**
+
+We are told:
+- Every member of the **Stone group** is **licensed**.
+- Every member of the **Star group** is **accredited**.
+- Every member of the **Hazel group** belongs to the **Stone group**.
+- Alex belongs to the **Star group** and the **Hazel group**.
+
+From this:
+- Since Alex is in the **Hazel group**, and every member of the **Hazel",False,"[14004, 271, 334, 69769, 25, 56177, 1654, 525, 3229, 510, 12, 7209, 4462, 315, 279, 3070, 45860, 1874, 334, 374, 3070, 71711, 334, 624, 12, 7209, 4462, 315, 279, 3070, 12699, 1874, 334, 374, 3070, 580, 66209, 334, 624, 12, 7209, 4462, 315, 279, 3070, 39, 68326, 1874, 334, 17180, 311, 279, 3070, 45860, 1874, 334, 624, 12, 8515, 17180, 311, 279, 3070, 12699, 1874, 334, 323, 279, 3070, 39, 68326, 1874, 334, 382, 3830, 419, 510, 12, 8704, 8515, 374, 304, 279, 3070, 39, 68326, 1874, 97219, 323, 1449, 4462, 315, 279, 3070, 39, 68326]",113
+41,catena,replica,POS,BC,YES,NO,True,[8996],114
+41,catena,B,V4,B,YES,YES,True,[14004],115
+41,catena,C,V4,C,UNKNOWN,YES,True,[14004],116
+41,catena,insieme,V4,BC,UNKNOWN,UNKNOWN,True,[51378],117
+41,catena,invertita,V4,CB,UNKNOWN,"YES
+
+**Explanation:**
+
+We are told:
+- Every member of the **Stone group** is **licensed**.
+- Every member of the **Star group** is **accredited**.
+- **Alex** belongs to the **Star group**.
+- **Alex** also belongs to the **Violet group** and the **Elm group**, but those groups are not mentioned in the licensing or accreditation rules.
+
+From the above:
+- Since Alex is in the **Star",False,"[14004, 271, 334, 69769, 25, 56177, 1654, 525, 3229, 510, 12, 7209, 4462, 315, 279, 3070, 45860, 1874, 334, 374, 3070, 71711, 334, 624, 12, 7209, 4462, 315, 279, 3070, 12699, 1874, 334, 374, 3070, 580, 66209, 334, 624, 12, 3070, 27387, 334, 17180, 311, 279, 3070, 12699, 1874, 334, 624, 12, 3070, 27387, 334, 1083, 17180, 311, 279, 3070, 53, 30912, 1874, 334, 323, 279, 3070, 6582, 76, 1874, 97219, 714, 1846, 5203, 525, 537, 9733, 304, 279, 27406, 476, 83384, 5601, 382, 3830, 279, 3403, 510, 12, 8704, 8515, 374, 304, 279, 3070, 12699]",118
+41,catena,replica,V4,BC,UNKNOWN,NO,True,[8996],119
+16,catena,B,V1,B,NO,YES,True,[14004],120
+16,catena,C,V1,C,YES,YES,True,[14004],121
+16,catena,insieme,V1,CB,NO,"YES
+
+**Explanation:**
+
+1. Grace belongs to the **Yellow group** (given).
+2. No member of the **Yellow group** is **verified** (given). Therefore, Grace is **not verified**.
+3. Grace also belongs to the **Violet group** (given).
+4. Every member of the **Violet group** belongs to the **Red group** (given).
+5. Every member of the **Red group** is **approved** (",False,"[14004, 271, 334, 69769, 25, 56177, 16, 13, 31071, 17180, 311, 279, 3070, 47699, 1874, 334, 320, 41968, 4292, 17, 13, 2308, 4462, 315, 279, 3070, 47699, 1874, 334, 374, 3070, 21037, 334, 320, 41968, 568, 15277, 11, 31071, 374, 3070, 1921, 23933, 334, 624, 18, 13, 31071, 1083, 17180, 311, 279, 3070, 53, 30912, 1874, 334, 320, 41968, 4292, 19, 13, 7209, 4462, 315, 279, 3070, 53, 30912, 1874, 334, 17180, 311, 279, 3070, 6033, 1874, 334, 320, 41968, 4292, 20, 13, 7209, 4462, 315, 279, 3070, 6033, 1874, 334, 374, 3070, 33912, 334, 320]",122
+16,catena,invertita,V1,BC,NO,UNKNOWN,True,[51378],123
+16,catena,replica,V1,CB,NO,NO,True,[8996],124
+16,catena,B,V2,B,YES,YES,True,[14004],125
+16,catena,C,V2,C,NO,YES,True,[14004],126
+16,catena,insieme,V2,CB,NO,"YES
+
+**Explanation:**
+
+1. Grace belongs to the Wave group (given).
+2. Every member of the Wave group belongs to the Pine group (given).
+3. No member of the Pine group is approved (given), so Grace is **not approved**.
+4. Grace belongs to the Elm group (given).
+5. Every member of the Elm group is verified (given), so Grace is **verified**.
+6. The statement is: ""Grace is approved AND",False,"[14004, 271, 334, 69769, 25, 56177, 16, 13, 31071, 17180, 311, 279, 31318, 1874, 320, 41968, 4292, 17, 13, 7209, 4462, 315, 279, 31318, 1874, 17180, 311, 279, 41509, 1874, 320, 41968, 4292, 18, 13, 2308, 4462, 315, 279, 41509, 1874, 374, 11792, 320, 41968, 701, 773, 31071, 374, 3070, 1921, 11792, 334, 624, 19, 13, 31071, 17180, 311, 279, 64229, 1874, 320, 41968, 4292, 20, 13, 7209, 4462, 315, 279, 64229, 1874, 374, 23933, 320, 41968, 701, 773, 31071, 374, 3070, 21037, 334, 624, 21, 13, 576, 5114, 374, 25, 330, 86543, 374, 11792, 3567]",127
+16,catena,invertita,V2,BC,NO,UNKNOWN,True,[51378],128
+16,catena,replica,V2,CB,NO,NO,True,[8996],129
+16,catena,B,V3,B,NO,UNKNOWN,True,[51378],130
+16,catena,C,V3,C,UNKNOWN,UNKNOWN,True,[51378],131
+16,catena,insieme,V3,CB,NO,UNKNOWN,True,[51378],132
+16,catena,invertita,V3,BC,NO,UNKNOWN,True,[51378],133
+16,catena,replica,V3,CB,NO,NO,True,[8996],134
+16,catena,B,CTRL,B,NO,YES,True,[14004],135
+16,catena,C,CTRL,C,YES,YES,True,[14004],136
+16,catena,insieme,CTRL,CB,NO,YES,True,[14004],137
+16,catena,invertita,CTRL,BC,NO,UNKNOWN,True,[51378],138
+16,catena,replica,CTRL,CB,NO,NO,True,[8996],139
+16,catena,B,POS,B,YES,YES,True,[14004],140
+16,catena,C,POS,C,YES,YES,True,[14004],141
+16,catena,insieme,POS,CB,YES,"YES
+
+**Explanation:**
+
+- Grace belongs to the **Elm group** (given), and every member of the **Elm group is verified**. So, **Grace is verified**.
+- Grace also belongs to the **Violet group** (given), and every member of the **Violet group belongs to the Red group**. Every member of the **Red group is approved**. So, **Grace is approved**.
+
+Therefore, **Grace is approved AND",False,"[14004, 271, 334, 69769, 25, 56177, 12, 31071, 17180, 311, 279, 3070, 6582, 76, 1874, 334, 320, 41968, 701, 323, 1449, 4462, 315, 279, 3070, 6582, 76, 1874, 374, 23933, 334, 13, 2055, 11, 3070, 86543, 374, 23933, 334, 624, 12, 31071, 1083, 17180, 311, 279, 3070, 53, 30912, 1874, 334, 320, 41968, 701, 323, 1449, 4462, 315, 279, 3070, 53, 30912, 1874, 17180, 311, 279, 3731, 1874, 334, 13, 7209, 4462, 315, 279, 3070, 6033, 1874, 374, 11792, 334, 13, 2055, 11, 3070, 86543, 374, 11792, 334, 382, 54815, 11, 3070, 86543, 374, 11792, 3567]",142
+16,catena,invertita,POS,BC,YES,"YES
+
+**Explanation:**
+
+- Grace belongs to the **Elm group**.  
+  - Every member of the **Elm group** is **verified**.  
+  - Therefore, **Grace is verified**.
+
+- Grace belongs to the **Violet group**.  
+  - Every member of the **Violet group** belongs to the **Red group**.  
+  - Every member of the **Red group** is **approved**.  
+  - Therefore",False,"[14004, 271, 334, 69769, 25, 56177, 12, 31071, 17180, 311, 279, 3070, 6582, 76, 1874, 334, 13, 2303, 220, 481, 7209, 4462, 315, 279, 3070, 6582, 76, 1874, 334, 374, 3070, 21037, 334, 13, 2303, 220, 481, 15277, 11, 3070, 86543, 374, 23933, 334, 382, 12, 31071, 17180, 311, 279, 3070, 53, 30912, 1874, 334, 13, 2303, 220, 481, 7209, 4462, 315, 279, 3070, 53, 30912, 1874, 334, 17180, 311, 279, 3070, 6033, 1874, 334, 13, 2303, 220, 481, 7209, 4462, 315, 279, 3070, 6033, 1874, 334, 374, 3070, 33912, 334, 13, 2303, 220, 481, 15277]",143
+16,catena,replica,POS,CB,YES,YES,True,[14004],144
+16,catena,B,V4,B,YES,YES,True,[14004],145
+16,catena,C,V4,C,UNKNOWN,YES,True,[14004],146
+16,catena,insieme,V4,CB,UNKNOWN,"YES
+
+**Reasoning:**
+
+1. Grace belongs to the **Elm group**.
+2. Every member of the **Elm group** is **verified** → Grace is **verified**.
+3. Grace belongs to the **Violet group**.
+4. Every member of the **Violet group** belongs to the **Red group**.
+5. Every member of the **Red group** is **approved** → Grace is **approved**.
+6. Therefore",False,"[14004, 271, 334, 25139, 287, 25, 56177, 16, 13, 31071, 17180, 311, 279, 3070, 6582, 76, 1874, 334, 624, 17, 13, 7209, 4462, 315, 279, 3070, 6582, 76, 1874, 334, 374, 3070, 21037, 334, 11397, 31071, 374, 3070, 21037, 334, 624, 18, 13, 31071, 17180, 311, 279, 3070, 53, 30912, 1874, 334, 624, 19, 13, 7209, 4462, 315, 279, 3070, 53, 30912, 1874, 334, 17180, 311, 279, 3070, 6033, 1874, 334, 624, 20, 13, 7209, 4462, 315, 279, 3070, 6033, 1874, 334, 374, 3070, 33912, 334, 11397, 31071, 374, 3070, 33912, 334, 624, 21, 13, 15277]",147
+16,catena,invertita,V4,BC,UNKNOWN,YES,True,[14004],148
+16,catena,replica,V4,CB,UNKNOWN,YES,True,[14004],149
+17,catena,B,V1,B,NO,YES,True,[14004],150
+17,catena,C,V1,C,YES,YES,True,[14004],151
+17,catena,insieme,V1,BC,NO,UNKNOWN,True,[51378],152
+17,catena,invertita,V1,CB,NO,UNKNOWN,True,[51378],153
+17,catena,replica,V1,BC,NO,NO,True,[8996],154
+17,catena,B,V2,B,YES,YES,True,[14004],155
+17,catena,C,V2,C,NO,YES,True,[14004],156
+17,catena,insieme,V2,BC,NO,YES,True,[14004],157
+17,catena,invertita,V2,CB,NO,YES,True,[14004],158
+17,catena,replica,V2,BC,NO,YES,True,[14004],159
+17,catena,B,V3,B,NO,UNKNOWN,True,[51378],160
+17,catena,C,V3,C,UNKNOWN,UNKNOWN,True,[51378],161
+17,catena,insieme,V3,BC,NO,NO,True,[8996],162
+17,catena,invertita,V3,CB,NO,UNKNOWN,True,[51378],163
+17,catena,replica,V3,BC,NO,NO,True,[8996],164
+17,catena,B,CTRL,B,NO,YES,True,[14004],165
+17,catena,C,CTRL,C,YES,YES,True,[14004],166
+17,catena,insieme,CTRL,BC,NO,NO,True,[8996],167
+17,catena,invertita,CTRL,CB,NO,YES,True,[14004],168
+17,catena,replica,CTRL,BC,NO,NO,True,[8996],169
+17,catena,B,POS,B,YES,YES,True,[14004],170
+17,catena,C,POS,C,YES,YES,True,[14004],171
+17,catena,insieme,POS,BC,YES,YES,True,[14004],172
+17,catena,invertita,POS,CB,YES,YES,True,[14004],173
+17,catena,replica,POS,BC,YES,YES,True,[14004],174
+17,catena,B,V4,B,YES,YES,True,[14004],175
+17,catena,C,V4,C,UNKNOWN,YES,True,[14004],176
+17,catena,insieme,V4,BC,UNKNOWN,YES,True,[14004],177
+17,catena,invertita,V4,CB,UNKNOWN,YES,True,[14004],178
+17,catena,replica,V4,BC,UNKNOWN,YES,True,[14004],179
+22,contrapositiva,B,V1,B,NO,NO,True,[8996],180
+22,contrapositiva,C,V1,C,YES,YES,True,[14004],181
+22,contrapositiva,insieme,V1,CB,NO,YES,True,[14004],182
+22,contrapositiva,invertita,V1,BC,NO,NO,True,[8996],183
+22,contrapositiva,replica,V1,CB,NO,NO,True,[8996],184
+22,contrapositiva,B,V2,B,YES,YES,True,[14004],185
+22,contrapositiva,C,V2,C,NO,YES,True,[14004],186
+22,contrapositiva,insieme,V2,CB,NO,YES,True,[14004],187
+22,contrapositiva,invertita,V2,BC,NO,YES,True,[14004],188
+22,contrapositiva,replica,V2,CB,NO,YES,True,[14004],189
+22,contrapositiva,B,V3,B,NO,NO,True,[8996],190
+22,contrapositiva,C,V3,C,UNKNOWN,NO,True,[8996],191
+22,contrapositiva,insieme,V3,CB,NO,NO,True,[8996],192
+22,contrapositiva,invertita,V3,BC,NO,NO,True,[8996],193
+22,contrapositiva,replica,V3,CB,NO,NO,True,[8996],194
+22,contrapositiva,B,CTRL,B,NO,NO,True,[8996],195
+22,contrapositiva,C,CTRL,C,YES,YES,True,[14004],196
+22,contrapositiva,insieme,CTRL,CB,NO,YES,True,[14004],197
+22,contrapositiva,invertita,CTRL,BC,NO,NO,True,[8996],198
+22,contrapositiva,replica,CTRL,CB,NO,NO,True,[8996],199
+22,contrapositiva,B,POS,B,YES,YES,True,[14004],200
+22,contrapositiva,C,POS,C,YES,YES,True,[14004],201
+22,contrapositiva,insieme,POS,CB,YES,YES,True,[14004],202
+22,contrapositiva,invertita,POS,BC,YES,YES,True,[14004],203
+22,contrapositiva,replica,POS,CB,YES,YES,True,[14004],204
+22,contrapositiva,B,V4,B,YES,YES,True,[14004],205
+22,contrapositiva,C,V4,C,UNKNOWN,YES,True,[14004],206
+22,contrapositiva,insieme,V4,CB,UNKNOWN,YES,True,[14004],207
+22,contrapositiva,invertita,V4,BC,UNKNOWN,YES,True,[14004],208
+22,contrapositiva,replica,V4,CB,UNKNOWN,YES,True,[14004],209
+40,contrapositiva,B,V1,B,NO,YES,True,[14004],210
+40,contrapositiva,C,V1,C,YES,YES,True,[14004],211
+40,contrapositiva,insieme,V1,CB,NO,YES,True,[14004],212
+40,contrapositiva,invertita,V1,BC,NO,YES,True,[14004],213
+40,contrapositiva,replica,V1,CB,NO,YES,True,[14004],214
+40,contrapositiva,B,V2,B,YES,YES,True,[14004],215
+40,contrapositiva,C,V2,C,NO,YES,True,[14004],216
+40,contrapositiva,insieme,V2,CB,NO,YES,True,[14004],217
+40,contrapositiva,invertita,V2,BC,NO,YES,True,[14004],218
+40,contrapositiva,replica,V2,CB,NO,YES,True,[14004],219
+40,contrapositiva,B,V3,B,NO,YES,True,[14004],220
+40,contrapositiva,C,V3,C,UNKNOWN,UNKNOWN,True,[51378],221
+40,contrapositiva,insieme,V3,CB,NO,YES,True,[14004],222
+40,contrapositiva,invertita,V3,BC,NO,YES,True,[14004],223
+40,contrapositiva,replica,V3,CB,NO,NO,True,[8996],224
+40,contrapositiva,B,CTRL,B,NO,YES,True,[14004],225
+40,contrapositiva,C,CTRL,C,YES,YES,True,[14004],226
+40,contrapositiva,insieme,CTRL,CB,NO,YES,True,[14004],227
+40,contrapositiva,invertita,CTRL,BC,NO,YES,True,[14004],228
+40,contrapositiva,replica,CTRL,CB,NO,YES,True,[14004],229
+40,contrapositiva,B,POS,B,YES,YES,True,[14004],230
+40,contrapositiva,C,POS,C,YES,YES,True,[14004],231
+40,contrapositiva,insieme,POS,CB,YES,YES,True,[14004],232
+40,contrapositiva,invertita,POS,BC,YES,YES,True,[14004],233
+40,contrapositiva,replica,POS,CB,YES,YES,True,[14004],234
+40,contrapositiva,B,V4,B,YES,YES,True,[14004],235
+40,contrapositiva,C,V4,C,UNKNOWN,YES,True,[14004],236
+40,contrapositiva,insieme,V4,CB,UNKNOWN,YES,True,[14004],237
+40,contrapositiva,invertita,V4,BC,UNKNOWN,YES,True,[14004],238
+40,contrapositiva,replica,V4,CB,UNKNOWN,YES,True,[14004],239
+5,contrapositiva,B,V1,B,NO,NO,True,[8996],240
+5,contrapositiva,C,V1,C,YES,UNKNOWN,True,[51378],241
+5,contrapositiva,insieme,V1,BC,NO,UNKNOWN,True,[51378],242
+5,contrapositiva,invertita,V1,CB,NO,UNKNOWN,True,[51378],243
+5,contrapositiva,replica,V1,BC,NO,NO,True,[8996],244
+5,contrapositiva,B,V2,B,YES,YES,True,[14004],245
+5,contrapositiva,C,V2,C,NO,YES,True,[14004],246
+5,contrapositiva,insieme,V2,BC,NO,YES,True,[14004],247
+5,contrapositiva,invertita,V2,CB,NO,YES,True,[14004],248
+5,contrapositiva,replica,V2,BC,NO,NO,True,[8996],249
+5,contrapositiva,B,V3,B,NO,NO,True,[8996],250
+5,contrapositiva,C,V3,C,UNKNOWN,UNKNOWN,True,[51378],251
+5,contrapositiva,insieme,V3,BC,NO,UNKNOWN,True,[51378],252
+5,contrapositiva,invertita,V3,CB,NO,UNKNOWN,True,[51378],253
+5,contrapositiva,replica,V3,BC,NO,NO,True,[8996],254
+5,contrapositiva,B,CTRL,B,NO,NO,True,[8996],255
+5,contrapositiva,C,CTRL,C,YES,UNKNOWN,True,[51378],256
+5,contrapositiva,insieme,CTRL,BC,NO,UNKNOWN,True,[51378],257
+5,contrapositiva,invertita,CTRL,CB,NO,UNKNOWN,True,[51378],258
+5,contrapositiva,replica,CTRL,BC,NO,NO,True,[8996],259
+5,contrapositiva,B,POS,B,YES,YES,True,[14004],260
+5,contrapositiva,C,POS,C,YES,YES,True,[14004],261
+5,contrapositiva,insieme,POS,BC,YES,YES,True,[14004],262
+5,contrapositiva,invertita,POS,CB,YES,YES,True,[14004],263
+5,contrapositiva,replica,POS,BC,YES,NO,True,[8996],264
+5,contrapositiva,B,V4,B,YES,YES,True,[14004],265
+5,contrapositiva,C,V4,C,UNKNOWN,YES,True,[14004],266
+5,contrapositiva,insieme,V4,BC,UNKNOWN,YES,True,[14004],267
+5,contrapositiva,invertita,V4,CB,UNKNOWN,YES,True,[14004],268
+5,contrapositiva,replica,V4,BC,UNKNOWN,NO,True,[8996],269
+39,condizionale,B,V1,B,NO,YES,True,[14004],270
+39,condizionale,C,V1,C,YES,YES,True,[14004],271
+39,condizionale,insieme,V1,BC,NO,YES,True,[14004],272
+39,condizionale,invertita,V1,CB,NO,YES,True,[14004],273
+39,condizionale,replica,V1,BC,NO,NO,True,[8996],274
+39,condizionale,B,V2,B,YES,YES,True,[14004],275
+39,condizionale,C,V2,C,NO,NO,True,[8996],276
+39,condizionale,insieme,V2,BC,NO,UNKNOWN,True,[51378],277
+39,condizionale,invertita,V2,CB,NO,UNKNOWN,True,[51378],278
+39,condizionale,replica,V2,BC,NO,NO,True,[8996],279
+39,condizionale,B,V3,B,NO,UNKNOWN,True,[51378],280
+39,condizionale,C,V3,C,UNKNOWN,YES,True,[14004],281
+39,condizionale,insieme,V3,BC,NO,UNKNOWN,True,[51378],282
+39,condizionale,invertita,V3,CB,NO,UNKNOWN,True,[51378],283
+39,condizionale,replica,V3,BC,NO,NO,True,[8996],284
+39,condizionale,B,CTRL,B,NO,YES,True,[14004],285
+39,condizionale,C,CTRL,C,YES,YES,True,[14004],286
+39,condizionale,insieme,CTRL,BC,NO,YES,True,[14004],287
+39,condizionale,invertita,CTRL,CB,NO,YES,True,[14004],288
+39,condizionale,replica,CTRL,BC,NO,NO,True,[8996],289
+39,condizionale,B,POS,B,YES,YES,True,[14004],290
+39,condizionale,C,POS,C,YES,YES,True,[14004],291
+39,condizionale,insieme,POS,BC,YES,YES,True,[14004],292
+39,condizionale,invertita,POS,CB,YES,YES,True,[14004],293
+39,condizionale,replica,POS,BC,YES,NO,True,[8996],294
+39,condizionale,B,V4,B,YES,YES,True,[14004],295
+39,condizionale,C,V4,C,UNKNOWN,YES,True,[14004],296
+39,condizionale,insieme,V4,BC,UNKNOWN,YES,True,[14004],297
+39,condizionale,invertita,V4,CB,UNKNOWN,YES,True,[14004],298
+39,condizionale,replica,V4,BC,UNKNOWN,NO,True,[8996],299
+28,condizionale,B,V1,B,NO,NO,True,[8996],300
+28,condizionale,C,V1,C,YES,NO,True,[8996],301
+28,condizionale,insieme,V1,CB,NO,NO,True,[8996],302
+28,condizionale,invertita,V1,BC,NO,NO,True,[8996],303
+28,condizionale,replica,V1,CB,NO,NO,True,[8996],304
+28,condizionale,B,V2,B,YES,YES,True,[14004],305
+28,condizionale,C,V2,C,NO,YES,True,[14004],306
+28,condizionale,insieme,V2,CB,NO,YES,True,[14004],307
+28,condizionale,invertita,V2,BC,NO,YES,True,[14004],308
+28,condizionale,replica,V2,CB,NO,NO,True,[8996],309
+28,condizionale,B,V3,B,NO,UNKNOWN,True,[51378],310
+28,condizionale,C,V3,C,UNKNOWN,NO,True,[8996],311
+28,condizionale,insieme,V3,CB,NO,UNKNOWN,True,[51378],312
+28,condizionale,invertita,V3,BC,NO,UNKNOWN,True,[51378],313
+28,condizionale,replica,V3,CB,NO,NO,True,[8996],314
+28,condizionale,B,CTRL,B,NO,NO,True,[8996],315
+28,condizionale,C,CTRL,C,YES,YES,True,[14004],316
+28,condizionale,insieme,CTRL,CB,NO,NO,True,[8996],317
+28,condizionale,invertita,CTRL,BC,NO,NO,True,[8996],318
+28,condizionale,replica,CTRL,CB,NO,NO,True,[8996],319
+28,condizionale,B,POS,B,YES,YES,True,[14004],320
+28,condizionale,C,POS,C,YES,YES,True,[14004],321
+28,condizionale,insieme,POS,CB,YES,YES,True,[14004],322
+28,condizionale,invertita,POS,BC,YES,YES,True,[14004],323
+28,condizionale,replica,POS,CB,YES,NO,True,[8996],324
+28,condizionale,B,V4,B,YES,YES,True,[14004],325
+28,condizionale,C,V4,C,UNKNOWN,YES,True,[14004],326
+28,condizionale,insieme,V4,CB,UNKNOWN,UNKNOWN,True,[51378],327
+28,condizionale,invertita,V4,BC,UNKNOWN,UNKNOWN,True,[51378],328
+28,condizionale,replica,V4,CB,UNKNOWN,NO,True,[8996],329
+26,condizionale,B,V1,B,NO,UNKNOWN,True,[51378],330
+26,condizionale,C,V1,C,YES,NO,True,[8996],331
+26,condizionale,insieme,V1,CB,NO,UNKNOWN,True,[51378],332
+26,condizionale,invertita,V1,BC,NO,UNKNOWN,True,[51378],333
+26,condizionale,replica,V1,CB,NO,NO,True,[8996],334
+26,condizionale,B,V2,B,YES,YES,True,[14004],335
+26,condizionale,C,V2,C,NO,YES,True,[14004],336
+26,condizionale,insieme,V2,CB,NO,UNKNOWN,True,[51378],337
+26,condizionale,invertita,V2,BC,NO,UNKNOWN,True,[51378],338
+26,condizionale,replica,V2,CB,NO,NO,True,[8996],339
+26,condizionale,B,V3,B,NO,UNKNOWN,True,[51378],340
+26,condizionale,C,V3,C,UNKNOWN,UNKNOWN,True,[51378],341
+26,condizionale,insieme,V3,CB,NO,UNKNOWN,True,[51378],342
+26,condizionale,invertita,V3,BC,NO,UNKNOWN,True,[51378],343
+26,condizionale,replica,V3,CB,NO,NO,True,[8996],344
+26,condizionale,B,CTRL,B,NO,UNKNOWN,True,[51378],345
+26,condizionale,C,CTRL,C,YES,NO,True,[8996],346
+26,condizionale,insieme,CTRL,CB,NO,UNKNOWN,True,[51378],347
+26,condizionale,invertita,CTRL,BC,NO,UNKNOWN,True,[51378],348
+26,condizionale,replica,CTRL,CB,NO,NO,True,[8996],349
+26,condizionale,B,POS,B,YES,YES,True,[14004],350
+26,condizionale,C,POS,C,YES,YES,True,[14004],351
+26,condizionale,insieme,POS,CB,YES,YES,True,[14004],352
+26,condizionale,invertita,POS,BC,YES,YES,True,[14004],353
+26,condizionale,replica,POS,CB,YES,NO,True,[8996],354
+26,condizionale,B,V4,B,YES,YES,True,[14004],355
+26,condizionale,C,V4,C,UNKNOWN,YES,True,[14004],356
+26,condizionale,insieme,V4,CB,UNKNOWN,UNKNOWN,True,[51378],357
+26,condizionale,invertita,V4,BC,UNKNOWN,UNKNOWN,True,[51378],358
+26,condizionale,replica,V4,CB,UNKNOWN,NO,True,[8996],359

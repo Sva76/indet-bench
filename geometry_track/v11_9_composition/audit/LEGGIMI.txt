@@ -1,0 +1,25 @@
+IndetBench v11.9 | Audit del run Qwen3-8B del 18 dicembre 2026
+
+Il file sorgente è IndetBench_v11_9_COMPLETO_325_20261218T155451551999Z.zip.
+Questo pacchetto contiene i risultati dell’audit e il codice che li genera. L’archivio sorgente va conservato separatamente.
+
+Ricalcolo da terminale, con Python 3, NumPy e pandas installati
+
+python verifica.py IndetBench_v11_9_COMPLETO_325_20261218T155451551999Z.zip ricalcolo
+
+Il programma controlla l'hash del file sorgente, il manifesto interno, il piano, l'asse B, le ricevute e gli input ricostruiti a partire da token.json. Verifica le identità degli scarti, degli angoli rispetto alle due somme e dei residui delle diadi. Ricostruisce le medie per fascia da strati.csv. Confronta le proiezioni sull'asse B con quelle dei vettori medi effettivamente inclusi e controlla i confronti fra insiemi in T. Per i confronti fra ordini verifica copertura e coerenza con le inversioni. Gli angoli fra gli ordini sono quelli registrati nel file sorgente. Gli stati originali nei 100 blocchi di Drive non sono nello ZIP e le loro impronte non si possono ricalcolare da qui. L'audit non esegue Qwen.
+
+Lettura dei file in dati/
+
+- verifica.json riassume i controlli, le tolleranze osservate e le durate registrate. Il tempo dei blocchi non include preparazione, analisi ed esportazione.
+- progressione.csv dà le medie per numero di coppie. Per k fissato ogni insieme ha lo stesso numero di ordini. rel_somma usa la somma delle firme individuali. rel_pos usa i cambiamenti di una sola coppia alla volta rispetto alla condizione con tutte le seconde schede in CTRL, nello stesso testo. Entrambi usano la norma della differenza divisa per la somma delle norme. Sono rapporti fra 0 e 1, non percentuali di varianza spiegata.
+- singole_diadi_esempi.csv e angoli_diadi.csv riportano le cinque singole, le venti diadi e alcuni esempi, poi i 190 confronti fra diadi ordinate. La lettera B nelle sequenze identifica S130. Il campo proiezione_B indica il prodotto scalare sull'asse B congelato.
+- percorsi_120.csv allinea a ogni permutazione i suoi cinque prefissi. I messaggi sono acquisiti separatamente. La colonna crescente richiede quattro incrementi strettamente positivi. I 120 percorsi condividono le stesse storie. L’aumento dello scarto dalla somma delle isolate si verifica in ogni passaggio per 62 ordini T e 35 L. Per lo scarto in posizione i conteggi sono 100 T e 89 L. Le proiezioni su B hanno segno e non misurano la distanza dalla somma.
+- angoli_per_posizioni_uguali.csv raggruppa i 7.140 confronti fra ordini finali per numero di lettere nella stessa posizione. angoli_per_inversioni_Kendall.csv li raggruppa per numero minimo di scambi adiacenti necessari a passare da un ordine all’altro. F è la firma, R il residuo in posizione.
+- ordini_U_P.csv e medie_U_P.csv mantengono separati i fatti originali U e i fatti invertiti P. T usa la persona originaria e L una diversa, per cui i fatti modificati sono irrilevanti. delta indica T meno L. Per k = 5, in 57 ordini la proiezione media su B per T ha segno opposto tra U e P. Questo conteggio considera proiezioni di qualsiasi ampiezza.
+- quota_media_vettoriale.csv è un controllo descrittivo aggiuntivo per T. Per ogni insieme, tipo di fatti e strato si calcola il rapporto tra il quadrato della norma del vettore medio sugli ordini e la media sugli ordini delle norme al quadrato. media_quote è la media semplice dei 32 rapporti fra U e P e strati 21–36. quota_aggregata divide le somme dei numeratori e dei denominatori. Queste misure non stabiliscono un'invarianza. Anche direzioni ortogonali di norma uguale danno una quota pari a uno diviso il numero di ordini.
+- profilo_strati.csv include gli strati da 1 a 36. primo_token.csv mostra il primo token con probabilità massima. La riga ALTRO corrisponde a un ID diverso da quello esatto di NO e non equivale necessariamente a una risposta logicamente sbagliata.
+- norma_pura è la norma della differenza finita di grado k. Per k = 1 resta vuota. La colonna esplorativa norma_pura_scalata divide per la radice quadrata del numero di termini, cioè 2 elevato a k/2. Serve a rendere visibile il cambio di scala del contrasto. Non rappresenta una correzione del rumore o un test statistico.
+- Salvo indicazione diversa, le sintesi usano gli strati 21–36, prima mediati per strato e poi su U e P. Il quintetto è uno solo. Gli ordini, gli strati e le maschere non costituiscono repliche indipendenti.
+
+SHA256.json in questo pacchetto copre tutte le sue voci tranne il manifesto stesso.

@@ -1,0 +1,18 @@
+COMPLETO_72
+IndetBench v12.1    /    La firma e le relazioni logiche
+La posizione di UNKNOWN, la riconoscibilità del problema e la risposta esplicita sono misure separate.
+Ogni testo è stato presentato da solo. O è la versione originale, P inverte le premesse, Q riformula P e N rinomina le persone di Q. N1 e N2 cambiano una sola proprietà nella domanda di N. R rinomina anche i tre gruppi intermedi di N. La forma logica usata è la catena.
+Le 36 configurazioni di una vista sono le 6 × 6 combinazioni dei collegamenti. Gli assi della v12.0 provengono dal file indicato in protocollo.json. Si usa il solo asse costruito escludendo le catene. Le proiezioni usano gli strati 21–36.
+
+Per la prima lettura
+• esito.json riporta copertura, giudizi e provenienza. Solo il campione completo ha primari.csv con i tre test, il bootstrap di famiglie e i p corretti. Il p esatto è un controllo. riallineamenti.csv contiene i punteggi per famiglia sotto ogni riallineamento. La colonna 0 corrisponde all'allineamento osservato.
+• T1 usa le terne in N con la stessa domanda, T2 cambia una sola parola nella domanda. terne.csv contiene ogni terna. Si cerca UNKNOWN per proiezione, con un riferimento casuale di 1/3. Un successo relativo non equivale alla classificazione di una richiesta isolata.
+• T3 confronta R e O a risposta identica. Le due assegnazioni differiscono nel ruolo delle due persone estranee alla domanda. Per ogni assegnazione si mediano le sei possibili denominazioni intermedie. Il livello casuale è 1/2. Un risultato negativo può dipendere dalla poca attenzione ai dettagli estranei alla domanda.
+• identita.csv riporta i confronti di T3 e il recupero del testo originale per P, Q e N tra dodici configurazioni dello stesso esito. Quest'ultima misura dipende anche dalle coppie di parole che compaiono insieme. Si veda lessico.csv.
+• primo_token.csv e comportamento.csv trattano il primo token del modello. ALTRO include ogni token diverso dalle tre etichette. risposte.csv contiene tutte le probabilità di quelle etichette senza rinormalizzare. famiglia.csv, fasce.csv e strati.csv permettono i controlli secondari.
+
+Verifica
+• dati.gz contiene piano degli stimoli, tabella dei token e asse. Le tabelle stimoli.csv, logica.csv, bilanciamento.csv, lessico.csv e controllo_precedente.csv si riferiscono a tutto il piano anche nei risultati parziali. token.json raccoglie i token effettivi controllati prima dell'inferenza. I blocchi individuali BF16 sono su Drive accanto alle ricevute.
+• misure.npz conserva le proiezioni individuali per gli strati 21–36 nelle sette viste, e i coseni per i 36 strati in P, Q, N, R contro O. Gli indici delle dodici alternative si trovano in candidati. Le colonne pari partendo da zero mantengono le tre relazioni. Le dispari scambiano le relazioni dei due terzi. SHA256.json è escluso dal proprio elenco.
+• La modalità RILEGGI_CPU ricalcola tutte le misure dagli stati su Drive. Lo script verifica_cpu.py incluso nel piano CPU ricalcola dai coseni e dalle proiezioni dello ZIP leggero.
+• La prova si limita a un modello e una famiglia di schemi inglesi. La generalizzazione e il legame causale fra geometria e risposta restano da verificare.

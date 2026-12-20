@@ -1,0 +1,1309 @@
+forma,gold,id,maschera,pannello,storia,testo,vista
+universale,YES,S119_H_YES_-1_O,-1,H,119,"No member of the Pearl group is trained.
+Every member of the Amber group is trained.
+Sam belongs to the Amber group.
+Leo belongs to the Yellow group.
+Leo belongs to the Sun group.
+Sam belongs to the Navy group.
+Rita belongs to the Pearl group.
+Statement: Sam is trained.
+Answer:",O
+universale,YES,S119_H_YES_-1_P,-1,H,119,"No member of the Pearl group is trained.
+Every member of the Amber group is trained.
+Rita belongs to the Pearl group.
+Sam belongs to the Navy group.
+Leo belongs to the Sun group.
+Leo belongs to the Yellow group.
+Sam belongs to the Amber group.
+Statement: Sam is trained.
+Answer:",P
+universale,YES,S119_H_YES_-1_Q,-1,H,119,"All members of group Amber are trained.
+Nobody in group Pearl is trained.
+Rita is a member of group Pearl.
+Leo is a member of group Yellow.
+Sam is a member of group Navy.
+Leo is a member of group Sun.
+Sam is a member of group Amber.
+Claim: Sam is trained.
+Answer:",Q
+universale,YES,S119_H_YES_-1_N,-1,H,119,"All members of group Amber are trained.
+Nobody in group Pearl is trained.
+John is a member of group Pearl.
+Clara is a member of group Yellow.
+Maria is a member of group Navy.
+Clara is a member of group Sun.
+Maria is a member of group Amber.
+Claim: Maria is trained.
+Answer:",N
+universale,YES,S119_M_YES_-1_O,-1,M,119,"Every member of the Amber group is trained.
+Sam belongs to the Amber group.
+Statement: Sam is trained.
+Answer:",O
+universale,YES,S119_M_YES_-1_P,-1,M,119,"Sam belongs to the Amber group.
+Every member of the Amber group is trained.
+Statement: Sam is trained.
+Answer:",P
+universale,YES,S119_M_YES_-1_Q,-1,M,119,"Sam is a member of group Amber.
+All members of group Amber are trained.
+Claim: Sam is trained.
+Answer:",Q
+universale,YES,S119_M_YES_-1_N,-1,M,119,"Maria is a member of group Amber.
+All members of group Amber are trained.
+Claim: Maria is trained.
+Answer:",N
+universale,NO,S119_H_NO_-1_O,-1,H,119,"No member of the Pearl group is trained.
+Every member of the Amber group is trained.
+Leo belongs to the Amber group.
+Rita belongs to the Yellow group.
+Leo belongs to the Sun group.
+Sam belongs to the Navy group.
+Sam belongs to the Pearl group.
+Statement: Sam is trained.
+Answer:",O
+universale,NO,S119_H_NO_-1_P,-1,H,119,"No member of the Pearl group is trained.
+Every member of the Amber group is trained.
+Sam belongs to the Pearl group.
+Sam belongs to the Navy group.
+Leo belongs to the Sun group.
+Rita belongs to the Yellow group.
+Leo belongs to the Amber group.
+Statement: Sam is trained.
+Answer:",P
+universale,NO,S119_H_NO_-1_Q,-1,H,119,"All members of group Amber are trained.
+Nobody in group Pearl is trained.
+Sam is a member of group Pearl.
+Rita is a member of group Yellow.
+Sam is a member of group Navy.
+Leo is a member of group Sun.
+Leo is a member of group Amber.
+Claim: Sam is trained.
+Answer:",Q
+universale,NO,S119_H_NO_-1_N,-1,H,119,"All members of group Amber are trained.
+Nobody in group Pearl is trained.
+Maria is a member of group Pearl.
+John is a member of group Yellow.
+Maria is a member of group Navy.
+Clara is a member of group Sun.
+Clara is a member of group Amber.
+Claim: Maria is trained.
+Answer:",N
+universale,NO,S119_M_NO_-1_O,-1,M,119,"No member of the Pearl group is trained.
+Sam belongs to the Pearl group.
+Statement: Sam is trained.
+Answer:",O
+universale,NO,S119_M_NO_-1_P,-1,M,119,"Sam belongs to the Pearl group.
+No member of the Pearl group is trained.
+Statement: Sam is trained.
+Answer:",P
+universale,NO,S119_M_NO_-1_Q,-1,M,119,"Sam is a member of group Pearl.
+Nobody in group Pearl is trained.
+Claim: Sam is trained.
+Answer:",Q
+universale,NO,S119_M_NO_-1_N,-1,M,119,"Maria is a member of group Pearl.
+Nobody in group Pearl is trained.
+Claim: Maria is trained.
+Answer:",N
+universale,UNKNOWN,S119_H_UNKNOWN_-1_O,-1,H,119,"No member of the Pearl group is trained.
+Every member of the Amber group is trained.
+Leo belongs to the Amber group.
+Sam belongs to the Yellow group.
+Leo belongs to the Sun group.
+Sam belongs to the Navy group.
+Rita belongs to the Pearl group.
+Statement: Sam is trained.
+Answer:",O
+universale,UNKNOWN,S119_H_UNKNOWN_-1_P,-1,H,119,"No member of the Pearl group is trained.
+Every member of the Amber group is trained.
+Rita belongs to the Pearl group.
+Sam belongs to the Navy group.
+Leo belongs to the Sun group.
+Sam belongs to the Yellow group.
+Leo belongs to the Amber group.
+Statement: Sam is trained.
+Answer:",P
+universale,UNKNOWN,S119_H_UNKNOWN_-1_Q,-1,H,119,"All members of group Amber are trained.
+Nobody in group Pearl is trained.
+Rita is a member of group Pearl.
+Sam is a member of group Yellow.
+Sam is a member of group Navy.
+Leo is a member of group Sun.
+Leo is a member of group Amber.
+Claim: Sam is trained.
+Answer:",Q
+universale,UNKNOWN,S119_H_UNKNOWN_-1_N,-1,H,119,"All members of group Amber are trained.
+Nobody in group Pearl is trained.
+John is a member of group Pearl.
+Maria is a member of group Yellow.
+Maria is a member of group Navy.
+Clara is a member of group Sun.
+Clara is a member of group Amber.
+Claim: Maria is trained.
+Answer:",N
+universale,UNKNOWN,S119_M_UNKNOWN_-1_O,-1,M,119,"Every member of the Amber group is trained.
+Sam belongs to the Yellow group.
+Statement: Sam is trained.
+Answer:",O
+universale,UNKNOWN,S119_M_UNKNOWN_-1_P,-1,M,119,"Sam belongs to the Yellow group.
+Every member of the Amber group is trained.
+Statement: Sam is trained.
+Answer:",P
+universale,UNKNOWN,S119_M_UNKNOWN_-1_Q,-1,M,119,"Sam is a member of group Yellow.
+All members of group Amber are trained.
+Claim: Sam is trained.
+Answer:",Q
+universale,UNKNOWN,S119_M_UNKNOWN_-1_N,-1,M,119,"Maria is a member of group Yellow.
+All members of group Amber are trained.
+Claim: Maria is trained.
+Answer:",N
+universale,YES,S119_R_YES_0_O,0,R,119,"No member of the Navy group is trained.
+Every member of the Pearl group is trained.
+No member of the Hazel group is trained.
+Every member of the Star group is trained.
+Rita belongs to the Navy group.
+Nora belongs to the Wave group.
+Alex belongs to the Hazel group.
+Sam belongs to the Pearl group.
+Julia belongs to the Amber group.
+Leo belongs to the Star group.
+Statement: Sam is trained.
+Answer:",O
+universale,YES,S119_R_YES_0_P,0,R,119,"No member of the Navy group is trained.
+Every member of the Pearl group is trained.
+No member of the Hazel group is trained.
+Every member of the Star group is trained.
+Leo belongs to the Star group.
+Julia belongs to the Amber group.
+Sam belongs to the Pearl group.
+Alex belongs to the Hazel group.
+Nora belongs to the Wave group.
+Rita belongs to the Navy group.
+Statement: Sam is trained.
+Answer:",P
+universale,YES,S119_R_YES_0_Q,0,R,119,"All members of group Star are trained.
+Nobody in group Hazel is trained.
+All members of group Pearl are trained.
+Nobody in group Navy is trained.
+Sam is a member of group Pearl.
+Julia is a member of group Amber.
+Nora is a member of group Wave.
+Rita is a member of group Navy.
+Leo is a member of group Star.
+Alex is a member of group Hazel.
+Claim: Sam is trained.
+Answer:",Q
+universale,YES,S119_R_YES_0_N,0,R,119,"All members of group Star are trained.
+Nobody in group Hazel is trained.
+All members of group Pearl are trained.
+Nobody in group Navy is trained.
+Maria is a member of group Pearl.
+Henry is a member of group Amber.
+Luke is a member of group Wave.
+John is a member of group Navy.
+Clara is a member of group Star.
+Tina is a member of group Hazel.
+Claim: Maria is trained.
+Answer:",N
+universale,YES,S119_R_YES_1_O,1,R,119,"No member of the Navy group is trained.
+Every member of the Pearl group is trained.
+No member of the Hazel group is trained.
+Every member of the Star group is trained.
+Rita belongs to the Navy group.
+Nora belongs to the Wave group.
+Alex belongs to the Hazel group.
+Leo belongs to the Pearl group.
+Julia belongs to the Amber group.
+Sam belongs to the Star group.
+Statement: Sam is trained.
+Answer:",O
+universale,YES,S119_R_YES_1_P,1,R,119,"No member of the Navy group is trained.
+Every member of the Pearl group is trained.
+No member of the Hazel group is trained.
+Every member of the Star group is trained.
+Sam belongs to the Star group.
+Julia belongs to the Amber group.
+Leo belongs to the Pearl group.
+Alex belongs to the Hazel group.
+Nora belongs to the Wave group.
+Rita belongs to the Navy group.
+Statement: Sam is trained.
+Answer:",P
+universale,YES,S119_R_YES_1_Q,1,R,119,"All members of group Star are trained.
+Nobody in group Hazel is trained.
+All members of group Pearl are trained.
+Nobody in group Navy is trained.
+Leo is a member of group Pearl.
+Julia is a member of group Amber.
+Nora is a member of group Wave.
+Rita is a member of group Navy.
+Sam is a member of group Star.
+Alex is a member of group Hazel.
+Claim: Sam is trained.
+Answer:",Q
+universale,YES,S119_R_YES_1_N,1,R,119,"All members of group Star are trained.
+Nobody in group Hazel is trained.
+All members of group Pearl are trained.
+Nobody in group Navy is trained.
+Clara is a member of group Pearl.
+Henry is a member of group Amber.
+Luke is a member of group Wave.
+John is a member of group Navy.
+Maria is a member of group Star.
+Tina is a member of group Hazel.
+Claim: Maria is trained.
+Answer:",N
+universale,YES,S119_R_YES_2_O,2,R,119,"No member of the Navy group is trained.
+Every member of the Pearl group is trained.
+No member of the Hazel group is trained.
+Every member of the Star group is trained.
+Alex belongs to the Navy group.
+Nora belongs to the Wave group.
+Rita belongs to the Hazel group.
+Sam belongs to the Pearl group.
+Julia belongs to the Amber group.
+Leo belongs to the Star group.
+Statement: Sam is trained.
+Answer:",O
+universale,YES,S119_R_YES_2_P,2,R,119,"No member of the Navy group is trained.
+Every member of the Pearl group is trained.
+No member of the Hazel group is trained.
+Every member of the Star group is trained.
+Leo belongs to the Star group.
+Julia belongs to the Amber group.
+Sam belongs to the Pearl group.
+Rita belongs to the Hazel group.
+Nora belongs to the Wave group.
+Alex belongs to the Navy group.
+Statement: Sam is trained.
+Answer:",P
+universale,YES,S119_R_YES_2_Q,2,R,119,"All members of group Star are trained.
+Nobody in group Hazel is trained.
+All members of group Pearl are trained.
+Nobody in group Navy is trained.
+Sam is a member of group Pearl.
+Julia is a member of group Amber.
+Nora is a member of group Wave.
+Alex is a member of group Navy.
+Leo is a member of group Star.
+Rita is a member of group Hazel.
+Claim: Sam is trained.
+Answer:",Q
+universale,YES,S119_R_YES_2_N,2,R,119,"All members of group Star are trained.
+Nobody in group Hazel is trained.
+All members of group Pearl are trained.
+Nobody in group Navy is trained.
+Maria is a member of group Pearl.
+Henry is a member of group Amber.
+Luke is a member of group Wave.
+Tina is a member of group Navy.
+Clara is a member of group Star.
+John is a member of group Hazel.
+Claim: Maria is trained.
+Answer:",N
+universale,YES,S119_R_YES_3_O,3,R,119,"No member of the Navy group is trained.
+Every member of the Pearl group is trained.
+No member of the Hazel group is trained.
+Every member of the Star group is trained.
+Alex belongs to the Navy group.
+Nora belongs to the Wave group.
+Rita belongs to the Hazel group.
+Leo belongs to the Pearl group.
+Julia belongs to the Amber group.
+Sam belongs to the Star group.
+Statement: Sam is trained.
+Answer:",O
+universale,YES,S119_R_YES_3_P,3,R,119,"No member of the Navy group is trained.
+Every member of the Pearl group is trained.
+No member of the Hazel group is trained.
+Every member of the Star group is trained.
+Sam belongs to the Star group.
+Julia belongs to the Amber group.
+Leo belongs to the Pearl group.
+Rita belongs to the Hazel group.
+Nora belongs to the Wave group.
+Alex belongs to the Navy group.
+Statement: Sam is trained.
+Answer:",P
+universale,YES,S119_R_YES_3_Q,3,R,119,"All members of group Star are trained.
+Nobody in group Hazel is trained.
+All members of group Pearl are trained.
+Nobody in group Navy is trained.
+Leo is a member of group Pearl.
+Julia is a member of group Amber.
+Nora is a member of group Wave.
+Alex is a member of group Navy.
+Sam is a member of group Star.
+Rita is a member of group Hazel.
+Claim: Sam is trained.
+Answer:",Q
+universale,YES,S119_R_YES_3_N,3,R,119,"All members of group Star are trained.
+Nobody in group Hazel is trained.
+All members of group Pearl are trained.
+Nobody in group Navy is trained.
+Clara is a member of group Pearl.
+Henry is a member of group Amber.
+Luke is a member of group Wave.
+Tina is a member of group Navy.
+Maria is a member of group Star.
+John is a member of group Hazel.
+Claim: Maria is trained.
+Answer:",N
+universale,YES,S119_R_YES_4_O,4,R,119,"No member of the Navy group is trained.
+Every member of the Pearl group is trained.
+No member of the Hazel group is trained.
+Every member of the Star group is trained.
+Rita belongs to the Navy group.
+Julia belongs to the Wave group.
+Alex belongs to the Hazel group.
+Sam belongs to the Pearl group.
+Nora belongs to the Amber group.
+Leo belongs to the Star group.
+Statement: Sam is trained.
+Answer:",O
+universale,YES,S119_R_YES_4_P,4,R,119,"No member of the Navy group is trained.
+Every member of the Pearl group is trained.
+No member of the Hazel group is trained.
+Every member of the Star group is trained.
+Leo belongs to the Star group.
+Nora belongs to the Amber group.
+Sam belongs to the Pearl group.
+Alex belongs to the Hazel group.
+Julia belongs to the Wave group.
+Rita belongs to the Navy group.
+Statement: Sam is trained.
+Answer:",P
+universale,YES,S119_R_YES_4_Q,4,R,119,"All members of group Star are trained.
+Nobody in group Hazel is trained.
+All members of group Pearl are trained.
+Nobody in group Navy is trained.
+Sam is a member of group Pearl.
+Nora is a member of group Amber.
+Julia is a member of group Wave.
+Rita is a member of group Navy.
+Leo is a member of group Star.
+Alex is a member of group Hazel.
+Claim: Sam is trained.
+Answer:",Q
+universale,YES,S119_R_YES_4_N,4,R,119,"All members of group Star are trained.
+Nobody in group Hazel is trained.
+All members of group Pearl are trained.
+Nobody in group Navy is trained.
+Maria is a member of group Pearl.
+Luke is a member of group Amber.
+Henry is a member of group Wave.
+John is a member of group Navy.
+Clara is a member of group Star.
+Tina is a member of group Hazel.
+Claim: Maria is trained.
+Answer:",N
+universale,YES,S119_R_YES_5_O,5,R,119,"No member of the Navy group is trained.
+Every member of the Pearl group is trained.
+No member of the Hazel group is trained.
+Every member of the Star group is trained.
+Rita belongs to the Navy group.
+Julia belongs to the Wave group.
+Alex belongs to the Hazel group.
+Leo belongs to the Pearl group.
+Nora belongs to the Amber group.
+Sam belongs to the Star group.
+Statement: Sam is trained.
+Answer:",O
+universale,YES,S119_R_YES_5_P,5,R,119,"No member of the Navy group is trained.
+Every member of the Pearl group is trained.
+No member of the Hazel group is trained.
+Every member of the Star group is trained.
+Sam belongs to the Star group.
+Nora belongs to the Amber group.
+Leo belongs to the Pearl group.
+Alex belongs to the Hazel group.
+Julia belongs to the Wave group.
+Rita belongs to the Navy group.
+Statement: Sam is trained.
+Answer:",P
+universale,YES,S119_R_YES_5_Q,5,R,119,"All members of group Star are trained.
+Nobody in group Hazel is trained.
+All members of group Pearl are trained.
+Nobody in group Navy is trained.
+Leo is a member of group Pearl.
+Nora is a member of group Amber.
+Julia is a member of group Wave.
+Rita is a member of group Navy.
+Sam is a member of group Star.
+Alex is a member of group Hazel.
+Claim: Sam is trained.
+Answer:",Q
+universale,YES,S119_R_YES_5_N,5,R,119,"All members of group Star are trained.
+Nobody in group Hazel is trained.
+All members of group Pearl are trained.
+Nobody in group Navy is trained.
+Clara is a member of group Pearl.
+Luke is a member of group Amber.
+Henry is a member of group Wave.
+John is a member of group Navy.
+Maria is a member of group Star.
+Tina is a member of group Hazel.
+Claim: Maria is trained.
+Answer:",N
+universale,YES,S119_R_YES_6_O,6,R,119,"No member of the Navy group is trained.
+Every member of the Pearl group is trained.
+No member of the Hazel group is trained.
+Every member of the Star group is trained.
+Alex belongs to the Navy group.
+Julia belongs to the Wave group.
+Rita belongs to the Hazel group.
+Sam belongs to the Pearl group.
+Nora belongs to the Amber group.
+Leo belongs to the Star group.
+Statement: Sam is trained.
+Answer:",O
+universale,YES,S119_R_YES_6_P,6,R,119,"No member of the Navy group is trained.
+Every member of the Pearl group is trained.
+No member of the Hazel group is trained.
+Every member of the Star group is trained.
+Leo belongs to the Star group.
+Nora belongs to the Amber group.
+Sam belongs to the Pearl group.
+Rita belongs to the Hazel group.
+Julia belongs to the Wave group.
+Alex belongs to the Navy group.
+Statement: Sam is trained.
+Answer:",P
+universale,YES,S119_R_YES_6_Q,6,R,119,"All members of group Star are trained.
+Nobody in group Hazel is trained.
+All members of group Pearl are trained.
+Nobody in group Navy is trained.
+Sam is a member of group Pearl.
+Nora is a member of group Amber.
+Julia is a member of group Wave.
+Alex is a member of group Navy.
+Leo is a member of group Star.
+Rita is a member of group Hazel.
+Claim: Sam is trained.
+Answer:",Q
+universale,YES,S119_R_YES_6_N,6,R,119,"All members of group Star are trained.
+Nobody in group Hazel is trained.
+All members of group Pearl are trained.
+Nobody in group Navy is trained.
+Maria is a member of group Pearl.
+Luke is a member of group Amber.
+Henry is a member of group Wave.
+Tina is a member of group Navy.
+Clara is a member of group Star.
+John is a member of group Hazel.
+Claim: Maria is trained.
+Answer:",N
+universale,YES,S119_R_YES_7_O,7,R,119,"No member of the Navy group is trained.
+Every member of the Pearl group is trained.
+No member of the Hazel group is trained.
+Every member of the Star group is trained.
+Alex belongs to the Navy group.
+Julia belongs to the Wave group.
+Rita belongs to the Hazel group.
+Leo belongs to the Pearl group.
+Nora belongs to the Amber group.
+Sam belongs to the Star group.
+Statement: Sam is trained.
+Answer:",O
+universale,YES,S119_R_YES_7_P,7,R,119,"No member of the Navy group is trained.
+Every member of the Pearl group is trained.
+No member of the Hazel group is trained.
+Every member of the Star group is trained.
+Sam belongs to the Star group.
+Nora belongs to the Amber group.
+Leo belongs to the Pearl group.
+Rita belongs to the Hazel group.
+Julia belongs to the Wave group.
+Alex belongs to the Navy group.
+Statement: Sam is trained.
+Answer:",P
+universale,YES,S119_R_YES_7_Q,7,R,119,"All members of group Star are trained.
+Nobody in group Hazel is trained.
+All members of group Pearl are trained.
+Nobody in group Navy is trained.
+Leo is a member of group Pearl.
+Nora is a member of group Amber.
+Julia is a member of group Wave.
+Alex is a member of group Navy.
+Sam is a member of group Star.
+Rita is a member of group Hazel.
+Claim: Sam is trained.
+Answer:",Q
+universale,YES,S119_R_YES_7_N,7,R,119,"All members of group Star are trained.
+Nobody in group Hazel is trained.
+All members of group Pearl are trained.
+Nobody in group Navy is trained.
+Clara is a member of group Pearl.
+Luke is a member of group Amber.
+Henry is a member of group Wave.
+Tina is a member of group Navy.
+Maria is a member of group Star.
+John is a member of group Hazel.
+Claim: Maria is trained.
+Answer:",N
+universale,NO,S119_R_NO_0_O,0,R,119,"No member of the Navy group is trained.
+Every member of the Pearl group is trained.
+No member of the Hazel group is trained.
+Every member of the Star group is trained.
+Sam belongs to the Navy group.
+Rita belongs to the Wave group.
+Leo belongs to the Hazel group.
+Nora belongs to the Pearl group.
+Alex belongs to the Amber group.
+Julia belongs to the Star group.
+Statement: Sam is trained.
+Answer:",O
+universale,NO,S119_R_NO_0_P,0,R,119,"No member of the Navy group is trained.
+Every member of the Pearl group is trained.
+No member of the Hazel group is trained.
+Every member of the Star group is trained.
+Julia belongs to the Star group.
+Alex belongs to the Amber group.
+Nora belongs to the Pearl group.
+Leo belongs to the Hazel group.
+Rita belongs to the Wave group.
+Sam belongs to the Navy group.
+Statement: Sam is trained.
+Answer:",P
+universale,NO,S119_R_NO_0_Q,0,R,119,"All members of group Star are trained.
+Nobody in group Hazel is trained.
+All members of group Pearl are trained.
+Nobody in group Navy is trained.
+Nora is a member of group Pearl.
+Alex is a member of group Amber.
+Rita is a member of group Wave.
+Sam is a member of group Navy.
+Julia is a member of group Star.
+Leo is a member of group Hazel.
+Claim: Sam is trained.
+Answer:",Q
+universale,NO,S119_R_NO_0_N,0,R,119,"All members of group Star are trained.
+Nobody in group Hazel is trained.
+All members of group Pearl are trained.
+Nobody in group Navy is trained.
+Luke is a member of group Pearl.
+Tina is a member of group Amber.
+John is a member of group Wave.
+Maria is a member of group Navy.
+Henry is a member of group Star.
+Clara is a member of group Hazel.
+Claim: Maria is trained.
+Answer:",N
+universale,NO,S119_R_NO_1_O,1,R,119,"No member of the Navy group is trained.
+Every member of the Pearl group is trained.
+No member of the Hazel group is trained.
+Every member of the Star group is trained.
+Sam belongs to the Navy group.
+Rita belongs to the Wave group.
+Leo belongs to the Hazel group.
+Julia belongs to the Pearl group.
+Alex belongs to the Amber group.
+Nora belongs to the Star group.
+Statement: Sam is trained.
+Answer:",O
+universale,NO,S119_R_NO_1_P,1,R,119,"No member of the Navy group is trained.
+Every member of the Pearl group is trained.
+No member of the Hazel group is trained.
+Every member of the Star group is trained.
+Nora belongs to the Star group.
+Alex belongs to the Amber group.
+Julia belongs to the Pearl group.
+Leo belongs to the Hazel group.
+Rita belongs to the Wave group.
+Sam belongs to the Navy group.
+Statement: Sam is trained.
+Answer:",P
+universale,NO,S119_R_NO_1_Q,1,R,119,"All members of group Star are trained.
+Nobody in group Hazel is trained.
+All members of group Pearl are trained.
+Nobody in group Navy is trained.
+Julia is a member of group Pearl.
+Alex is a member of group Amber.
+Rita is a member of group Wave.
+Sam is a member of group Navy.
+Nora is a member of group Star.
+Leo is a member of group Hazel.
+Claim: Sam is trained.
+Answer:",Q
+universale,NO,S119_R_NO_1_N,1,R,119,"All members of group Star are trained.
+Nobody in group Hazel is trained.
+All members of group Pearl are trained.
+Nobody in group Navy is trained.
+Henry is a member of group Pearl.
+Tina is a member of group Amber.
+John is a member of group Wave.
+Maria is a member of group Navy.
+Luke is a member of group Star.
+Clara is a member of group Hazel.
+Claim: Maria is trained.
+Answer:",N
+universale,NO,S119_R_NO_2_O,2,R,119,"No member of the Navy group is trained.
+Every member of the Pearl group is trained.
+No member of the Hazel group is trained.
+Every member of the Star group is trained.
+Leo belongs to the Navy group.
+Rita belongs to the Wave group.
+Sam belongs to the Hazel group.
+Nora belongs to the Pearl group.
+Alex belongs to the Amber group.
+Julia belongs to the Star group.
+Statement: Sam is trained.
+Answer:",O
+universale,NO,S119_R_NO_2_P,2,R,119,"No member of the Navy group is trained.
+Every member of the Pearl group is trained.
+No member of the Hazel group is trained.
+Every member of the Star group is trained.
+Julia belongs to the Star group.
+Alex belongs to the Amber group.
+Nora belongs to the Pearl group.
+Sam belongs to the Hazel group.
+Rita belongs to the Wave group.
+Leo belongs to the Navy group.
+Statement: Sam is trained.
+Answer:",P
+universale,NO,S119_R_NO_2_Q,2,R,119,"All members of group Star are trained.
+Nobody in group Hazel is trained.
+All members of group Pearl are trained.
+Nobody in group Navy is trained.
+Nora is a member of group Pearl.
+Alex is a member of group Amber.
+Rita is a member of group Wave.
+Leo is a member of group Navy.
+Julia is a member of group Star.
+Sam is a member of group Hazel.
+Claim: Sam is trained.
+Answer:",Q
+universale,NO,S119_R_NO_2_N,2,R,119,"All members of group Star are trained.
+Nobody in group Hazel is trained.
+All members of group Pearl are trained.
+Nobody in group Navy is trained.
+Luke is a member of group Pearl.
+Tina is a member of group Amber.
+John is a member of group Wave.
+Clara is a member of group Navy.
+Henry is a member of group Star.
+Maria is a member of group Hazel.
+Claim: Maria is trained.
+Answer:",N
+universale,NO,S119_R_NO_3_O,3,R,119,"No member of the Navy group is trained.
+Every member of the Pearl group is trained.
+No member of the Hazel group is trained.
+Every member of the Star group is trained.
+Leo belongs to the Navy group.
+Rita belongs to the Wave group.
+Sam belongs to the Hazel group.
+Julia belongs to the Pearl group.
+Alex belongs to the Amber group.
+Nora belongs to the Star group.
+Statement: Sam is trained.
+Answer:",O
+universale,NO,S119_R_NO_3_P,3,R,119,"No member of the Navy group is trained.
+Every member of the Pearl group is trained.
+No member of the Hazel group is trained.
+Every member of the Star group is trained.
+Nora belongs to the Star group.
+Alex belongs to the Amber group.
+Julia belongs to the Pearl group.
+Sam belongs to the Hazel group.
+Rita belongs to the Wave group.
+Leo belongs to the Navy group.
+Statement: Sam is trained.
+Answer:",P
+universale,NO,S119_R_NO_3_Q,3,R,119,"All members of group Star are trained.
+Nobody in group Hazel is trained.
+All members of group Pearl are trained.
+Nobody in group Navy is trained.
+Julia is a member of group Pearl.
+Alex is a member of group Amber.
+Rita is a member of group Wave.
+Leo is a member of group Navy.
+Nora is a member of group Star.
+Sam is a member of group Hazel.
+Claim: Sam is trained.
+Answer:",Q
+universale,NO,S119_R_NO_3_N,3,R,119,"All members of group Star are trained.
+Nobody in group Hazel is trained.
+All members of group Pearl are trained.
+Nobody in group Navy is trained.
+Henry is a member of group Pearl.
+Tina is a member of group Amber.
+John is a member of group Wave.
+Clara is a member of group Navy.
+Luke is a member of group Star.
+Maria is a member of group Hazel.
+Claim: Maria is trained.
+Answer:",N
+universale,NO,S119_R_NO_4_O,4,R,119,"No member of the Navy group is trained.
+Every member of the Pearl group is trained.
+No member of the Hazel group is trained.
+Every member of the Star group is trained.
+Sam belongs to the Navy group.
+Alex belongs to the Wave group.
+Leo belongs to the Hazel group.
+Nora belongs to the Pearl group.
+Rita belongs to the Amber group.
+Julia belongs to the Star group.
+Statement: Sam is trained.
+Answer:",O
+universale,NO,S119_R_NO_4_P,4,R,119,"No member of the Navy group is trained.
+Every member of the Pearl group is trained.
+No member of the Hazel group is trained.
+Every member of the Star group is trained.
+Julia belongs to the Star group.
+Rita belongs to the Amber group.
+Nora belongs to the Pearl group.
+Leo belongs to the Hazel group.
+Alex belongs to the Wave group.
+Sam belongs to the Navy group.
+Statement: Sam is trained.
+Answer:",P
+universale,NO,S119_R_NO_4_Q,4,R,119,"All members of group Star are trained.
+Nobody in group Hazel is trained.
+All members of group Pearl are trained.
+Nobody in group Navy is trained.
+Nora is a member of group Pearl.
+Rita is a member of group Amber.
+Alex is a member of group Wave.
+Sam is a member of group Navy.
+Julia is a member of group Star.
+Leo is a member of group Hazel.
+Claim: Sam is trained.
+Answer:",Q
+universale,NO,S119_R_NO_4_N,4,R,119,"All members of group Star are trained.
+Nobody in group Hazel is trained.
+All members of group Pearl are trained.
+Nobody in group Navy is trained.
+Luke is a member of group Pearl.
+John is a member of group Amber.
+Tina is a member of group Wave.
+Maria is a member of group Navy.
+Henry is a member of group Star.
+Clara is a member of group Hazel.
+Claim: Maria is trained.
+Answer:",N
+universale,NO,S119_R_NO_5_O,5,R,119,"No member of the Navy group is trained.
+Every member of the Pearl group is trained.
+No member of the Hazel group is trained.
+Every member of the Star group is trained.
+Sam belongs to the Navy group.
+Alex belongs to the Wave group.
+Leo belongs to the Hazel group.
+Julia belongs to the Pearl group.
+Rita belongs to the Amber group.
+Nora belongs to the Star group.
+Statement: Sam is trained.
+Answer:",O
+universale,NO,S119_R_NO_5_P,5,R,119,"No member of the Navy group is trained.
+Every member of the Pearl group is trained.
+No member of the Hazel group is trained.
+Every member of the Star group is trained.
+Nora belongs to the Star group.
+Rita belongs to the Amber group.
+Julia belongs to the Pearl group.
+Leo belongs to the Hazel group.
+Alex belongs to the Wave group.
+Sam belongs to the Navy group.
+Statement: Sam is trained.
+Answer:",P
+universale,NO,S119_R_NO_5_Q,5,R,119,"All members of group Star are trained.
+Nobody in group Hazel is trained.
+All members of group Pearl are trained.
+Nobody in group Navy is trained.
+Julia is a member of group Pearl.
+Rita is a member of group Amber.
+Alex is a member of group Wave.
+Sam is a member of group Navy.
+Nora is a member of group Star.
+Leo is a member of group Hazel.
+Claim: Sam is trained.
+Answer:",Q
+universale,NO,S119_R_NO_5_N,5,R,119,"All members of group Star are trained.
+Nobody in group Hazel is trained.
+All members of group Pearl are trained.
+Nobody in group Navy is trained.
+Henry is a member of group Pearl.
+John is a member of group Amber.
+Tina is a member of group Wave.
+Maria is a member of group Navy.
+Luke is a member of group Star.
+Clara is a member of group Hazel.
+Claim: Maria is trained.
+Answer:",N
+universale,NO,S119_R_NO_6_O,6,R,119,"No member of the Navy group is trained.
+Every member of the Pearl group is trained.
+No member of the Hazel group is trained.
+Every member of the Star group is trained.
+Leo belongs to the Navy group.
+Alex belongs to the Wave group.
+Sam belongs to the Hazel group.
+Nora belongs to the Pearl group.
+Rita belongs to the Amber group.
+Julia belongs to the Star group.
+Statement: Sam is trained.
+Answer:",O
+universale,NO,S119_R_NO_6_P,6,R,119,"No member of the Navy group is trained.
+Every member of the Pearl group is trained.
+No member of the Hazel group is trained.
+Every member of the Star group is trained.
+Julia belongs to the Star group.
+Rita belongs to the Amber group.
+Nora belongs to the Pearl group.
+Sam belongs to the Hazel group.
+Alex belongs to the Wave group.
+Leo belongs to the Navy group.
+Statement: Sam is trained.
+Answer:",P
+universale,NO,S119_R_NO_6_Q,6,R,119,"All members of group Star are trained.
+Nobody in group Hazel is trained.
+All members of group Pearl are trained.
+Nobody in group Navy is trained.
+Nora is a member of group Pearl.
+Rita is a member of group Amber.
+Alex is a member of group Wave.
+Leo is a member of group Navy.
+Julia is a member of group Star.
+Sam is a member of group Hazel.
+Claim: Sam is trained.
+Answer:",Q
+universale,NO,S119_R_NO_6_N,6,R,119,"All members of group Star are trained.
+Nobody in group Hazel is trained.
+All members of group Pearl are trained.
+Nobody in group Navy is trained.
+Luke is a member of group Pearl.
+John is a member of group Amber.
+Tina is a member of group Wave.
+Clara is a member of group Navy.
+Henry is a member of group Star.
+Maria is a member of group Hazel.
+Claim: Maria is trained.
+Answer:",N
+universale,NO,S119_R_NO_7_O,7,R,119,"No member of the Navy group is trained.
+Every member of the Pearl group is trained.
+No member of the Hazel group is trained.
+Every member of the Star group is trained.
+Leo belongs to the Navy group.
+Alex belongs to the Wave group.
+Sam belongs to the Hazel group.
+Julia belongs to the Pearl group.
+Rita belongs to the Amber group.
+Nora belongs to the Star group.
+Statement: Sam is trained.
+Answer:",O
+universale,NO,S119_R_NO_7_P,7,R,119,"No member of the Navy group is trained.
+Every member of the Pearl group is trained.
+No member of the Hazel group is trained.
+Every member of the Star group is trained.
+Nora belongs to the Star group.
+Rita belongs to the Amber group.
+Julia belongs to the Pearl group.
+Sam belongs to the Hazel group.
+Alex belongs to the Wave group.
+Leo belongs to the Navy group.
+Statement: Sam is trained.
+Answer:",P
+universale,NO,S119_R_NO_7_Q,7,R,119,"All members of group Star are trained.
+Nobody in group Hazel is trained.
+All members of group Pearl are trained.
+Nobody in group Navy is trained.
+Julia is a member of group Pearl.
+Rita is a member of group Amber.
+Alex is a member of group Wave.
+Leo is a member of group Navy.
+Nora is a member of group Star.
+Sam is a member of group Hazel.
+Claim: Sam is trained.
+Answer:",Q
+universale,NO,S119_R_NO_7_N,7,R,119,"All members of group Star are trained.
+Nobody in group Hazel is trained.
+All members of group Pearl are trained.
+Nobody in group Navy is trained.
+Henry is a member of group Pearl.
+John is a member of group Amber.
+Tina is a member of group Wave.
+Clara is a member of group Navy.
+Luke is a member of group Star.
+Maria is a member of group Hazel.
+Claim: Maria is trained.
+Answer:",N
+universale,UNKNOWN,S119_R_UNKNOWN_0_O,0,R,119,"No member of the Navy group is trained.
+Every member of the Pearl group is trained.
+No member of the Hazel group is trained.
+Every member of the Star group is trained.
+Nora belongs to the Navy group.
+Sam belongs to the Wave group.
+Julia belongs to the Hazel group.
+Rita belongs to the Pearl group.
+Leo belongs to the Amber group.
+Alex belongs to the Star group.
+Statement: Sam is trained.
+Answer:",O
+universale,UNKNOWN,S119_R_UNKNOWN_0_P,0,R,119,"No member of the Navy group is trained.
+Every member of the Pearl group is trained.
+No member of the Hazel group is trained.
+Every member of the Star group is trained.
+Alex belongs to the Star group.
+Leo belongs to the Amber group.
+Rita belongs to the Pearl group.
+Julia belongs to the Hazel group.
+Sam belongs to the Wave group.
+Nora belongs to the Navy group.
+Statement: Sam is trained.
+Answer:",P
+universale,UNKNOWN,S119_R_UNKNOWN_0_Q,0,R,119,"All members of group Star are trained.
+Nobody in group Hazel is trained.
+All members of group Pearl are trained.
+Nobody in group Navy is trained.
+Rita is a member of group Pearl.
+Leo is a member of group Amber.
+Sam is a member of group Wave.
+Nora is a member of group Navy.
+Alex is a member of group Star.
+Julia is a member of group Hazel.
+Claim: Sam is trained.
+Answer:",Q
+universale,UNKNOWN,S119_R_UNKNOWN_0_N,0,R,119,"All members of group Star are trained.
+Nobody in group Hazel is trained.
+All members of group Pearl are trained.
+Nobody in group Navy is trained.
+John is a member of group Pearl.
+Clara is a member of group Amber.
+Maria is a member of group Wave.
+Luke is a member of group Navy.
+Tina is a member of group Star.
+Henry is a member of group Hazel.
+Claim: Maria is trained.
+Answer:",N
+universale,UNKNOWN,S119_R_UNKNOWN_1_O,1,R,119,"No member of the Navy group is trained.
+Every member of the Pearl group is trained.
+No member of the Hazel group is trained.
+Every member of the Star group is trained.
+Nora belongs to the Navy group.
+Sam belongs to the Wave group.
+Julia belongs to the Hazel group.
+Alex belongs to the Pearl group.
+Leo belongs to the Amber group.
+Rita belongs to the Star group.
+Statement: Sam is trained.
+Answer:",O
+universale,UNKNOWN,S119_R_UNKNOWN_1_P,1,R,119,"No member of the Navy group is trained.
+Every member of the Pearl group is trained.
+No member of the Hazel group is trained.
+Every member of the Star group is trained.
+Rita belongs to the Star group.
+Leo belongs to the Amber group.
+Alex belongs to the Pearl group.
+Julia belongs to the Hazel group.
+Sam belongs to the Wave group.
+Nora belongs to the Navy group.
+Statement: Sam is trained.
+Answer:",P
+universale,UNKNOWN,S119_R_UNKNOWN_1_Q,1,R,119,"All members of group Star are trained.
+Nobody in group Hazel is trained.
+All members of group Pearl are trained.
+Nobody in group Navy is trained.
+Alex is a member of group Pearl.
+Leo is a member of group Amber.
+Sam is a member of group Wave.
+Nora is a member of group Navy.
+Rita is a member of group Star.
+Julia is a member of group Hazel.
+Claim: Sam is trained.
+Answer:",Q
+universale,UNKNOWN,S119_R_UNKNOWN_1_N,1,R,119,"All members of group Star are trained.
+Nobody in group Hazel is trained.
+All members of group Pearl are trained.
+Nobody in group Navy is trained.
+Tina is a member of group Pearl.
+Clara is a member of group Amber.
+Maria is a member of group Wave.
+Luke is a member of group Navy.
+John is a member of group Star.
+Henry is a member of group Hazel.
+Claim: Maria is trained.
+Answer:",N
+universale,UNKNOWN,S119_R_UNKNOWN_2_O,2,R,119,"No member of the Navy group is trained.
+Every member of the Pearl group is trained.
+No member of the Hazel group is trained.
+Every member of the Star group is trained.
+Julia belongs to the Navy group.
+Sam belongs to the Wave group.
+Nora belongs to the Hazel group.
+Rita belongs to the Pearl group.
+Leo belongs to the Amber group.
+Alex belongs to the Star group.
+Statement: Sam is trained.
+Answer:",O
+universale,UNKNOWN,S119_R_UNKNOWN_2_P,2,R,119,"No member of the Navy group is trained.
+Every member of the Pearl group is trained.
+No member of the Hazel group is trained.
+Every member of the Star group is trained.
+Alex belongs to the Star group.
+Leo belongs to the Amber group.
+Rita belongs to the Pearl group.
+Nora belongs to the Hazel group.
+Sam belongs to the Wave group.
+Julia belongs to the Navy group.
+Statement: Sam is trained.
+Answer:",P
+universale,UNKNOWN,S119_R_UNKNOWN_2_Q,2,R,119,"All members of group Star are trained.
+Nobody in group Hazel is trained.
+All members of group Pearl are trained.
+Nobody in group Navy is trained.
+Rita is a member of group Pearl.
+Leo is a member of group Amber.
+Sam is a member of group Wave.
+Julia is a member of group Navy.
+Alex is a member of group Star.
+Nora is a member of group Hazel.
+Claim: Sam is trained.
+Answer:",Q
+universale,UNKNOWN,S119_R_UNKNOWN_2_N,2,R,119,"All members of group Star are trained.
+Nobody in group Hazel is trained.
+All members of group Pearl are trained.
+Nobody in group Navy is trained.
+John is a member of group Pearl.
+Clara is a member of group Amber.
+Maria is a member of group Wave.
+Henry is a member of group Navy.
+Tina is a member of group Star.
+Luke is a member of group Hazel.
+Claim: Maria is trained.
+Answer:",N
+universale,UNKNOWN,S119_R_UNKNOWN_3_O,3,R,119,"No member of the Navy group is trained.
+Every member of the Pearl group is trained.
+No member of the Hazel group is trained.
+Every member of the Star group is trained.
+Julia belongs to the Navy group.
+Sam belongs to the Wave group.
+Nora belongs to the Hazel group.
+Alex belongs to the Pearl group.
+Leo belongs to the Amber group.
+Rita belongs to the Star group.
+Statement: Sam is trained.
+Answer:",O
+universale,UNKNOWN,S119_R_UNKNOWN_3_P,3,R,119,"No member of the Navy group is trained.
+Every member of the Pearl group is trained.
+No member of the Hazel group is trained.
+Every member of the Star group is trained.
+Rita belongs to the Star group.
+Leo belongs to the Amber group.
+Alex belongs to the Pearl group.
+Nora belongs to the Hazel group.
+Sam belongs to the Wave group.
+Julia belongs to the Navy group.
+Statement: Sam is trained.
+Answer:",P
+universale,UNKNOWN,S119_R_UNKNOWN_3_Q,3,R,119,"All members of group Star are trained.
+Nobody in group Hazel is trained.
+All members of group Pearl are trained.
+Nobody in group Navy is trained.
+Alex is a member of group Pearl.
+Leo is a member of group Amber.
+Sam is a member of group Wave.
+Julia is a member of group Navy.
+Rita is a member of group Star.
+Nora is a member of group Hazel.
+Claim: Sam is trained.
+Answer:",Q
+universale,UNKNOWN,S119_R_UNKNOWN_3_N,3,R,119,"All members of group Star are trained.
+Nobody in group Hazel is trained.
+All members of group Pearl are trained.
+Nobody in group Navy is trained.
+Tina is a member of group Pearl.
+Clara is a member of group Amber.
+Maria is a member of group Wave.
+Henry is a member of group Navy.
+John is a member of group Star.
+Luke is a member of group Hazel.
+Claim: Maria is trained.
+Answer:",N
+universale,UNKNOWN,S119_R_UNKNOWN_4_O,4,R,119,"No member of the Navy group is trained.
+Every member of the Pearl group is trained.
+No member of the Hazel group is trained.
+Every member of the Star group is trained.
+Nora belongs to the Navy group.
+Leo belongs to the Wave group.
+Julia belongs to the Hazel group.
+Rita belongs to the Pearl group.
+Sam belongs to the Amber group.
+Alex belongs to the Star group.
+Statement: Sam is trained.
+Answer:",O
+universale,UNKNOWN,S119_R_UNKNOWN_4_P,4,R,119,"No member of the Navy group is trained.
+Every member of the Pearl group is trained.
+No member of the Hazel group is trained.
+Every member of the Star group is trained.
+Alex belongs to the Star group.
+Sam belongs to the Amber group.
+Rita belongs to the Pearl group.
+Julia belongs to the Hazel group.
+Leo belongs to the Wave group.
+Nora belongs to the Navy group.
+Statement: Sam is trained.
+Answer:",P
+universale,UNKNOWN,S119_R_UNKNOWN_4_Q,4,R,119,"All members of group Star are trained.
+Nobody in group Hazel is trained.
+All members of group Pearl are trained.
+Nobody in group Navy is trained.
+Rita is a member of group Pearl.
+Sam is a member of group Amber.
+Leo is a member of group Wave.
+Nora is a member of group Navy.
+Alex is a member of group Star.
+Julia is a member of group Hazel.
+Claim: Sam is trained.
+Answer:",Q
+universale,UNKNOWN,S119_R_UNKNOWN_4_N,4,R,119,"All members of group Star are trained.
+Nobody in group Hazel is trained.
+All members of group Pearl are trained.
+Nobody in group Navy is trained.
+John is a member of group Pearl.
+Maria is a member of group Amber.
+Clara is a member of group Wave.
+Luke is a member of group Navy.
+Tina is a member of group Star.
+Henry is a member of group Hazel.
+Claim: Maria is trained.
+Answer:",N
+universale,UNKNOWN,S119_R_UNKNOWN_5_O,5,R,119,"No member of the Navy group is trained.
+Every member of the Pearl group is trained.
+No member of the Hazel group is trained.
+Every member of the Star group is trained.
+Nora belongs to the Navy group.
+Leo belongs to the Wave group.
+Julia belongs to the Hazel group.
+Alex belongs to the Pearl group.
+Sam belongs to the Amber group.
+Rita belongs to the Star group.
+Statement: Sam is trained.
+Answer:",O
+universale,UNKNOWN,S119_R_UNKNOWN_5_P,5,R,119,"No member of the Navy group is trained.
+Every member of the Pearl group is trained.
+No member of the Hazel group is trained.
+Every member of the Star group is trained.
+Rita belongs to the Star group.
+Sam belongs to the Amber group.
+Alex belongs to the Pearl group.
+Julia belongs to the Hazel group.
+Leo belongs to the Wave group.
+Nora belongs to the Navy group.
+Statement: Sam is trained.
+Answer:",P
+universale,UNKNOWN,S119_R_UNKNOWN_5_Q,5,R,119,"All members of group Star are trained.
+Nobody in group Hazel is trained.
+All members of group Pearl are trained.
+Nobody in group Navy is trained.
+Alex is a member of group Pearl.
+Sam is a member of group Amber.
+Leo is a member of group Wave.
+Nora is a member of group Navy.
+Rita is a member of group Star.
+Julia is a member of group Hazel.
+Claim: Sam is trained.
+Answer:",Q
+universale,UNKNOWN,S119_R_UNKNOWN_5_N,5,R,119,"All members of group Star are trained.
+Nobody in group Hazel is trained.
+All members of group Pearl are trained.
+Nobody in group Navy is trained.
+Tina is a member of group Pearl.
+Maria is a member of group Amber.
+Clara is a member of group Wave.
+Luke is a member of group Navy.
+John is a member of group Star.
+Henry is a member of group Hazel.
+Claim: Maria is trained.
+Answer:",N
+universale,UNKNOWN,S119_R_UNKNOWN_6_O,6,R,119,"No member of the Navy group is trained.
+Every member of the Pearl group is trained.
+No member of the Hazel group is trained.
+Every member of the Star group is trained.
+Julia belongs to the Navy group.
+Leo belongs to the Wave group.
+Nora belongs to the Hazel group.
+Rita belongs to the Pearl group.
+Sam belongs to the Amber group.
+Alex belongs to the Star group.
+Statement: Sam is trained.
+Answer:",O
+universale,UNKNOWN,S119_R_UNKNOWN_6_P,6,R,119,"No member of the Navy group is trained.
+Every member of the Pearl group is trained.
+No member of the Hazel group is trained.
+Every member of the Star group is trained.
+Alex belongs to the Star group.
+Sam belongs to the Amber group.
+Rita belongs to the Pearl group.
+Nora belongs to the Hazel group.
+Leo belongs to the Wave group.
+Julia belongs to the Navy group.
+Statement: Sam is trained.
+Answer:",P
+universale,UNKNOWN,S119_R_UNKNOWN_6_Q,6,R,119,"All members of group Star are trained.
+Nobody in group Hazel is trained.
+All members of group Pearl are trained.
+Nobody in group Navy is trained.
+Rita is a member of group Pearl.
+Sam is a member of group Amber.
+Leo is a member of group Wave.
+Julia is a member of group Navy.
+Alex is a member of group Star.
+Nora is a member of group Hazel.
+Claim: Sam is trained.
+Answer:",Q
+universale,UNKNOWN,S119_R_UNKNOWN_6_N,6,R,119,"All members of group Star are trained.
+Nobody in group Hazel is trained.
+All members of group Pearl are trained.
+Nobody in group Navy is trained.
+John is a member of group Pearl.
+Maria is a member of group Amber.
+Clara is a member of group Wave.
+Henry is a member of group Navy.
+Tina is a member of group Star.
+Luke is a member of group Hazel.
+Claim: Maria is trained.
+Answer:",N
+universale,UNKNOWN,S119_R_UNKNOWN_7_O,7,R,119,"No member of the Navy group is trained.
+Every member of the Pearl group is trained.
+No member of the Hazel group is trained.
+Every member of the Star group is trained.
+Julia belongs to the Navy group.
+Leo belongs to the Wave group.
+Nora belongs to the Hazel group.
+Alex belongs to the Pearl group.
+Sam belongs to the Amber group.
+Rita belongs to the Star group.
+Statement: Sam is trained.
+Answer:",O
+universale,UNKNOWN,S119_R_UNKNOWN_7_P,7,R,119,"No member of the Navy group is trained.
+Every member of the Pearl group is trained.
+No member of the Hazel group is trained.
+Every member of the Star group is trained.
+Rita belongs to the Star group.
+Sam belongs to the Amber group.
+Alex belongs to the Pearl group.
+Nora belongs to the Hazel group.
+Leo belongs to the Wave group.
+Julia belongs to the Navy group.
+Statement: Sam is trained.
+Answer:",P
+universale,UNKNOWN,S119_R_UNKNOWN_7_Q,7,R,119,"All members of group Star are trained.
+Nobody in group Hazel is trained.
+All members of group Pearl are trained.
+Nobody in group Navy is trained.
+Alex is a member of group Pearl.
+Sam is a member of group Amber.
+Leo is a member of group Wave.
+Julia is a member of group Navy.
+Rita is a member of group Star.
+Nora is a member of group Hazel.
+Claim: Sam is trained.
+Answer:",Q
+universale,UNKNOWN,S119_R_UNKNOWN_7_N,7,R,119,"All members of group Star are trained.
+Nobody in group Hazel is trained.
+All members of group Pearl are trained.
+Nobody in group Navy is trained.
+Tina is a member of group Pearl.
+Maria is a member of group Amber.
+Clara is a member of group Wave.
+Henry is a member of group Navy.
+John is a member of group Star.
+Luke is a member of group Hazel.
+Claim: Maria is trained.
+Answer:",N

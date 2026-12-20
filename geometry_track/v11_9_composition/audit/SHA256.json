@@ -1,0 +1,16 @@
+{
+  "LEGGIMI.txt": "5e1b8179ed30843a17d11683a0512a25568816581af568e2eeec70cadf2db2e2",
+  "verifica.py": "8165e9bc565279a89c22d2f7a1b44381ffa436ae3f6efa08d3a33129373cc93c",
+  "dati/angoli_diadi.csv": "e013cae631012afc56a1a8b5cdcdf329f0be152dec043f8362110c1c5cca3104",
+  "dati/angoli_per_inversioni_Kendall.csv": "9a290a987ada76446eb3fdf6a4c012de628f2f6c2b0edbe8d091f44c0e7b3f37",
+  "dati/angoli_per_posizioni_uguali.csv": "5430834d17030824f9697b204ae032e8befba973b4171dfd48699227338d240d",
+  "dati/medie_U_P.csv": "8554fa6ae10e910b881c069ce89ea1c41d371c333b4d36eaf6809ffef7dfd2c4",
+  "dati/ordini_U_P.csv": "23f55587102f870b4ceedde059395bf379846d11e6e84832781f32679b99b627",
+  "dati/percorsi_120.csv": "11e50d299d5d42cf7a7ad8577aed87536137b333f0e439cc3ba45606e0ef27b8",
+  "dati/primo_token.csv": "60d652cc79b0573eec8af9a4298b6653c85a374d7d5acda95495005504f9301f",
+  "dati/profilo_strati.csv": "1d74c9784eba36c0870d0ded9da99aece1698d67c35bb4c7c29b82d84cca87ea",
+  "dati/progressione.csv": "2731326a1dd7fe8f6970db498ea881ff2cbeb13e1fa8cb3c9842cf46f8c8550f",
+  "dati/quota_media_vettoriale.csv": "52c3fc4d83a50e83e6f97a1b932e85083af3c63afb629e80c61fdb8a80d202f6",
+  "dati/singole_diadi_esempi.csv": "c31c1fa9d499679c32289feaa96ad86fb8a45d6d32c66a68f4d908e3c39157e6",
+  "dati/verifica.json": "41c3759c75b814c04eca1ca2ce2c91c0faa23172b384a4b6bc56f65aa091e733"
+}

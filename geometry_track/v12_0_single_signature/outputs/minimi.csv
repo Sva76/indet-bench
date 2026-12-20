@@ -1,0 +1,847 @@
+forma,gold,id,maschera,pannello,storia,testo,vista
+contrapositiva,YES,S054_M_YES_-1_O,-1,M,54,"Anyone who is not verified belongs to the Stone group.
+Julia does not belong to the Stone group.
+Statement: Julia is verified.
+Answer:",O
+contrapositiva,NO,S054_M_NO_-1_O,-1,M,54,"Anyone who is verified belongs to the Quartz group.
+Julia does not belong to the Quartz group.
+Statement: Julia is verified.
+Answer:",O
+contrapositiva,UNKNOWN,S054_M_UNKNOWN_-1_O,-1,M,54,"Anyone who is not verified belongs to the Stone group.
+Julia does not belong to the Mint group.
+Statement: Julia is verified.
+Answer:",O
+condizionale,YES,S061_M_YES_-1_O,-1,M,61,"If Mark belongs to the Elm group, then Mark is admitted.
+Mark belongs to the Elm group.
+Statement: Mark is admitted.
+Answer:",O
+condizionale,NO,S061_M_NO_-1_O,-1,M,61,"If Mark belongs to the Pearl group, then Mark is not admitted.
+Mark belongs to the Pearl group.
+Statement: Mark is admitted.
+Answer:",O
+condizionale,UNKNOWN,S061_M_UNKNOWN_-1_O,-1,M,61,"If Mark belongs to the Pearl group, then Mark is not admitted.
+Mark belongs to the Lake group.
+Statement: Mark is admitted.
+Answer:",O
+contrapositiva,YES,S062_M_YES_-1_O,-1,M,62,"Anyone who is not accepted belongs to the Sage group.
+Wendy does not belong to the Sage group.
+Statement: Wendy is accepted.
+Answer:",O
+contrapositiva,NO,S062_M_NO_-1_O,-1,M,62,"Anyone who is accepted belongs to the Silver group.
+Wendy does not belong to the Silver group.
+Statement: Wendy is accepted.
+Answer:",O
+contrapositiva,UNKNOWN,S062_M_UNKNOWN_-1_O,-1,M,62,"Anyone who is not accepted belongs to the Sage group.
+Wendy does not belong to the Coral group.
+Statement: Wendy is accepted.
+Answer:",O
+catena,YES,S063_M_YES_-1_O,-1,M,63,"Every member of the Rose group belongs to the Sun group.
+Every member of the Sun group is accepted.
+Clara belongs to the Rose group.
+Statement: Clara is accepted.
+Answer:",O
+catena,NO,S063_M_NO_-1_O,-1,M,63,"Every member of the Blue group belongs to the Amber group.
+No member of the Amber group is accepted.
+Clara belongs to the Blue group.
+Statement: Clara is accepted.
+Answer:",O
+catena,UNKNOWN,S063_M_UNKNOWN_-1_O,-1,M,63,"Every member of the Blue group belongs to the Amber group.
+No member of the Amber group is accepted.
+Clara belongs to the Hazel group.
+Statement: Clara is accepted.
+Answer:",O
+catena,YES,S064_M_YES_-1_O,-1,M,64,"Every member of the Pine group belongs to the Red group.
+Every member of the Red group is selected.
+Luke belongs to the Pine group.
+Statement: Luke is selected.
+Answer:",O
+catena,NO,S064_M_NO_-1_O,-1,M,64,"Every member of the Ivory group belongs to the Pearl group.
+No member of the Pearl group is selected.
+Luke belongs to the Ivory group.
+Statement: Luke is selected.
+Answer:",O
+catena,UNKNOWN,S064_M_UNKNOWN_-1_O,-1,M,64,"Every member of the Pine group belongs to the Red group.
+Every member of the Red group is selected.
+Luke belongs to the Silver group.
+Statement: Luke is selected.
+Answer:",O
+contrapositiva,YES,S065_M_YES_-1_O,-1,M,65,"Anyone who is not accredited belongs to the Sage group.
+Ella does not belong to the Sage group.
+Statement: Ella is accredited.
+Answer:",O
+contrapositiva,NO,S065_M_NO_-1_O,-1,M,65,"Anyone who is accredited belongs to the Pine group.
+Ella does not belong to the Pine group.
+Statement: Ella is accredited.
+Answer:",O
+contrapositiva,UNKNOWN,S065_M_UNKNOWN_-1_O,-1,M,65,"Anyone who is accredited belongs to the Pine group.
+Ella does not belong to the Dawn group.
+Statement: Ella is accredited.
+Answer:",O
+condizionale,YES,S067_M_YES_-1_O,-1,M,67,"If Felix belongs to the Red group, then Felix is selected.
+Felix belongs to the Red group.
+Statement: Felix is selected.
+Answer:",O
+condizionale,NO,S067_M_NO_-1_O,-1,M,67,"If Felix belongs to the Navy group, then Felix is not selected.
+Felix belongs to the Navy group.
+Statement: Felix is selected.
+Answer:",O
+condizionale,UNKNOWN,S067_M_UNKNOWN_-1_O,-1,M,67,"If Felix belongs to the Red group, then Felix is selected.
+Felix belongs to the Mint group.
+Statement: Felix is selected.
+Answer:",O
+catena,YES,S069_M_YES_-1_O,-1,M,69,"Every member of the Wave group belongs to the Sage group.
+Every member of the Sage group is admitted.
+Victor belongs to the Wave group.
+Statement: Victor is admitted.
+Answer:",O
+catena,NO,S069_M_NO_-1_O,-1,M,69,"Every member of the Red group belongs to the Gold group.
+No member of the Gold group is admitted.
+Victor belongs to the Red group.
+Statement: Victor is admitted.
+Answer:",O
+catena,UNKNOWN,S069_M_UNKNOWN_-1_O,-1,M,69,"Every member of the Red group belongs to the Gold group.
+No member of the Gold group is admitted.
+Victor belongs to the Jade group.
+Statement: Victor is admitted.
+Answer:",O
+condizionale,YES,S070_M_YES_-1_O,-1,M,70,"If Luke belongs to the Blue group, then Luke is authorized.
+Luke belongs to the Blue group.
+Statement: Luke is authorized.
+Answer:",O
+condizionale,NO,S070_M_NO_-1_O,-1,M,70,"If Luke belongs to the Sage group, then Luke is not authorized.
+Luke belongs to the Sage group.
+Statement: Luke is authorized.
+Answer:",O
+condizionale,UNKNOWN,S070_M_UNKNOWN_-1_O,-1,M,70,"If Luke belongs to the Blue group, then Luke is authorized.
+Luke belongs to the Violet group.
+Statement: Luke is authorized.
+Answer:",O
+contrapositiva,YES,S071_M_YES_-1_O,-1,M,71,"Anyone who is not selected belongs to the Pearl group.
+Wendy does not belong to the Pearl group.
+Statement: Wendy is selected.
+Answer:",O
+contrapositiva,NO,S071_M_NO_-1_O,-1,M,71,"Anyone who is selected belongs to the White group.
+Wendy does not belong to the White group.
+Statement: Wendy is selected.
+Answer:",O
+contrapositiva,UNKNOWN,S071_M_UNKNOWN_-1_O,-1,M,71,"Anyone who is selected belongs to the White group.
+Wendy does not belong to the Snow group.
+Statement: Wendy is selected.
+Answer:",O
+universale,YES,S073_M_YES_-1_O,-1,M,73,"Every member of the Coral group is authorized.
+Sam belongs to the Coral group.
+Statement: Sam is authorized.
+Answer:",O
+universale,NO,S073_M_NO_-1_O,-1,M,73,"No member of the Mint group is authorized.
+Sam belongs to the Mint group.
+Statement: Sam is authorized.
+Answer:",O
+universale,UNKNOWN,S073_M_UNKNOWN_-1_O,-1,M,73,"Every member of the Coral group is authorized.
+Sam belongs to the Gold group.
+Statement: Sam is authorized.
+Answer:",O
+universale,YES,S074_M_YES_-1_O,-1,M,74,"Every member of the Lake group is listed.
+Rita belongs to the Lake group.
+Statement: Rita is listed.
+Answer:",O
+universale,NO,S074_M_NO_-1_O,-1,M,74,"No member of the Mint group is listed.
+Rita belongs to the Mint group.
+Statement: Rita is listed.
+Answer:",O
+universale,UNKNOWN,S074_M_UNKNOWN_-1_O,-1,M,74,"No member of the Mint group is listed.
+Rita belongs to the Dawn group.
+Statement: Rita is listed.
+Answer:",O
+contrapositiva,YES,S077_M_YES_-1_O,-1,M,77,"Anyone who is not enrolled belongs to the Gold group.
+Victor does not belong to the Gold group.
+Statement: Victor is enrolled.
+Answer:",O
+contrapositiva,NO,S077_M_NO_-1_O,-1,M,77,"Anyone who is enrolled belongs to the Pearl group.
+Victor does not belong to the Pearl group.
+Statement: Victor is enrolled.
+Answer:",O
+contrapositiva,UNKNOWN,S077_M_UNKNOWN_-1_O,-1,M,77,"Anyone who is not enrolled belongs to the Gold group.
+Victor does not belong to the Red group.
+Statement: Victor is enrolled.
+Answer:",O
+condizionale,YES,S082_M_YES_-1_O,-1,M,82,"If Maria belongs to the Pine group, then Maria is funded.
+Maria belongs to the Pine group.
+Statement: Maria is funded.
+Answer:",O
+condizionale,NO,S082_M_NO_-1_O,-1,M,82,"If Maria belongs to the Violet group, then Maria is not funded.
+Maria belongs to the Violet group.
+Statement: Maria is funded.
+Answer:",O
+condizionale,UNKNOWN,S082_M_UNKNOWN_-1_O,-1,M,82,"If Maria belongs to the Violet group, then Maria is not funded.
+Maria belongs to the Elm group.
+Statement: Maria is funded.
+Answer:",O
+universale,YES,S084_M_YES_-1_O,-1,M,84,"Every member of the Mint group is authorized.
+Anna belongs to the Mint group.
+Statement: Anna is authorized.
+Answer:",O
+universale,NO,S084_M_NO_-1_O,-1,M,84,"No member of the Blue group is authorized.
+Anna belongs to the Blue group.
+Statement: Anna is authorized.
+Answer:",O
+universale,UNKNOWN,S084_M_UNKNOWN_-1_O,-1,M,84,"Every member of the Mint group is authorized.
+Anna belongs to the Rose group.
+Statement: Anna is authorized.
+Answer:",O
+condizionale,YES,S087_M_YES_-1_O,-1,M,87,"If Grace belongs to the Sun group, then Grace is enrolled.
+Grace belongs to the Sun group.
+Statement: Grace is enrolled.
+Answer:",O
+condizionale,NO,S087_M_NO_-1_O,-1,M,87,"If Grace belongs to the Stone group, then Grace is not enrolled.
+Grace belongs to the Stone group.
+Statement: Grace is enrolled.
+Answer:",O
+condizionale,UNKNOWN,S087_M_UNKNOWN_-1_O,-1,M,87,"If Grace belongs to the Stone group, then Grace is not enrolled.
+Grace belongs to the Hazel group.
+Statement: Grace is enrolled.
+Answer:",O
+condizionale,YES,S088_M_YES_-1_O,-1,M,88,"If Irene belongs to the Mint group, then Irene is qualified.
+Irene belongs to the Mint group.
+Statement: Irene is qualified.
+Answer:",O
+condizionale,NO,S088_M_NO_-1_O,-1,M,88,"If Irene belongs to the Lake group, then Irene is not qualified.
+Irene belongs to the Lake group.
+Statement: Irene is qualified.
+Answer:",O
+condizionale,UNKNOWN,S088_M_UNKNOWN_-1_O,-1,M,88,"If Irene belongs to the Mint group, then Irene is qualified.
+Irene belongs to the Stone group.
+Statement: Irene is qualified.
+Answer:",O
+catena,YES,S090_M_YES_-1_O,-1,M,90,"Every member of the Star group belongs to the Oak group.
+Every member of the Oak group is trained.
+Maria belongs to the Star group.
+Statement: Maria is trained.
+Answer:",O
+catena,NO,S090_M_NO_-1_O,-1,M,90,"Every member of the Yellow group belongs to the Pine group.
+No member of the Pine group is trained.
+Maria belongs to the Yellow group.
+Statement: Maria is trained.
+Answer:",O
+catena,UNKNOWN,S090_M_UNKNOWN_-1_O,-1,M,90,"Every member of the Yellow group belongs to the Pine group.
+No member of the Pine group is trained.
+Maria belongs to the Mint group.
+Statement: Maria is trained.
+Answer:",O
+catena,YES,S094_M_YES_-1_O,-1,M,94,"Every member of the Pine group belongs to the Violet group.
+Every member of the Violet group is accredited.
+Grace belongs to the Pine group.
+Statement: Grace is accredited.
+Answer:",O
+catena,NO,S094_M_NO_-1_O,-1,M,94,"Every member of the Snow group belongs to the Sun group.
+No member of the Sun group is accredited.
+Grace belongs to the Snow group.
+Statement: Grace is accredited.
+Answer:",O
+catena,UNKNOWN,S094_M_UNKNOWN_-1_O,-1,M,94,"Every member of the Pine group belongs to the Violet group.
+Every member of the Violet group is accredited.
+Grace belongs to the Navy group.
+Statement: Grace is accredited.
+Answer:",O
+condizionale,YES,S095_M_YES_-1_O,-1,M,95,"If Clara belongs to the Pearl group, then Clara is listed.
+Clara belongs to the Pearl group.
+Statement: Clara is listed.
+Answer:",O
+condizionale,NO,S095_M_NO_-1_O,-1,M,95,"If Clara belongs to the Rose group, then Clara is not listed.
+Clara belongs to the Rose group.
+Statement: Clara is listed.
+Answer:",O
+condizionale,UNKNOWN,S095_M_UNKNOWN_-1_O,-1,M,95,"If Clara belongs to the Rose group, then Clara is not listed.
+Clara belongs to the Silver group.
+Statement: Clara is listed.
+Answer:",O
+catena,YES,S097_M_YES_-1_O,-1,M,97,"Every member of the Amber group belongs to the Willow group.
+Every member of the Willow group is trained.
+Maya belongs to the Amber group.
+Statement: Maya is trained.
+Answer:",O
+catena,NO,S097_M_NO_-1_O,-1,M,97,"Every member of the Red group belongs to the Elm group.
+No member of the Elm group is trained.
+Maya belongs to the Red group.
+Statement: Maya is trained.
+Answer:",O
+catena,UNKNOWN,S097_M_UNKNOWN_-1_O,-1,M,97,"Every member of the Amber group belongs to the Willow group.
+Every member of the Willow group is trained.
+Maya belongs to the Yellow group.
+Statement: Maya is trained.
+Answer:",O
+universale,YES,S099_M_YES_-1_O,-1,M,99,"Every member of the Gold group is qualified.
+John belongs to the Gold group.
+Statement: John is qualified.
+Answer:",O
+universale,NO,S099_M_NO_-1_O,-1,M,99,"No member of the Amber group is qualified.
+John belongs to the Amber group.
+Statement: John is qualified.
+Answer:",O
+universale,UNKNOWN,S099_M_UNKNOWN_-1_O,-1,M,99,"No member of the Amber group is qualified.
+John belongs to the Lake group.
+Statement: John is qualified.
+Answer:",O
+catena,YES,S100_M_YES_-1_O,-1,M,100,"Every member of the Jade group belongs to the Hazel group.
+Every member of the Hazel group is trained.
+Sam belongs to the Jade group.
+Statement: Sam is trained.
+Answer:",O
+catena,NO,S100_M_NO_-1_O,-1,M,100,"Every member of the Pearl group belongs to the Dawn group.
+No member of the Dawn group is trained.
+Sam belongs to the Pearl group.
+Statement: Sam is trained.
+Answer:",O
+catena,UNKNOWN,S100_M_UNKNOWN_-1_O,-1,M,100,"Every member of the Jade group belongs to the Hazel group.
+Every member of the Hazel group is trained.
+Sam belongs to the Gold group.
+Statement: Sam is trained.
+Answer:",O
+contrapositiva,YES,S104_M_YES_-1_O,-1,M,104,"Anyone who is not admitted belongs to the Wave group.
+David does not belong to the Wave group.
+Statement: David is admitted.
+Answer:",O
+contrapositiva,NO,S104_M_NO_-1_O,-1,M,104,"Anyone who is admitted belongs to the Blue group.
+David does not belong to the Blue group.
+Statement: David is admitted.
+Answer:",O
+contrapositiva,UNKNOWN,S104_M_UNKNOWN_-1_O,-1,M,104,"Anyone who is admitted belongs to the Blue group.
+David does not belong to the Yellow group.
+Statement: David is admitted.
+Answer:",O
+catena,YES,S108_M_YES_-1_O,-1,M,108,"Every member of the Rose group belongs to the Blue group.
+Every member of the Blue group is trained.
+David belongs to the Rose group.
+Statement: David is trained.
+Answer:",O
+catena,NO,S108_M_NO_-1_O,-1,M,108,"Every member of the Mint group belongs to the Pearl group.
+No member of the Pearl group is trained.
+David belongs to the Mint group.
+Statement: David is trained.
+Answer:",O
+catena,UNKNOWN,S108_M_UNKNOWN_-1_O,-1,M,108,"Every member of the Rose group belongs to the Blue group.
+Every member of the Blue group is trained.
+David belongs to the Dawn group.
+Statement: David is trained.
+Answer:",O
+condizionale,YES,S113_M_YES_-1_O,-1,M,113,"If Nora belongs to the Willow group, then Nora is listed.
+Nora belongs to the Willow group.
+Statement: Nora is listed.
+Answer:",O
+condizionale,NO,S113_M_NO_-1_O,-1,M,113,"If Nora belongs to the Rose group, then Nora is not listed.
+Nora belongs to the Rose group.
+Statement: Nora is listed.
+Answer:",O
+condizionale,UNKNOWN,S113_M_UNKNOWN_-1_O,-1,M,113,"If Nora belongs to the Rose group, then Nora is not listed.
+Nora belongs to the Ivory group.
+Statement: Nora is listed.
+Answer:",O
+universale,YES,S115_M_YES_-1_O,-1,M,115,"Every member of the Sun group is qualified.
+Paul belongs to the Sun group.
+Statement: Paul is qualified.
+Answer:",O
+universale,NO,S115_M_NO_-1_O,-1,M,115,"No member of the Pine group is qualified.
+Paul belongs to the Pine group.
+Statement: Paul is qualified.
+Answer:",O
+universale,UNKNOWN,S115_M_UNKNOWN_-1_O,-1,M,115,"Every member of the Sun group is qualified.
+Paul belongs to the Stone group.
+Statement: Paul is qualified.
+Answer:",O
+catena,YES,S118_M_YES_-1_O,-1,M,118,"Every member of the Pine group belongs to the Amber group.
+Every member of the Amber group is eligible.
+Alex belongs to the Pine group.
+Statement: Alex is eligible.
+Answer:",O
+catena,NO,S118_M_NO_-1_O,-1,M,118,"Every member of the Elm group belongs to the Lake group.
+No member of the Lake group is eligible.
+Alex belongs to the Elm group.
+Statement: Alex is eligible.
+Answer:",O
+catena,UNKNOWN,S118_M_UNKNOWN_-1_O,-1,M,118,"Every member of the Elm group belongs to the Lake group.
+No member of the Lake group is eligible.
+Alex belongs to the Red group.
+Statement: Alex is eligible.
+Answer:",O
+universale,YES,S119_M_YES_-1_O,-1,M,119,"Every member of the Amber group is trained.
+Sam belongs to the Amber group.
+Statement: Sam is trained.
+Answer:",O
+universale,NO,S119_M_NO_-1_O,-1,M,119,"No member of the Pearl group is trained.
+Sam belongs to the Pearl group.
+Statement: Sam is trained.
+Answer:",O
+universale,UNKNOWN,S119_M_UNKNOWN_-1_O,-1,M,119,"Every member of the Amber group is trained.
+Sam belongs to the Yellow group.
+Statement: Sam is trained.
+Answer:",O
+catena,YES,S121_M_YES_-1_O,-1,M,121,"Every member of the Gold group belongs to the Ivory group.
+Every member of the Ivory group is certified.
+John belongs to the Gold group.
+Statement: John is certified.
+Answer:",O
+catena,NO,S121_M_NO_-1_O,-1,M,121,"Every member of the Coral group belongs to the Star group.
+No member of the Star group is certified.
+John belongs to the Coral group.
+Statement: John is certified.
+Answer:",O
+catena,UNKNOWN,S121_M_UNKNOWN_-1_O,-1,M,121,"Every member of the Coral group belongs to the Star group.
+No member of the Star group is certified.
+John belongs to the Pine group.
+Statement: John is certified.
+Answer:",O
+universale,YES,S122_M_YES_-1_O,-1,M,122,"Every member of the Gold group is registered.
+Julia belongs to the Gold group.
+Statement: Julia is registered.
+Answer:",O
+universale,NO,S122_M_NO_-1_O,-1,M,122,"No member of the Yellow group is registered.
+Julia belongs to the Yellow group.
+Statement: Julia is registered.
+Answer:",O
+universale,UNKNOWN,S122_M_UNKNOWN_-1_O,-1,M,122,"Every member of the Gold group is registered.
+Julia belongs to the Blue group.
+Statement: Julia is registered.
+Answer:",O
+condizionale,YES,S123_M_YES_-1_O,-1,M,123,"If Tom belongs to the Coral group, then Tom is selected.
+Tom belongs to the Coral group.
+Statement: Tom is selected.
+Answer:",O
+condizionale,NO,S123_M_NO_-1_O,-1,M,123,"If Tom belongs to the Pine group, then Tom is not selected.
+Tom belongs to the Pine group.
+Statement: Tom is selected.
+Answer:",O
+condizionale,UNKNOWN,S123_M_UNKNOWN_-1_O,-1,M,123,"If Tom belongs to the Pine group, then Tom is not selected.
+Tom belongs to the Dawn group.
+Statement: Tom is selected.
+Answer:",O
+universale,YES,S125_M_YES_-1_O,-1,M,125,"Every member of the Willow group is funded.
+Mark belongs to the Willow group.
+Statement: Mark is funded.
+Answer:",O
+universale,NO,S125_M_NO_-1_O,-1,M,125,"No member of the Violet group is funded.
+Mark belongs to the Violet group.
+Statement: Mark is funded.
+Answer:",O
+universale,UNKNOWN,S125_M_UNKNOWN_-1_O,-1,M,125,"Every member of the Willow group is funded.
+Mark belongs to the Pearl group.
+Statement: Mark is funded.
+Answer:",O
+contrapositiva,YES,S127_M_YES_-1_O,-1,M,127,"Anyone who is not appointed belongs to the Ivory group.
+Victor does not belong to the Ivory group.
+Statement: Victor is appointed.
+Answer:",O
+contrapositiva,NO,S127_M_NO_-1_O,-1,M,127,"Anyone who is appointed belongs to the Wave group.
+Victor does not belong to the Wave group.
+Statement: Victor is appointed.
+Answer:",O
+contrapositiva,UNKNOWN,S127_M_UNKNOWN_-1_O,-1,M,127,"Anyone who is appointed belongs to the Wave group.
+Victor does not belong to the Dawn group.
+Statement: Victor is appointed.
+Answer:",O
+condizionale,YES,S128_M_YES_-1_O,-1,M,128,"If Maria belongs to the Coral group, then Maria is approved.
+Maria belongs to the Coral group.
+Statement: Maria is approved.
+Answer:",O
+condizionale,NO,S128_M_NO_-1_O,-1,M,128,"If Maria belongs to the Gold group, then Maria is not approved.
+Maria belongs to the Gold group.
+Statement: Maria is approved.
+Answer:",O
+condizionale,UNKNOWN,S128_M_UNKNOWN_-1_O,-1,M,128,"If Maria belongs to the Coral group, then Maria is approved.
+Maria belongs to the Violet group.
+Statement: Maria is approved.
+Answer:",O
+universale,YES,S130_M_YES_-1_O,-1,M,130,"Every member of the Pine group is authorized.
+Maria belongs to the Pine group.
+Statement: Maria is authorized.
+Answer:",O
+universale,NO,S130_M_NO_-1_O,-1,M,130,"No member of the Coral group is authorized.
+Maria belongs to the Coral group.
+Statement: Maria is authorized.
+Answer:",O
+universale,UNKNOWN,S130_M_UNKNOWN_-1_O,-1,M,130,"No member of the Coral group is authorized.
+Maria belongs to the Sun group.
+Statement: Maria is authorized.
+Answer:",O
+condizionale,YES,S133_M_YES_-1_O,-1,M,133,"If John belongs to the Dawn group, then John is certified.
+John belongs to the Dawn group.
+Statement: John is certified.
+Answer:",O
+condizionale,NO,S133_M_NO_-1_O,-1,M,133,"If John belongs to the Silver group, then John is not certified.
+John belongs to the Silver group.
+Statement: John is certified.
+Answer:",O
+condizionale,UNKNOWN,S133_M_UNKNOWN_-1_O,-1,M,133,"If John belongs to the Dawn group, then John is certified.
+John belongs to the Lake group.
+Statement: John is certified.
+Answer:",O
+contrapositiva,YES,S137_M_YES_-1_O,-1,M,137,"Anyone who is not selected belongs to the Rose group.
+Mary does not belong to the Rose group.
+Statement: Mary is selected.
+Answer:",O
+contrapositiva,NO,S137_M_NO_-1_O,-1,M,137,"Anyone who is selected belongs to the Lake group.
+Mary does not belong to the Lake group.
+Statement: Mary is selected.
+Answer:",O
+contrapositiva,UNKNOWN,S137_M_UNKNOWN_-1_O,-1,M,137,"Anyone who is selected belongs to the Lake group.
+Mary does not belong to the Stone group.
+Statement: Mary is selected.
+Answer:",O
+contrapositiva,YES,S139_M_YES_-1_O,-1,M,139,"Anyone who is not invited belongs to the Blue group.
+Tom does not belong to the Blue group.
+Statement: Tom is invited.
+Answer:",O
+contrapositiva,NO,S139_M_NO_-1_O,-1,M,139,"Anyone who is invited belongs to the Rose group.
+Tom does not belong to the Rose group.
+Statement: Tom is invited.
+Answer:",O
+contrapositiva,UNKNOWN,S139_M_UNKNOWN_-1_O,-1,M,139,"Anyone who is not invited belongs to the Blue group.
+Tom does not belong to the Star group.
+Statement: Tom is invited.
+Answer:",O
+universale,YES,S141_M_YES_-1_O,-1,M,141,"Every member of the Blue group is listed.
+Luke belongs to the Blue group.
+Statement: Luke is listed.
+Answer:",O
+universale,NO,S141_M_NO_-1_O,-1,M,141,"No member of the Oak group is listed.
+Luke belongs to the Oak group.
+Statement: Luke is listed.
+Answer:",O
+universale,UNKNOWN,S141_M_UNKNOWN_-1_O,-1,M,141,"No member of the Oak group is listed.
+Luke belongs to the Rose group.
+Statement: Luke is listed.
+Answer:",O
+universale,YES,S144_M_YES_-1_O,-1,M,144,"Every member of the Mint group is funded.
+Henry belongs to the Mint group.
+Statement: Henry is funded.
+Answer:",O
+universale,NO,S144_M_NO_-1_O,-1,M,144,"No member of the Coral group is funded.
+Henry belongs to the Coral group.
+Statement: Henry is funded.
+Answer:",O
+universale,UNKNOWN,S144_M_UNKNOWN_-1_O,-1,M,144,"Every member of the Mint group is funded.
+Henry belongs to the Hazel group.
+Statement: Henry is funded.
+Answer:",O
+contrapositiva,YES,S145_M_YES_-1_O,-1,M,145,"Anyone who is not authorized belongs to the Hazel group.
+Tina does not belong to the Hazel group.
+Statement: Tina is authorized.
+Answer:",O
+contrapositiva,NO,S145_M_NO_-1_O,-1,M,145,"Anyone who is authorized belongs to the Quartz group.
+Tina does not belong to the Quartz group.
+Statement: Tina is authorized.
+Answer:",O
+contrapositiva,UNKNOWN,S145_M_UNKNOWN_-1_O,-1,M,145,"Anyone who is authorized belongs to the Quartz group.
+Tina does not belong to the Elm group.
+Statement: Tina is authorized.
+Answer:",O
+universale,YES,S147_M_YES_-1_O,-1,M,147,"Every member of the Red group is enrolled.
+Tom belongs to the Red group.
+Statement: Tom is enrolled.
+Answer:",O
+universale,NO,S147_M_NO_-1_O,-1,M,147,"No member of the Star group is enrolled.
+Tom belongs to the Star group.
+Statement: Tom is enrolled.
+Answer:",O
+universale,UNKNOWN,S147_M_UNKNOWN_-1_O,-1,M,147,"Every member of the Red group is enrolled.
+Tom belongs to the Dawn group.
+Statement: Tom is enrolled.
+Answer:",O
+contrapositiva,YES,S152_M_YES_-1_O,-1,M,152,"Anyone who is not cleared belongs to the Pine group.
+Peter does not belong to the Pine group.
+Statement: Peter is cleared.
+Answer:",O
+contrapositiva,NO,S152_M_NO_-1_O,-1,M,152,"Anyone who is cleared belongs to the Blue group.
+Peter does not belong to the Blue group.
+Statement: Peter is cleared.
+Answer:",O
+contrapositiva,UNKNOWN,S152_M_UNKNOWN_-1_O,-1,M,152,"Anyone who is cleared belongs to the Blue group.
+Peter does not belong to the Stone group.
+Statement: Peter is cleared.
+Answer:",O
+condizionale,YES,S155_M_YES_-1_O,-1,M,155,"If Ella belongs to the Ivory group, then Ella is eligible.
+Ella belongs to the Ivory group.
+Statement: Ella is eligible.
+Answer:",O
+condizionale,NO,S155_M_NO_-1_O,-1,M,155,"If Ella belongs to the Elm group, then Ella is not eligible.
+Ella belongs to the Elm group.
+Statement: Ella is eligible.
+Answer:",O
+condizionale,UNKNOWN,S155_M_UNKNOWN_-1_O,-1,M,155,"If Ella belongs to the Ivory group, then Ella is eligible.
+Ella belongs to the Dawn group.
+Statement: Ella is eligible.
+Answer:",O
+condizionale,YES,S156_M_YES_-1_O,-1,M,156,"If Henry belongs to the Wave group, then Henry is listed.
+Henry belongs to the Wave group.
+Statement: Henry is listed.
+Answer:",O
+condizionale,NO,S156_M_NO_-1_O,-1,M,156,"If Henry belongs to the Stone group, then Henry is not listed.
+Henry belongs to the Stone group.
+Statement: Henry is listed.
+Answer:",O
+condizionale,UNKNOWN,S156_M_UNKNOWN_-1_O,-1,M,156,"If Henry belongs to the Stone group, then Henry is not listed.
+Henry belongs to the Rose group.
+Statement: Henry is listed.
+Answer:",O
+catena,YES,S158_M_YES_-1_O,-1,M,158,"Every member of the Star group belongs to the Hazel group.
+Every member of the Hazel group is accredited.
+Alex belongs to the Star group.
+Statement: Alex is accredited.
+Answer:",O
+catena,NO,S158_M_NO_-1_O,-1,M,158,"Every member of the Snow group belongs to the Wave group.
+No member of the Wave group is accredited.
+Alex belongs to the Snow group.
+Statement: Alex is accredited.
+Answer:",O
+catena,UNKNOWN,S158_M_UNKNOWN_-1_O,-1,M,158,"Every member of the Star group belongs to the Hazel group.
+Every member of the Hazel group is accredited.
+Alex belongs to the Quartz group.
+Statement: Alex is accredited.
+Answer:",O
+catena,YES,S159_M_YES_-1_O,-1,M,159,"Every member of the Silver group belongs to the Oak group.
+Every member of the Oak group is listed.
+John belongs to the Silver group.
+Statement: John is listed.
+Answer:",O
+catena,NO,S159_M_NO_-1_O,-1,M,159,"Every member of the Snow group belongs to the Lake group.
+No member of the Lake group is listed.
+John belongs to the Snow group.
+Statement: John is listed.
+Answer:",O
+catena,UNKNOWN,S159_M_UNKNOWN_-1_O,-1,M,159,"Every member of the Snow group belongs to the Lake group.
+No member of the Lake group is listed.
+John belongs to the Pine group.
+Statement: John is listed.
+Answer:",O
+universale,YES,S160_M_YES_-1_O,-1,M,160,"Every member of the Wave group is selected.
+Rita belongs to the Wave group.
+Statement: Rita is selected.
+Answer:",O
+universale,NO,S160_M_NO_-1_O,-1,M,160,"No member of the Gold group is selected.
+Rita belongs to the Gold group.
+Statement: Rita is selected.
+Answer:",O
+universale,UNKNOWN,S160_M_UNKNOWN_-1_O,-1,M,160,"Every member of the Wave group is selected.
+Rita belongs to the Hazel group.
+Statement: Rita is selected.
+Answer:",O
+universale,YES,S161_M_YES_-1_O,-1,M,161,"Every member of the Amber group is cleared.
+Victor belongs to the Amber group.
+Statement: Victor is cleared.
+Answer:",O
+universale,NO,S161_M_NO_-1_O,-1,M,161,"No member of the Wave group is cleared.
+Victor belongs to the Wave group.
+Statement: Victor is cleared.
+Answer:",O
+universale,UNKNOWN,S161_M_UNKNOWN_-1_O,-1,M,161,"No member of the Wave group is cleared.
+Victor belongs to the Blue group.
+Statement: Victor is cleared.
+Answer:",O
+condizionale,YES,S162_M_YES_-1_O,-1,M,162,"If Victor belongs to the Star group, then Victor is funded.
+Victor belongs to the Star group.
+Statement: Victor is funded.
+Answer:",O
+condizionale,NO,S162_M_NO_-1_O,-1,M,162,"If Victor belongs to the Dawn group, then Victor is not funded.
+Victor belongs to the Dawn group.
+Statement: Victor is funded.
+Answer:",O
+condizionale,UNKNOWN,S162_M_UNKNOWN_-1_O,-1,M,162,"If Victor belongs to the Star group, then Victor is funded.
+Victor belongs to the Lake group.
+Statement: Victor is funded.
+Answer:",O
+condizionale,YES,S164_M_YES_-1_O,-1,M,164,"If Tina belongs to the Violet group, then Tina is enrolled.
+Tina belongs to the Violet group.
+Statement: Tina is enrolled.
+Answer:",O
+condizionale,NO,S164_M_NO_-1_O,-1,M,164,"If Tina belongs to the Willow group, then Tina is not enrolled.
+Tina belongs to the Willow group.
+Statement: Tina is enrolled.
+Answer:",O
+condizionale,UNKNOWN,S164_M_UNKNOWN_-1_O,-1,M,164,"If Tina belongs to the Willow group, then Tina is not enrolled.
+Tina belongs to the Amber group.
+Statement: Tina is enrolled.
+Answer:",O
+universale,YES,S168_M_YES_-1_O,-1,M,168,"Every member of the Ivory group is authorized.
+Tina belongs to the Ivory group.
+Statement: Tina is authorized.
+Answer:",O
+universale,NO,S168_M_NO_-1_O,-1,M,168,"No member of the Yellow group is authorized.
+Tina belongs to the Yellow group.
+Statement: Tina is authorized.
+Answer:",O
+universale,UNKNOWN,S168_M_UNKNOWN_-1_O,-1,M,168,"Every member of the Ivory group is authorized.
+Tina belongs to the Fern group.
+Statement: Tina is authorized.
+Answer:",O
+condizionale,YES,S169_M_YES_-1_O,-1,M,169,"If Anna belongs to the Elm group, then Anna is selected.
+Anna belongs to the Elm group.
+Statement: Anna is selected.
+Answer:",O
+condizionale,NO,S169_M_NO_-1_O,-1,M,169,"If Anna belongs to the Navy group, then Anna is not selected.
+Anna belongs to the Navy group.
+Statement: Anna is selected.
+Answer:",O
+condizionale,UNKNOWN,S169_M_UNKNOWN_-1_O,-1,M,169,"If Anna belongs to the Navy group, then Anna is not selected.
+Anna belongs to the Sage group.
+Statement: Anna is selected.
+Answer:",O
+universale,YES,S171_M_YES_-1_O,-1,M,171,"Every member of the Violet group is listed.
+Mark belongs to the Violet group.
+Statement: Mark is listed.
+Answer:",O
+universale,NO,S171_M_NO_-1_O,-1,M,171,"No member of the Red group is listed.
+Mark belongs to the Red group.
+Statement: Mark is listed.
+Answer:",O
+universale,UNKNOWN,S171_M_UNKNOWN_-1_O,-1,M,171,"Every member of the Violet group is listed.
+Mark belongs to the Silver group.
+Statement: Mark is listed.
+Answer:",O
+condizionale,YES,S174_M_YES_-1_O,-1,M,174,"If Rita belongs to the Pearl group, then Rita is invited.
+Rita belongs to the Pearl group.
+Statement: Rita is invited.
+Answer:",O
+condizionale,NO,S174_M_NO_-1_O,-1,M,174,"If Rita belongs to the Oak group, then Rita is not invited.
+Rita belongs to the Oak group.
+Statement: Rita is invited.
+Answer:",O
+condizionale,UNKNOWN,S174_M_UNKNOWN_-1_O,-1,M,174,"If Rita belongs to the Oak group, then Rita is not invited.
+Rita belongs to the Silver group.
+Statement: Rita is invited.
+Answer:",O
+contrapositiva,YES,S179_M_YES_-1_O,-1,M,179,"Anyone who is not appointed belongs to the Pearl group.
+Luke does not belong to the Pearl group.
+Statement: Luke is appointed.
+Answer:",O
+contrapositiva,NO,S179_M_NO_-1_O,-1,M,179,"Anyone who is appointed belongs to the Blue group.
+Luke does not belong to the Blue group.
+Statement: Luke is appointed.
+Answer:",O
+contrapositiva,UNKNOWN,S179_M_UNKNOWN_-1_O,-1,M,179,"Anyone who is not appointed belongs to the Pearl group.
+Luke does not belong to the Oak group.
+Statement: Luke is appointed.
+Answer:",O
+catena,YES,S182_M_YES_-1_O,-1,M,182,"Every member of the Navy group belongs to the Yellow group.
+Every member of the Yellow group is enrolled.
+Anna belongs to the Navy group.
+Statement: Anna is enrolled.
+Answer:",O
+catena,NO,S182_M_NO_-1_O,-1,M,182,"Every member of the White group belongs to the Silver group.
+No member of the Silver group is enrolled.
+Anna belongs to the White group.
+Statement: Anna is enrolled.
+Answer:",O
+catena,UNKNOWN,S182_M_UNKNOWN_-1_O,-1,M,182,"Every member of the White group belongs to the Silver group.
+No member of the Silver group is enrolled.
+Anna belongs to the Jade group.
+Statement: Anna is enrolled.
+Answer:",O
+contrapositiva,YES,S183_M_YES_-1_O,-1,M,183,"Anyone who is not verified belongs to the Dawn group.
+Clara does not belong to the Dawn group.
+Statement: Clara is verified.
+Answer:",O
+contrapositiva,NO,S183_M_NO_-1_O,-1,M,183,"Anyone who is verified belongs to the Jade group.
+Clara does not belong to the Jade group.
+Statement: Clara is verified.
+Answer:",O
+contrapositiva,UNKNOWN,S183_M_UNKNOWN_-1_O,-1,M,183,"Anyone who is not verified belongs to the Dawn group.
+Clara does not belong to the Pine group.
+Statement: Clara is verified.
+Answer:",O
+catena,YES,S185_M_YES_-1_O,-1,M,185,"Every member of the Pearl group belongs to the Sage group.
+Every member of the Sage group is cleared.
+Alan belongs to the Pearl group.
+Statement: Alan is cleared.
+Answer:",O
+catena,NO,S185_M_NO_-1_O,-1,M,185,"Every member of the Sun group belongs to the Ivory group.
+No member of the Ivory group is cleared.
+Alan belongs to the Sun group.
+Statement: Alan is cleared.
+Answer:",O
+catena,UNKNOWN,S185_M_UNKNOWN_-1_O,-1,M,185,"Every member of the Sun group belongs to the Ivory group.
+No member of the Ivory group is cleared.
+Alan belongs to the Mint group.
+Statement: Alan is cleared.
+Answer:",O
+catena,YES,S187_M_YES_-1_O,-1,M,187,"Every member of the Rose group belongs to the Yellow group.
+Every member of the Yellow group is certified.
+Henry belongs to the Rose group.
+Statement: Henry is certified.
+Answer:",O
+catena,NO,S187_M_NO_-1_O,-1,M,187,"Every member of the Willow group belongs to the Red group.
+No member of the Red group is certified.
+Henry belongs to the Willow group.
+Statement: Henry is certified.
+Answer:",O
+catena,UNKNOWN,S187_M_UNKNOWN_-1_O,-1,M,187,"Every member of the Rose group belongs to the Yellow group.
+Every member of the Yellow group is certified.
+Henry belongs to the Blue group.
+Statement: Henry is certified.
+Answer:",O
+contrapositiva,YES,S190_M_YES_-1_O,-1,M,190,"Anyone who is not verified belongs to the Sun group.
+Julia does not belong to the Sun group.
+Statement: Julia is verified.
+Answer:",O
+contrapositiva,NO,S190_M_NO_-1_O,-1,M,190,"Anyone who is verified belongs to the Quartz group.
+Julia does not belong to the Quartz group.
+Statement: Julia is verified.
+Answer:",O
+contrapositiva,UNKNOWN,S190_M_UNKNOWN_-1_O,-1,M,190,"Anyone who is verified belongs to the Quartz group.
+Julia does not belong to the Lake group.
+Statement: Julia is verified.
+Answer:",O
+catena,YES,S191_M_YES_-1_O,-1,M,191,"Every member of the Lake group belongs to the Coral group.
+Every member of the Coral group is invited.
+Mark belongs to the Lake group.
+Statement: Mark is invited.
+Answer:",O
+catena,NO,S191_M_NO_-1_O,-1,M,191,"Every member of the Navy group belongs to the Elm group.
+No member of the Elm group is invited.
+Mark belongs to the Navy group.
+Statement: Mark is invited.
+Answer:",O
+catena,UNKNOWN,S191_M_UNKNOWN_-1_O,-1,M,191,"Every member of the Lake group belongs to the Coral group.
+Every member of the Coral group is invited.
+Mark belongs to the White group.
+Statement: Mark is invited.
+Answer:",O
+condizionale,YES,S192_M_YES_-1_O,-1,M,192,"If Grace belongs to the Coral group, then Grace is appointed.
+Grace belongs to the Coral group.
+Statement: Grace is appointed.
+Answer:",O
+condizionale,NO,S192_M_NO_-1_O,-1,M,192,"If Grace belongs to the Sun group, then Grace is not appointed.
+Grace belongs to the Sun group.
+Statement: Grace is appointed.
+Answer:",O
+condizionale,UNKNOWN,S192_M_UNKNOWN_-1_O,-1,M,192,"If Grace belongs to the Sun group, then Grace is not appointed.
+Grace belongs to the Quartz group.
+Statement: Grace is appointed.
+Answer:",O
+catena,YES,S196_M_YES_-1_O,-1,M,196,"Every member of the Snow group belongs to the Sage group.
+Every member of the Sage group is accredited.
+Maya belongs to the Snow group.
+Statement: Maya is accredited.
+Answer:",O
+catena,NO,S196_M_NO_-1_O,-1,M,196,"Every member of the Navy group belongs to the Mint group.
+No member of the Mint group is accredited.
+Maya belongs to the Navy group.
+Statement: Maya is accredited.
+Answer:",O
+catena,UNKNOWN,S196_M_UNKNOWN_-1_O,-1,M,196,"Every member of the Snow group belongs to the Sage group.
+Every member of the Sage group is accredited.
+Maya belongs to the Star group.
+Statement: Maya is accredited.
+Answer:",O
+catena,YES,S199_M_YES_-1_O,-1,M,199,"Every member of the Fern group belongs to the Amber group.
+Every member of the Amber group is enrolled.
+Leo belongs to the Fern group.
+Statement: Leo is enrolled.
+Answer:",O
+catena,NO,S199_M_NO_-1_O,-1,M,199,"Every member of the Star group belongs to the Navy group.
+No member of the Navy group is enrolled.
+Leo belongs to the Star group.
+Statement: Leo is enrolled.
+Answer:",O
+catena,UNKNOWN,S199_M_UNKNOWN_-1_O,-1,M,199,"Every member of the Star group belongs to the Navy group.
+No member of the Navy group is enrolled.
+Leo belongs to the Snow group.
+Statement: Leo is enrolled.
+Answer:",O
