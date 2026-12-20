@@ -1,0 +1,10 @@
+{
+  "versione": "v15_audit_CPU_r1",
+  "modelli": [
+    "Qwen3-8B",
+    "Llama-3.1-8B-Instruct",
+    "Mistral-Nemo-Instruct-2407"
+  ],
+  "blocchi_verificati": 72,
+  "minuti_sessione": 6.388782394316667
+}

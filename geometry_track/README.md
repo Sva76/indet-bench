@@ -1,0 +1,54 @@
+# Geometry track (v10–v18, December 2026)
+
+This folder holds the second line of IndetBench research: **how logical indeterminacy is represented inside language models**, studied on syllogistic chains with three answers (YES, NO, UNKNOWN). It is separate from the B/C determinability benchmark described in the main [README](../README.md).
+
+The scientific status, point by point, with what is new, partly new or already known and the sources, is in [docs/GEOMETRY_TRACK_STATUS_2026-12-20.md](../docs/GEOMETRY_TRACK_STATUS_2026-12-20.md).
+
+Models: Qwen3-8B, Llama-3.1-8B-Instruct, Mistral-Nemo-Instruct-2407, at the revisions pinned in each run's `revisioni.json` (v11–v12.1 used Qwen3-8B only). All runs were executed by the owner on Google Colab (A100). The v13–v18 notebooks were first tested on CPU with small stand-in models.
+
+## Contents
+
+| Folder | What it is | Type |
+|---|---|---|
+| [`v10_forms/`](v10_forms/) | "C unknown" vs "C true/false" and logical forms, layer by layer; notebook and outputs of the test run (Qwen3-1.7B, Qwen3-8B, Mistral-Nemo) | exploratory |
+| [`v11_context/`](v11_context/) | Same answer, different vectors? A question alone and inside a set; notebook, exploration outputs, and the retrospective specificity check of 19 December (textual cue) | exploratory; confounded by a textual cue |
+| [`v11_1_fifty_pairs/`](v11_1_fifty_pairs/) | Fifty pairs alone and in the same text; notebook with its printed results (the results ZIP stayed on Drive) | exploratory |
+| [`v11_2_calibration/`](v11_2_calibration/), [`v11_3_B_C_diagnosis/`](v11_3_B_C_diagnosis/) | Answer-format calibration and whether Qwen understands B and C separately; notebooks and outputs | exploratory; calibration checks not passed |
+| [`v11_4_fingerprint/`](v11_4_fingerprint/), [`v11_5_fingerprint_confirmation/`](v11_5_fingerprint_confirmation/), [`v11_6_v11_7_invariance/`](v11_6_v11_7_invariance/) | Geometric fingerprint of NO when B is false, its confirmation on 150 reserved stories, the 33 sign changes, placebo and invariance analyses on CPU | exploratory and preregistered steps |
+| [`v11_8_resonance/`](v11_8_resonance/) | Resonance: the signature of one problem among k = 1–20 others; notebook, results, pilot, audit | preregistered; primary test negative |
+| [`v11_9_composition/`](v11_9_composition/) | Composition of five syllogisms in 325 orders, with a logically irrelevant control; notebook, results, audit, interactive pages | descriptive |
+| [`v12_0_single_signature/`](v12_0_single_signature/) | Signature of a single syllogism under reordering, paraphrase and renaming; notebook, results, audit | preregistered; small effects, textual cue found |
+| [`v12_1_relations/`](v12_1_relations/) | Does the signal follow the logic of the question? Transfer of the frozen v12.0 axis to 72 new families; notebook, results, the 12.1.1 verification | preregistered; T1 and T2 passed, T3 failed |
+| [`v13_pilot/`](v13_pilot/) | Behavioural pilot: "C unknown" vs "C false"; plan, protocol, notebook, outputs | exploratory |
+| [`v14_geometry/`](v14_geometry/) | First geometric test on 36 new families with a distractor-swap control; plan, protocol, notebook, figure | preregistered; signal confounded by a structural shortcut |
+| [`v15_blockA_plan/`](v15_blockA_plan/) | Block A: 576 texts with identical words in each pair (P/Q design); generator and CPU audit | dataset |
+| [`v15_extended/`](v15_extended/) | Block B: 3,888 texts (6 forms, depth 1–3, 3 orders, question first or last); generator, audit, protocol H0–H4, Colab notebook; `run/` = results of the run; `token_check/` = post-hoc token-length control | preregistered |
+| [`v16_H1b_confirmation/`](v16_H1b_confirmation/) | Confirmation of H1b with new sentence pairs (1,944 texts); `run/` = results | preregistered; primary test failed |
+| [`v16_belief_check/`](v16_belief_check/) | Does the probe follow the model's own answer or the logic? Notebook and outputs | post-hoc, exploratory |
+| [`v17_phase6/`](v17_phase6/) | Causal push along the "unknown" direction, 59 random directions, YES−NO direction; protocol, notebook, `run/` results, `drive/` per-text probabilities and directions | preregistered |
+| [`v18_phase6b/`](v18_phase6b/) | Push along the part of the "unknown" direction orthogonal to YES−NO, and along unknown−YES and unknown−NO; `run/` results | confirmatory, decided after v17 |
+| [`audit_v15_cpu/`](audit_v15_cpu/) | Independent CPU audit of the v15 activations: integrity, replication, new frozen-probe H4 test | post-hoc audit |
+| [`posthoc/`](posthoc/) | Script that recomputes every post-hoc number in the status report from the files above | post-hoc, exploratory |
+
+## What is not here
+
+- **Activation vectors** (about 6.4 GB for v15, plus v16): they stay on the owner's Google Drive. Their SHA-256 values are in each run's `SHA256.json`, and the CPU audit verified all 72 v15 blocks against them.
+- **Model weights**: not distributed; the revisions are pinned.
+- **Large files of v10–v12** (over 5 MB: per-layer tables, token lists, some stimulus tables): listed with their size and SHA-256 in [`EXCLUDED_LARGE_FILES_v10_v12.json`](EXCLUDED_LARGE_FILES_v10_v12.json); they stay in the original ZIP archives on the owner's Google Drive. Activation vectors of v10–v12 also stay there.
+- **v11.1 and v11.6 result archives:** not included; their notebooks keep the printed results.
+- **Exploratory notebooks without results** (`Sillogismi_Geometria_Layer` v1–v2, `IndetBench_SVD_Colab`): left out by the owner's decision.
+
+## How to verify
+
+- `python geometry_track/posthoc/posthoc_analyses.py` (CPU, a few minutes) recomputes the post-hoc numbers into `posthoc/posthoc_results.json`.
+- Each Colab notebook checks the SHA-256 of its plan and protocol before running; plans are frozen in the CSV files listed above.
+- The v11.8, v11.9, v12.0 and v12.1 audit packages each contain a verification script (`verifica.py`; v11.8: `verifica_v118.py`; v12.1: `verifica_cpu.py` and `riesame.py`) that recomputes the tables from the original ZIP on CPU; see the `LEGGIMI.txt` in each package.
+- The CPU audit notebook re-reads the original vectors from Drive and compares 198 statistics with the original run (194 within 0.002; the other 4 are at chance level).
+
+## Language
+
+Most protocols, plans and notebooks are in Italian, as they were written and frozen; they are kept unchanged so that their SHA-256 values still match.
+
+## Licence
+
+Original material: GNU Affero General Public License v3.0 or later, © 2026 Simona Vargiu ([LICENSE](../LICENSE), [NOTICE](../NOTICE)). Model outputs (probabilities, answers, scores) are not original IndetBench material and follow the terms of the models that produced them ([THIRD_PARTY.md](../docs/THIRD_PARTY.md)).

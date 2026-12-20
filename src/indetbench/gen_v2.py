@@ -1,5 +1,5 @@
 # Copyright (c) 2026 Simona Vargiu. IndetBench.
-# Licensed under the PolyForm Noncommercial License 1.0.0. See LICENSE and NOTICE.
+# SPDX-License-Identifier: AGPL-3.0-or-later. See LICENSE and NOTICE.
 """IndetBench v2 pair generator. DRAFT: not frozen, not preregistered.
 
 Design and rules: docs/V2_GENERATOR_SPEC.md. Summary:

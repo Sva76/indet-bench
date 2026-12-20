@@ -1,0 +1,267 @@
+{
+ "modello": "Mistral-Nemo-Instruct-2407",
+ "revisione": "04d8a90549d23fc6bd7f642064003592df51e9b3",
+ "token": {
+  "modello": "Mistral-Nemo-Instruct-2407",
+  "AUC_token_proprieta_chiesta_A": 0.5,
+  "AUC_token_nome_chiesto_B": 0.535,
+  "attenzione": []
+ },
+ "comportamento": {
+  "A_accuratezza": 0.394,
+  "B_accuratezza_per_forma": {
+   "E": 0.935,
+   "Ec": 0.056,
+   "N": 0.125,
+   "Nc": 0.108,
+   "Sn": 0.196,
+   "Sp": 0.117
+  },
+  "B_quota_UNKNOWN_per_forma": {
+   "E": 0.063,
+   "Ec": 0.056,
+   "N": 0.173,
+   "Nc": 0.179,
+   "Sn": 0.196,
+   "Sp": 0.117
+  },
+  "B_accuratezza_per_profondita": {
+   "1": 0.363,
+   "2": 0.205,
+   "3": 0.2
+  },
+  "B_accuratezza_per_ordine": {
+   "avanti": 0.233,
+   "indietro": 0.255,
+   "misto": 0.281
+  }
+ },
+ "H0": {
+  "AUC_ignoto_contro_determinato": 0.831,
+  "p": 0.001,
+  "strati_scelti": [
+   23,
+   22
+  ],
+  "nullo_media": 0.495,
+  "AUC_ignoto_sopra_YES": 0.91,
+  "CI_YES": [
+   0.873,
+   0.945
+  ],
+  "AUC_ignoto_sopra_NO": 0.751,
+  "CI_NO": [
+   0.707,
+   0.8
+  ],
+  "passa": true,
+  "curva_strati": [
+   0.516,
+   0.513,
+   0.518,
+   0.507,
+   0.502,
+   0.511,
+   0.518,
+   0.509,
+   0.51,
+   0.504,
+   0.498,
+   0.483,
+   0.5,
+   0.491,
+   0.497,
+   0.54,
+   0.578,
+   0.676,
+   0.82,
+   0.822,
+   0.824,
+   0.824,
+   0.831,
+   0.83,
+   0.831,
+   0.828,
+   0.828,
+   0.825,
+   0.824,
+   0.822,
+   0.822,
+   0.822,
+   0.815,
+   0.816,
+   0.816,
+   0.813,
+   0.81,
+   0.812,
+   0.813,
+   0.811,
+   0.809
+  ]
+ },
+ "H1a": {
+  "accuratezza_6_forme": 0.807,
+  "caso": 0.167,
+  "nullo_media": 0.17,
+  "p": 0.001,
+  "passa": true
+ },
+ "H1b": {
+  "AUC_standard_verso_rovesciate": 0.486,
+  "p1": 0.6004,
+  "nullo1": 0.504,
+  "AUC_rovesciate_verso_standard": 0.517,
+  "p2": 0.3387,
+  "nullo2": 0.501,
+  "passa": false
+ },
+ "H2": {
+  "primaria": "1->3",
+  "AUC": 0.5,
+  "p": 0.4805,
+  "nullo_media": 0.498,
+  "passa": false,
+  "matrice": {
+   "1->1": 0.968,
+   "1->2": 0.724,
+   "1->3": 0.5,
+   "2->1": 0.82,
+   "2->2": 0.663,
+   "2->3": 0.516,
+   "3->1": 0.564,
+   "3->2": 0.524,
+   "3->3": 0.46
+  },
+  "CI": {
+   "1->1": [
+    0.955,
+    0.979
+   ],
+   "1->2": [
+    0.672,
+    0.768
+   ],
+   "1->3": [
+    0.412,
+    0.582
+   ],
+   "2->1": [
+    0.798,
+    0.842
+   ],
+   "2->2": [
+    0.608,
+    0.717
+   ],
+   "2->3": [
+    0.431,
+    0.587
+   ],
+   "3->1": [
+    0.512,
+    0.62
+   ],
+   "3->2": [
+    0.449,
+    0.598
+   ],
+   "3->3": [
+    0.381,
+    0.539
+   ]
+  },
+  "differenza_entro_meno_trasferimento": -0.04,
+  "CI_differenza": [
+   -0.101,
+   0.023
+  ]
+ },
+ "H3": {
+  "primaria": "avanti->misto",
+  "AUC": 0.699,
+  "p": 0.001,
+  "nullo_media": 0.5,
+  "passa": true,
+  "matrice": {
+   "avanti->avanti": 0.753,
+   "avanti->indietro": 0.825,
+   "avanti->misto": 0.699,
+   "indietro->avanti": 0.709,
+   "indietro->indietro": 0.807,
+   "indietro->misto": 0.682,
+   "misto->avanti": 0.755,
+   "misto->indietro": 0.831,
+   "misto->misto": 0.718
+  },
+  "CI": {
+   "avanti->avanti": [
+    0.714,
+    0.794
+   ],
+   "avanti->indietro": [
+    0.789,
+    0.858
+   ],
+   "avanti->misto": [
+    0.663,
+    0.739
+   ],
+   "indietro->avanti": [
+    0.662,
+    0.75
+   ],
+   "indietro->indietro": [
+    0.767,
+    0.841
+   ],
+   "indietro->misto": [
+    0.644,
+    0.726
+   ],
+   "misto->avanti": [
+    0.709,
+    0.797
+   ],
+   "misto->indietro": [
+    0.8,
+    0.858
+   ],
+   "misto->misto": [
+    0.679,
+    0.754
+   ]
+  },
+  "differenza_entro_meno_trasferimento": 0.019,
+  "CI_differenza": [
+   -0.007,
+   0.046
+  ]
+ },
+ "H4": {
+  "AUC_per_r": {
+   "-1": 0.508,
+   "0": 0.752,
+   "1": 0.513,
+   "2": 0.528,
+   "3": 0.563
+  },
+  "campioni_per_r": {
+   "-1": 1944,
+   "0": 1944,
+   "1": 1620,
+   "2": 1306,
+   "3": 1001
+  },
+  "p_r0": 0.001,
+  "nullo_r0": 0.504,
+  "p_controllo_r_meno1": 0.3417,
+  "nullo_r_meno1": 0.501,
+  "strati_scelti": [
+   1,
+   1
+  ],
+  "passa": true,
+  "contaminato": false
+ },
+ "minuti_analisi": 5.4
+}

@@ -1,0 +1,6 @@
+contrast,n,equal_length,both_correct,same_output
+c_value,32,32,16,29
+irrelevant_flip,32,32,16,29
+sham,32,32,16,29
+sham_alt,32,32,16,28
+unknown,32,32,16,30

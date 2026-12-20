@@ -1,0 +1,75 @@
+{
+ "modello": "Mistral-Nemo-Instruct-2407",
+ "revisione": "04d8a90549d23fc6bd7f642064003592df51e9b3",
+ "strati": {
+  "dispari": 23,
+  "pari": 22
+ },
+ "controllo_spinta": {
+  "spinta_arrivata_errore_relativo": 0.0153
+ },
+ "riproduzione_v15": {
+  "differenza_max": 0.0606,
+  "differenza_mediana": 0.00015
+ },
+ "senza_spinta": {
+  "quota_UNKNOWN_YES_NO": 0.125,
+  "quota_UNKNOWN_ignoti": 0.264,
+  "massa_media": 0.998
+ },
+ "H6a": {
+  "media_variazione": 1.753,
+  "CI": [
+   1.67,
+   1.833
+  ],
+  "p": 0.0167,
+  "casuali_max": 0.183,
+  "casuali_mediana": 0.008,
+  "passa": true
+ },
+ "H6b": {
+  "media_variazione": -2.073,
+  "CI": [
+   -2.17,
+   -1.975
+  ],
+  "p": 0.0167,
+  "casuali_min": -0.153,
+  "casuali_mediana": 0.009,
+  "passa": true
+ },
+ "H6c": {
+  "differenza_con_yes_no_piu": 4.2,
+  "CI_piu": [
+   4.044,
+   4.36
+  ],
+  "differenza_con_yes_no_meno": -0.052,
+  "CI_meno": [
+   -0.065,
+   -0.039
+  ],
+  "passa": false
+ },
+ "spinta_su_tutti_i_token": {
+  "-4.0": {
+   "YES_NO": -4.431,
+   "ignoti": -4.169
+  },
+  "-2.0": {
+   "YES_NO": -2.128,
+   "ignoti": -1.926
+  },
+  "2.0": {
+   "YES_NO": 1.679,
+   "ignoti": 1.257
+  },
+  "4.0": {
+   "YES_NO": 2.739,
+   "ignoti": 1.952
+  }
+ },
+ "forze_distruttive": [],
+ "conclusione": "CAUSALE in entrambi i versi (ma non specifico rispetto alla direzione YES-NO)"
+}

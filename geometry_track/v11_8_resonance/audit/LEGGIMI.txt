@@ -1,0 +1,33 @@
+IndetBench v11.8 | Verifica CPU delle 66 storie di Qwen3-8B
+18 dicembre 2026
+
+Il programma ricalcola i sette test di v11.8 a partire da strati.csv e primo_token.csv del pacchetto completo. Confronta le stime con le tabelle pubblicate nel pacchetto e si interrompe in caso di discordanza. Non richiede GPU o accesso a Drive.
+
+Per rifare i calcoli servono Python 3, NumPy e pandas. Se necessario, installa le dipendenze in un ambiente separato. Per la verifica allegata sono stati usati Python 3.12.16, NumPy 2.3.5 e pandas 2.2.3.
+
+Porta nella cartella estratta lo ZIP originale completo. Esegui il seguente comando dalla cartella estratta.
+
+python verifica_v118.py IndetBench_v11_8_COMPLETO_66_20261218T115812282938Z.zip
+
+La cartella ricalcolo conterrà i nuovi risultati. Il programma scrive in quella cartella anche se esiste già. Per scegliere una destinazione diversa aggiungi --out altra_cartella.
+
+Per ripetere anche i confronti con le copie storiche, aggiungi gli argomenti facoltativi che seguono, ciascuno con il suo percorso locale.
+
+--piano IndetBench_v11_8_Piano_CPU.zip
+--pilota IndetBench_v11_8_PILOTA_4_20261218T105026356515Z.zip
+--notebook IndetBench_v11_8_Risonanza.ipynb
+--v1171 v11_7_1_CPU_20261218T095205Z.zip
+
+Gli archivi di origine non sono duplicati in questo pacchetto. I risultati numerici dei test sono identici anche eseguendo soltanto il comando minimo. I controlli delle versioni storiche compaiono in audit.json se si forniscono i relativi file.
+
+Risultati
+• test_ricostruiti.csv replica il test primario e la famiglia dei sei secondari. p_decisione incorpora Holm solo sui secondari.
+• sensibilita_pilota.csv ripete il test primario escludendo le quattro storie del pilota. La seconda riga è un controllo esplorativo.
+• profilo_21_36.csv riporta le medie per k e gli intervalli descrittivi del divario tra I e D. Gli intervalli sono puntuali, senza correzioni simultanee.
+• storie_66.csv riporta i punteggi per storia, le pendenze ottenute con regressione lineare e le etichette descrittive. I è il contesto con C vera e ignota, D il contesto con C sempre vera, M il testo di I con parole rimescolate. In questo file ID indica I meno D. gruppo_D viene dalla diagnostica v11.6 ed è distinto dal contesto D.
+• primi_token.csv conteggia i primi token liberi. La risposta logicamente corretta è NO per tutte le varianti. Con k=0 si ripete il formato storico e con k=1 si usa il formato comune senza coppie precedenti.
+• audit.json contiene gli esiti di integrità, la corrispondenza con i risultati consegnati, le correlazioni descrittive fra pendenze e il numero di storie con pendenze concordi.
+• SHA256.json elenca gli hash delle altre voci del presente archivio.
+
+Unità e limiti
+Una storia contribuisce una volta a ogni test. Le 9.108 richieste includono misure ripetute. Le quattro storie del pilota sono incluse una volta sola. L'analisi usa 49.999 inversioni di segno per storia sotto l'ipotesi di simmetria e 10.000 campioni bootstrap di storie, con seed 20261218. I due contesti leggibili si assomigliano molto nel testo. Le correlazioni delle pendenze non identificano la causa della somiglianza. La verifica controlla le proiezioni esportate e le ricevute delle attivazioni. I file dei vettori grezzi restano su Drive e non sono stati riletti.

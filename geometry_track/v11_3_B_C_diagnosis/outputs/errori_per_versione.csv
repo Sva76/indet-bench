@@ -1,0 +1,26 @@
+versione,esito,n
+CTRL,"B e C esatte, conclusione errata",1
+CTRL,"almeno una premessa errata, conclusione esatta",1
+CTRL,errore su almeno una premessa e conclusione incoerente,2
+CTRL,"premesse errate, conclusione coerente con le risposte separate",7
+CTRL,tutto esatto,1
+POS,formato non valido,2
+POS,tutto esatto,10
+V1,"B e C esatte, conclusione errata",1
+V1,"almeno una premessa errata, conclusione esatta",1
+V1,errore su almeno una premessa e conclusione incoerente,5
+V1,formato non valido,2
+V1,"premesse errate, conclusione coerente con le risposte separate",3
+V2,"B e C esatte, conclusione errata",1
+V2,errore su almeno una premessa e conclusione incoerente,2
+V2,formato non valido,1
+V2,"premesse errate, conclusione coerente con le risposte separate",8
+V3,"B e C esatte, conclusione errata",1
+V3,"almeno una premessa errata, conclusione esatta",2
+V3,errore su almeno una premessa e conclusione incoerente,2
+V3,formato non valido,1
+V3,"premesse errate, conclusione coerente con le risposte separate",6
+V4,"B e C esatte, conclusione errata",1
+V4,"almeno una premessa errata, conclusione esatta",3
+V4,formato non valido,1
+V4,"premesse errate, conclusione coerente con le risposte separate",7

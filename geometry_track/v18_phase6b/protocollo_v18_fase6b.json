@@ -1,0 +1,44 @@
+{
+ "versione": "v18_fase6b",
+ "data_blocco": "2026-12-20",
+ "natura": "esperimento confermativo deciso dopo aver visto la fase 6 (v17) e la sua analisi post-hoc: la direzione ignoto e la direzione YES-NO risultano quasi collineari (coseno da -0.72 a -0.96)",
+ "domanda": "Esiste nei vettori una direzione dell'astensione (UNKNOWN) separata dall'asse YES/NO, che fa salire UNKNOWN senza spostare il rapporto YES/NO?",
+ "v15": {
+  "run": "IndetBench_v15_Esteso_20261219T181653Z_5e2eaf5d",
+  "sha256_blocco_A": "f325119a78827d11a76d078c43fd57f9db22d7ec922d7aef91829e17a059eeb5",
+  "sha256_istruzione": "e3cd647dec9964568214a3f02d77fb2f392ec18edc131cd62cd81d4680661134",
+  "strati_H0": {"Qwen3-8B": [23, 28], "Llama-3.1-8B-Instruct": [16, 16], "Mistral-Nemo-Instruct-2407": [23, 22]}
+ },
+ "fase6": {
+  "run": "IndetBench_v17_Fase6_20261219T224516Z_0083d8d2",
+  "riuso": "le 59 direzioni casuali a +2 e -2 e la condizione senza spinta della fase 6 sono il nullo; nessuna direzione casuale viene ricalcolata",
+  "controllo": "la direzione ignoto ricalcolata deve coincidere con quella salvata nella fase 6 (coseno > 0.999) e la spinta ignoto +2 deve riprodurre la variazione della fase 6"
+ },
+ "modelli_hf": {"Qwen3-8B": "Qwen/Qwen3-8B", "Llama-3.1-8B-Instruct": "meta-llama/Llama-3.1-8B-Instruct", "Mistral-Nemo-Instruct-2407": "mistralai/Mistral-Nemo-Instruct-2407"},
+ "testi": "i 576 testi del blocco A della v15, stesso prompt, stesse revisioni dei modelli",
+ "direzioni": {
+  "fonte": "vettori grezzi v15 all'ultimo token, strato v15, famiglie dell'altra meta' (stesso incrocio della fase 6)",
+  "ignoto": "media sulle coppie di (ignoto - determinato), come nella fase 6",
+  "yes_no": "media YES - media NO, come nella fase 6",
+  "ortogonale": "ignoto meno la sua proiezione su yes_no (parte dell'ignoto che non ha nulla in comune con l'asse YES/NO)",
+  "ignoto_meno_YES": "media sulle coppie con determinato = YES di (ignoto - YES)",
+  "ignoto_meno_NO": "media sulle coppie con determinato = NO di (ignoto - NO)",
+  "lunghezza": "ogni direzione e' riportata alla lunghezza della direzione ignoto della stessa meta' (la stessa delle casuali della fase 6); le lunghezze naturali sono registrate"
+ },
+ "spinta": {"punto": "come fase 6: uscita del blocco l-1, solo ultimo token", "forze": [-4, -2, -1, -0.5, 0.5, 1, 2, 4], "ripetizione_fase6": "ignoto a +2"},
+ "misure": {
+  "L": "log p(UNKNOWN) - log(p(YES)+p(NO)): astensione contro risposta",
+  "B": "log p(YES) - log p(NO): rapporto fra le due risposte",
+  "variazione": "rispetto alla condizione senza spinta dello stesso run (per le casuali: rispetto a quella della fase 6)"
+ },
+ "soglia": {"alfa": 0.016666666666666666, "livello_intervalli": 0.9833, "bootstrap": 2000, "unita_bootstrap": "famiglia"},
+ "ipotesi": {
+  "H7a": "direzione ortogonale a +2, testi YES/NO: la variazione media di L supera quella di ogni casuale (p = (1 + n casuali >= osservata)/60 <= alfa) e l'intervallo sulle famiglie ha estremo inferiore > 0",
+  "H7b": "direzione ortogonale a -2, testi ignoti: la variazione media di L e' sotto quella delle casuali (p <= alfa) e l'intervallo ha estremo superiore < 0",
+  "H7c": "direzione ortogonale a +2, testi YES/NO: l'intervallo sulle famiglie della variazione media di B sta tutto dentro [-0.5, +0.5]",
+  "margine_H7c": "0.5 log-odds, scelto dopo aver visto la fase 6 (casuali entro +-0.3; direzione ignoto da -1.2 a -2.1)",
+  "lettura": "H7a e H7b e H7c: esiste una manopola dell'astensione separata dall'asse YES/NO. H7a/H7b senza H7c: la parte ortogonale muove UNKNOWN ma sposta ancora YES/NO. Ne' H7a ne' H7b: l'effetto della fase 6 vive tutto sull'asse YES/NO. Ogni modello e' letto per conto suo."
+ },
+ "descrittivi": ["curve dose-risposta di L e B per ortogonale, ignoto-YES, ignoto-NO", "transizioni di risposta", "coseni fra le direzioni e lunghezze naturali", "ripetizione di ignoto +2 rispetto alla fase 6"],
+ "esclusi": ["fase 5", "blocco B", "generazione di testo", "nuove direzioni casuali"]
+}

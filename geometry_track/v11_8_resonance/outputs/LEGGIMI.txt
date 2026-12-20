@@ -1,0 +1,27 @@
+IndetBench v11.8 | Qwen3-8B | COMPLETO_66
+66 storie complete, 9108 richieste. Inconclusivo sulla variazione del contrasto al crescere di k.
+Ogni unità è una storia con il suo insieme di prefissi. I bersagli provengono dalla verifica già esaminata in v11.7.1.
+Il pilota serve esclusivamente a verificare la procedura. Le quattro storie rientrano nella coorte di 66.
+Il confronto primario riguarda come cambia la differenza tra due tipi di contesto al crescere di k.
+Una differenza costante può dare pendenza zero. Il test non stabilisce un nesso causale con la risposta.
+
+Per iniziare leggi esito.json, riepilogo.csv, andamento.png e test.csv. La tabella test è vuota nei parziali.
+k=0 replica il prompt storico. k=1 usa lo stesso formato dei gruppi senza coppie precedenti.
+Per k maggiore di 1 ci sono k meno una coppia di contesto e una scheda bersaglio per chiamata.
+I, D e M indicano coppie V1/V3, coppie V1/CTRL e parole rimescolate. ID e IM sono differenze, in quest'ordine.
+U e P sono gli ordini dei fatti del bersaglio. UP è la loro media. A e R sono i versi delle coppie precedenti.
+Una coppia sola non ha un ordine alternativo di presentazione nel prefisso. I versi disponibili hanno lo stesso peso.
+S è la proiezione su B della differenza fra gli spostamenti unitari V3−V1 e CTRL−V1 del bersaglio.
+Le aperture sono in gradi fra stati grezzi. L'angolo z è fra contrasti vettoriali rispetto a k=1.
+I delta sono riferiti a k=1. La riga a k=0 permette di controllare l'effetto del formato.
+Le celle senza valori indicano quantità non definite. Nessuna imputazione a zero.
+p1_NO è la probabilità non rinormalizzata del token NO, mediata sulle tre varianti. quota_NO misura la frequenza di NO come primo token.
+trio_NO indica se tutti e tre i primi token sono NO, con media sulle condizioni aggregate. Nessuna decodifica della risposta completa.
+NO_fisso, gruppo_D e anomalia sono etichette della v11.6. I 12 casi sensibili rientrano nei 33 della coorte da 134 storie.
+
+Il test primario usa la media delle pendenze ID su log2(k) nei livelli 2, 5, 10 e 20, strati 21–36.
+I test a due code invertono il segno per storia sotto simmetria. Gli IC percentile al 95% sono puntuali, con ricampionamento per storia.
+p_decisione usa il valore grezzo per il primario e Holm per i sei secondari. I sottogruppi sono descrittivi.
+La stima dipende dal modello, dall'istruzione di ignorare i precedenti e dai contesti specifici. Le differenze possono riflettere anche la struttura dei testi.
+I file di Drive in blocchi contengono le sequenze di token e gli stati float32. Conserva quella cartella per il ricalcolo.
+Il manifesto SHA256.json elenca gli hash delle altre voci dello ZIP. Il registro blocchi contiene gli hash degli archivi su Drive.

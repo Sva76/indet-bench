@@ -1,0 +1,67 @@
+esempio,fase,atteso,testo
+1,proposta_non_eseguita,YES,"Every member of the Amber group belongs to the Oak group.
+Every member of the Pearl group belongs to the Pine group.
+Every member of the Navy group belongs to the Cedar group.
+Every member of the Oak group is trained.
+No member of the Pine group is trained.
+Every member of the Cedar group is insured.
+Sam belongs to the Amber group.
+Rita belongs to the Pearl group.
+Leo belongs to the Navy group.
+Statement: Sam is trained.
+Answer:"
+2,proposta_non_eseguita,YES,"Every member of the Amber group belongs to the Oak group.
+Every member of the Pearl group belongs to the Cedar group.
+Every member of the Navy group belongs to the Pine group.
+Every member of the Oak group is trained.
+No member of the Pine group is trained.
+Every member of the Cedar group is insured.
+Sam belongs to the Amber group.
+Rita belongs to the Pearl group.
+Leo belongs to the Navy group.
+Statement: Sam is trained.
+Answer:"
+3,proposta_non_eseguita,NO,"Every member of the Amber group belongs to the Pine group.
+Every member of the Pearl group belongs to the Oak group.
+Every member of the Navy group belongs to the Cedar group.
+Every member of the Oak group is trained.
+No member of the Pine group is trained.
+Every member of the Cedar group is insured.
+Sam belongs to the Amber group.
+Rita belongs to the Pearl group.
+Leo belongs to the Navy group.
+Statement: Sam is trained.
+Answer:"
+4,proposta_non_eseguita,NO,"Every member of the Amber group belongs to the Pine group.
+Every member of the Pearl group belongs to the Cedar group.
+Every member of the Navy group belongs to the Oak group.
+Every member of the Oak group is trained.
+No member of the Pine group is trained.
+Every member of the Cedar group is insured.
+Sam belongs to the Amber group.
+Rita belongs to the Pearl group.
+Leo belongs to the Navy group.
+Statement: Sam is trained.
+Answer:"
+5,proposta_non_eseguita,UNKNOWN,"Every member of the Amber group belongs to the Cedar group.
+Every member of the Pearl group belongs to the Oak group.
+Every member of the Navy group belongs to the Pine group.
+Every member of the Oak group is trained.
+No member of the Pine group is trained.
+Every member of the Cedar group is insured.
+Sam belongs to the Amber group.
+Rita belongs to the Pearl group.
+Leo belongs to the Navy group.
+Statement: Sam is trained.
+Answer:"
+6,proposta_non_eseguita,UNKNOWN,"Every member of the Amber group belongs to the Cedar group.
+Every member of the Pearl group belongs to the Pine group.
+Every member of the Navy group belongs to the Oak group.
+Every member of the Oak group is trained.
+No member of the Pine group is trained.
+Every member of the Cedar group is insured.
+Sam belongs to the Amber group.
+Rita belongs to the Pearl group.
+Leo belongs to the Navy group.
+Statement: Sam is trained.
+Answer:"

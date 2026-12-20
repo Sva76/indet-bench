@@ -1,0 +1,21 @@
+{
+  "run": "IndetBench_Colab_v10_smoke_20261211T085712Z_692d93d9",
+  "smoke": true,
+  "models_requested": [
+    "Qwen/Qwen3-1.7B",
+    "Qwen/Qwen3-8B",
+    "mistralai/Mistral-Nemo-Instruct-2407"
+  ],
+  "inference_complete": [
+    "Qwen/Qwen3-1.7B",
+    "Qwen/Qwen3-8B",
+    "mistralai/Mistral-Nemo-Instruct-2407"
+  ],
+  "models_analyzed": [
+    "Qwen/Qwen3-1.7B",
+    "Qwen/Qwen3-8B",
+    "mistralai/Mistral-Nemo-Instruct-2407"
+  ],
+  "all_models_analyzed": true,
+  "errors": []
+}

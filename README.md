@@ -60,23 +60,27 @@ Details and sources: [Scientific status](docs/SCIENTIFIC_STATUS.md), [new-model 
 - **Original research material** (Step 1 and Step 2 protocols, reports, generator scripts, frozen datasets): [`research_originals/`](research_originals/README.md), with provenance and SHA-256 in its manifest. It is a partial recovery: what is missing and why is listed there.
 - **Data:** the 800-pair benchmark is frozen in `research_originals/step2/frozen/` (SHA-256 checked by the code). `data/smol_stat_v01_frozen.jsonl` (240 pairs, 13 November 2026) was made for a separate experiment and is not original Step 1–2 data.
 
+## Geometry track (December 2026)
+
+A second line of research studies how logical indeterminacy is represented inside the models, on syllogistic chains with YES / NO / UNKNOWN answers (Qwen3-8B, Llama-3.1-8B-Instruct, Mistral-Nemo-Instruct-2407): decodability, timing, causal steering and its separation from the YES/NO axis. Data, notebooks and protocols are in [`geometry_track/`](geometry_track/README.md); the frozen scientific status, with what is new, partly new or known and the sources, is in [docs/GEOMETRY_TRACK_STATUS_2026-12-20.md](docs/GEOMETRY_TRACK_STATUS_2026-12-20.md).
+
 ## Documentation
 
 - [Protocol](docs/PROTOCOL.md) · [Scientific status](docs/SCIENTIFIC_STATUS.md) · [Verify on a new model](docs/VERIFY_ON_NEW_MODELS.md) · [Test your model](docs/RUN_YOUR_MODEL.md) · [Reproducibility](docs/REPRODUCIBILITY_STATUS.md)
 - [v2 generator specification (draft)](docs/V2_GENERATOR_SPEC.md): graded difficulty, the same B/C minimal pairs, a false-abstention control and a black-box track for API models; v1 is unchanged
 - [Related work](docs/RELATED_WORK.md) (IndetBench is not the first or broadest benchmark on abstention and uncertainty; [2018–2026 precedents](docs/NOVELTY_AND_RELATED_WORK_2026.md)) · [References](docs/REFERENCES.md) ([BibTeX](docs/REFERENCES.bib)) · [Roadmap](docs/ROADMAP.md)
-- [Use of AI tools](docs/AI_USAGE.md): research conceived and directed by the author; all Python code generated to her specifications by AI tools (ChatGPT; Claude Opus 5.5 via Claude Code) and validated by execution. Limits of the checks are stated.
+- [Use of AI tools](docs/AI_USAGE.md): Claude and ChatGPT were used as tools and wrote the notebooks, Gemini gave minimal support; the research idea, the structure of the work and the design and management of the experiments are the author's. All Python code was generated to her specifications by AI tools and validated by execution. Limits of the checks are stated.
 - [Third-party terms](docs/THIRD_PARTY.md) · [Security](SECURITY.md) · [Citation](CITATION.cff)
 
 **No third-party model weights or proprietary probe files are distributed.** SQuAD 2.0-derived rows (including the Test M probe-training rows) in `research_originals/step2/` are distributed under CC BY-SA 4.0 with attribution ([details](research_originals/step2/outputs/README.md#licences-and-attribution)).
 
 ## License
 
-IndetBench original material (code, documentation, frozen prompt sets written for this project) is licensed under the **[PolyForm Noncommercial License 1.0.0](LICENSE)**, © 2026 Simona Vargiu; see [NOTICE](NOTICE) for the required notice.
+IndetBench original material (code, documentation, notebooks, protocols and the synthetic prompt sets written for this project) is licensed under the **[GNU Affero General Public License v3.0 or later](LICENSE)** (SPDX: `AGPL-3.0-or-later`), © 2026 Simona Vargiu; see [NOTICE](NOTICE).
 
-- Allowed without asking: noncommercial use, including research at universities and public research organisations, modification and redistribution, provided the license text and the required notice are kept.
-- Not allowed without a separate written agreement with the author: commercial use.
-- It is source-available, not an OSI-approved open-source license.
-- Third-party models, libraries and datasets are not covered and keep their own terms ([THIRD_PARTY.md](docs/THIRD_PARTY.md)); for example Llama 3.1 models need the Llama 3.1 Community License.
+- Allowed: use, study, modification and redistribution, including commercial use.
+- Required: keep the copyright and licence notices; distribute modified versions under the same licence with their complete source code; if you run a modified version to provide a service over a network, offer its source code to the users of that service.
+- Until 20 December 2026 this material was distributed under the PolyForm Noncommercial License 1.0.0; the change was made by the owner's decision.
+- Third-party models, libraries and datasets are not covered and keep their own terms ([THIRD_PARTY.md](docs/THIRD_PARTY.md)); for example Llama 3.1 models need the Llama 3.1 Community License, and SQuAD 2.0-derived rows remain under CC BY-SA 4.0.
 
 Copyright © 2026 Simona Vargiu.

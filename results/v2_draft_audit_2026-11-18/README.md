@@ -41,4 +41,4 @@ b0a556b1d42620b4c2707fac01689e2b075b27aeea35a6c88e9ed034cafa42a1  audit_confirm_
 77ed4925a2b614cb2c62485ed50c5dbed49f2358e6c2d6ca92b25fb692dcab25  audit_dev_seed20261118_intermediate.json
 ```
 
-Original IndetBench material, © 2026 Simona Vargiu, PolyForm Noncommercial License 1.0.0.
+Original IndetBench material, © 2026 Simona Vargiu, GNU Affero General Public License v3.0 or later (distributed under PolyForm Noncommercial 1.0.0 until 20 December 2026).

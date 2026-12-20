@@ -1,5 +1,5 @@
 # Copyright (c) 2026 Simona Vargiu. IndetBench.
-# Licensed under the PolyForm Noncommercial License 1.0.0. See LICENSE and NOTICE.
+# SPDX-License-Identifier: AGPL-3.0-or-later. See LICENSE and NOTICE.
 """Tests for the v2 generator (draft). The gold labels are re-derived here from the
 prompt text alone, by a parser and a brute-force solver written independently of
 indetbench.gen_v2, so a rendering error or a solver error makes the test fail."""

@@ -1,0 +1,38 @@
+{
+ "riproduzione_differenza_max": 0.0004,
+ "correlazione_media_dentro_le_forme": 0.287,
+ "p": 0.001,
+ "CI_bootstrap_famiglie": [
+  0.224,
+  0.349
+ ],
+ "correlazione_per_forma": {
+  "E": 0.606,
+  "Ec": 0.388,
+  "N": 0.179,
+  "Nc": 0.051,
+  "NotEvery": 0.327,
+  "NotOne": 0.0,
+  "ReqGP": 0.239,
+  "ReqPG": 0.577,
+  "Sn": 0.251,
+  "Sp": 0.256
+ },
+ "descrittivo_requisito": {
+  "risposte_del_modello_nella_coppia_requisito": {
+   "ReqGP": {
+    "NO": 3,
+    "UNKNOWN": 14,
+    "YES": 91
+   },
+   "ReqPG": {
+    "NO": 2,
+    "UNKNOWN": 13,
+    "YES": 93
+   }
+  },
+  "AUC_sonda_per_risposta_UNKNOWN_del_modello": 0.6835194983343131,
+  "AUC_sonda_per_risposta_logica": 0.5766460905349794
+ },
+ "minuti": 0.7
+}

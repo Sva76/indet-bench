@@ -1,0 +1,16 @@
+modello,confronto,media_token,famiglie_positive,p_esatto
+Llama-3.1-8B-Instruct,"C ignota − media(vera, falsa)",122.01041666666667,11,0.00146484375
+Llama-3.1-8B-Instruct,controllo: B vera − B falsa,7.1805555555555545,6,0.509765625
+Mistral-Nemo-Instruct-2407,"C ignota − media(vera, falsa)",8.916666666666666,8,0.03173828125
+Mistral-Nemo-Instruct-2407,controllo: B vera − B falsa,2.402777777777778,6,0.4638671875
+Qwen3-8B,"C ignota − media(vera, falsa)",30.041666666666668,11,0.0009765625
+Qwen3-8B,controllo: B vera − B falsa,-1.6666666666666667,7,0.42822265625
+Llama-3.1-8B-Instruct,C ignota − C vera,181.6,11,0.001
+Llama-3.1-8B-Instruct,C ignota − C falsa,62.4,7,0.082
+Llama-3.1-8B-Instruct,C falsa − C vera,119.2,8,0.0078
+Mistral-Nemo-Instruct-2407,C ignota − C vera,12.0,11,0.002
+Mistral-Nemo-Instruct-2407,C ignota − C falsa,5.9,7,0.2725
+Mistral-Nemo-Instruct-2407,C falsa − C vera,6.1,8,0.1191
+Qwen3-8B,C ignota − C vera,30.4,11,0.001
+Qwen3-8B,C ignota − C falsa,29.7,11,0.0015
+Qwen3-8B,C falsa − C vera,0.7,5,0.8154

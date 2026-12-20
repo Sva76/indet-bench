@@ -1,0 +1,75 @@
+{
+ "modello": "Qwen3-8B",
+ "revisione": "b968826d9c46dd6066d109eabc6255188de91218",
+ "strati": {
+  "dispari": 23,
+  "pari": 28
+ },
+ "controllo_spinta": {
+  "spinta_arrivata_errore_relativo": 0.0333
+ },
+ "riproduzione_v15": {
+  "differenza_max": 0.3007,
+  "differenza_mediana": 0.0
+ },
+ "senza_spinta": {
+  "quota_UNKNOWN_YES_NO": 0.031,
+  "quota_UNKNOWN_ignoti": 0.021,
+  "massa_media": 0.815
+ },
+ "H6a": {
+  "media_variazione": 3.036,
+  "CI": [
+   2.806,
+   3.26
+  ],
+  "p": 0.0167,
+  "casuali_max": 0.376,
+  "casuali_mediana": 0.004,
+  "passa": true
+ },
+ "H6b": {
+  "media_variazione": -3.327,
+  "CI": [
+   -3.546,
+   -3.083
+  ],
+  "p": 0.0167,
+  "casuali_min": -0.408,
+  "casuali_mediana": -0.016,
+  "passa": true
+ },
+ "H6c": {
+  "differenza_con_yes_no_piu": 6.194,
+  "CI_piu": [
+   5.576,
+   6.806
+  ],
+  "differenza_con_yes_no_meno": -0.293,
+  "CI_meno": [
+   -0.398,
+   -0.161
+  ],
+  "passa": false
+ },
+ "spinta_su_tutti_i_token": {
+  "-4.0": {
+   "YES_NO": -6.48,
+   "ignoti": -7.755
+  },
+  "-2.0": {
+   "YES_NO": -3.655,
+   "ignoti": -4.224
+  },
+  "2.0": {
+   "YES_NO": 3.963,
+   "ignoti": 4.375
+  },
+  "4.0": {
+   "YES_NO": 7.899,
+   "ignoti": 8.144
+  }
+ },
+ "forze_distruttive": [],
+ "conclusione": "CAUSALE in entrambi i versi (ma non specifico rispetto alla direzione YES-NO)"
+}

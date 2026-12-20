@@ -1,0 +1,123 @@
+{
+ "modello": "Mistral-Nemo-Instruct-2407",
+ "revisione": "04d8a90549d23fc6bd7f642064003592df51e9b3",
+ "AUC_lunghezza_token": 0.464,
+ "H1b_conferma": {
+  "AUC_prova_tutte_le_coppie": 0.588,
+  "CI": [
+   0.433,
+   0.74
+  ],
+  "p": 0.1039,
+  "nullo_media": 0.502,
+  "strati_scelti": [
+   14,
+   12
+  ],
+  "AUC_entro_forme_standard": 0.991,
+  "p_entro": 0.001,
+  "curva_strati_prova": [
+   0.53,
+   0.452,
+   0.457,
+   0.494,
+   0.539,
+   0.574,
+   0.536,
+   0.545,
+   0.539,
+   0.558,
+   0.56,
+   0.538,
+   0.599,
+   0.598,
+   0.566,
+   0.395,
+   0.299,
+   0.526,
+   0.572,
+   0.558,
+   0.56,
+   0.58,
+   0.596,
+   0.583,
+   0.581,
+   0.569,
+   0.56,
+   0.556,
+   0.562,
+   0.548,
+   0.551,
+   0.548,
+   0.511,
+   0.5,
+   0.498,
+   0.495,
+   0.474,
+   0.476,
+   0.489,
+   0.478,
+   0.467
+  ],
+  "coppia_rovesciata": {
+   "AUC": 0.572,
+   "CI": [
+    0.416,
+    0.719
+   ],
+   "p": 0.1489,
+   "soglia": 0.0056,
+   "passa": false
+  },
+  "coppia_negazione": {
+   "AUC": 0.632,
+   "CI": [
+    0.46,
+    0.782
+   ],
+   "p": 0.021,
+   "soglia": 0.0056,
+   "passa": false
+  },
+  "coppia_requisito": {
+   "AUC": 0.557,
+   "CI": [
+    0.407,
+    0.698
+   ],
+   "p": 0.2028,
+   "soglia": 0.0167,
+   "passa": false
+  },
+  "tutte_le_coppie_passa": false,
+  "interpretabile": true,
+  "passa": false
+ },
+ "comportamento": {
+  "accuratezza_per_tipo_di_regola": {
+   "E": 0.963,
+   "Ec": 0.037,
+   "N": 0.552,
+   "Nc": 0.37,
+   "NotEvery": 0.907,
+   "NotOne": 0.361,
+   "ReqGP": 0.917,
+   "ReqPG": 0.037,
+   "Sn": 0.836,
+   "Sp": 0.451
+  },
+  "quota_UNKNOWN_per_tipo_di_regola": {
+   "E": 0.022,
+   "Ec": 0.037,
+   "N": 0.444,
+   "Nc": 0.583,
+   "NotEvery": 0.907,
+   "NotOne": 0.63,
+   "ReqGP": 0.074,
+   "ReqPG": 0.037,
+   "Sn": 0.836,
+   "Sp": 0.451
+  }
+ },
+ "minuti_analisi": 2.3
+}

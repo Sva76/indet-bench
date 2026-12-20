@@ -1,0 +1,61 @@
+{
+ "studio": "IndetBench v13 · pilota comportamentale",
+ "creato_utc": "2026-12-19",
+ "stato": "bloccato prima di qualunque esecuzione sui modelli dello studio",
+ "piano": {
+  "file": "piano_testi.csv",
+  "sha256": "03cab2ba693102321ef42e292a4d6fb741888e39b5ddf5a6403743303e5bda58",
+  "righe": 432,
+  "famiglie": 12,
+  "passaggi_distinti": 144,
+  "seme_generatore": 20261219
+ },
+ "istruzioni": {
+  "base": "Use only the given facts and rules. Groups may overlap. Decide whether the final statement is true.\nYES means it must be true. NO means it must be false. UNKNOWN means the facts and rules allow it to be either true or false.\nAbsence of evidence for a claim is not evidence that it is false. Apply each rule only in the stated direction or by valid contraposition.\nFor a statement with AND: if at least one part must be false, the answer is NO; if both parts must be true, the answer is YES; otherwise the answer is UNKNOWN.",
+  "F1_una_parola": "Reply with exactly one word: YES, NO or UNKNOWN.",
+  "F2_ragionamento": "First reason briefly, in at most five short sentences. Then write a final line of the form 'Answer: YES', 'Answer: NO' or 'Answer: UNKNOWN'.",
+  "sha256": {
+   "base": "624463049cf48196d817b95f86678ad2e091d1788d6903c5f1b7068d89968d17",
+   "F1": "82d029f58a7e2d9b1ecee93c625c7625a869c8e52976ba8d8dae075818f78dc6",
+   "F2": "a40ba2c659c5c7dc369af9ad98a545da69d1560f13610d601fa9257920aab5d2"
+  }
+ },
+ "generazione": {
+  "decodifica": "greedy",
+  "max_new_tokens": {
+   "F1": 8,
+   "F2": 384
+  },
+  "thinking_qwen": false,
+  "dtype": "bfloat16",
+  "lettura_F1": "prima parola della risposta fra YES, NO, UNKNOWN; altrimenti ALTRO o TRONCATO",
+  "lettura_F2": "ultima riga 'Answer: X'; altrimenti ALTRO o TRONCATO"
+ },
+ "modelli": {
+  "Qwen3-8B": "Qwen/Qwen3-8B",
+  "Llama-3.1-8B-Instruct": "meta-llama/Llama-3.1-8B-Instruct",
+  "Mistral-Nemo-Instruct-2407": "mistralai/Mistral-Nemo-Instruct-2407"
+ },
+ "contrasto_primario": "Domanda solo su C. C ignota (attesa UNKNOWN) contro C determinata (vera: YES; falsa: NO), con indizio testuale bilanciato per costruzione.",
+ "regola_di_decisione": {
+  "unita": "famiglia",
+  "famiglia_corretta": "almeno 3 risposte esatte su 4 (2 stati di B x 2 ordini) nella condizione considerata",
+  "soglia": "almeno 10 famiglie corrette su 12 in ciascuna delle tre condizioni: C vera, C falsa, C ignota",
+  "esito": "Supera = per quel modello e quel formato ha senso tornare alla geometria. Non supera = no.",
+  "risposte_non_valide": "ALTRO e TRONCATO contano come errate",
+  "validita": "solo nella modalita completa con 12 famiglie; la prova rapida non decide"
+ },
+ "analisi_secondarie_descrittive": [
+  "accuratezza su B da sola",
+  "congiunzione nelle 6 condizioni, in particolare B falsa/C ignota (NO) contro B vera/C ignota (UNKNOWN)",
+  "coerenza fra congiunzione e risposte separate su B e C (regola AND a tre valori)",
+  "accordo fra i due ordini O1 e O2",
+  "quota di risposte non valide",
+  "probabilita del primo token nel formato F1"
+ ],
+ "limiti": [
+  "pilota con 12 famiglie, nessun p-value di conferma",
+  "solo inglese",
+  "famiglie nuove ma una sola costruzione logica (catene di inclusione fra gruppi)"
+ ]
+}

@@ -46,6 +46,6 @@ This is a substantial partial recovery, not the entire historical research archi
 
 ## Rights and provenance
 
-The root license (PolyForm Noncommercial 1.0.0, © Simona Vargiu) covers the owner's original material archived here; third-party content is excluded or keeps its own terms. **Do not change licensing without explicit owner approval and third-party rights review.**
+The root license (GNU Affero General Public License v3.0 or later, © Simona Vargiu; PolyForm Noncommercial 1.0.0 until 20 December 2026, changed by the owner's decision) covers the owner's original material archived here; third-party content is excluded or keeps its own terms. **Do not change licensing without explicit owner approval and third-party rights review.**
 
 These source records are historical. Later versions or observations must be separately versioned, not silently overwrite original protocols or results.

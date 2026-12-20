@@ -1,0 +1,7 @@
+modello,ipotesi,contrasto,insieme,storie,storie_previste,unita,previste,copertura,gradi,ic95_inf,ic95_sup,ic_corr_inf,ic_corr_sup,esito
+Qwen/Qwen3-8B,H1,B o C meno controllo,NO_identico,0,50,0,200,0.0,,,,,,descrittivo
+Qwen/Qwen3-8B,H1,B o C meno controllo,tutti,50,50,200,200,1.0,1.5208825281009246,1.337162919398052,1.7059679200903886,1.2658800289261238,1.7933955237662154,descrittivo
+Qwen/Qwen3-8B,H2,C ignota meno controllo,NO_identico,2,50,2,200,0.01,0.7712379937819924,0.3398350833289323,1.2026409042350525,0.3398350833289323,1.2026409042350525,descrittivo
+Qwen/Qwen3-8B,H2,C ignota meno controllo,tutti,50,50,200,200,1.0,0.6564888231499205,0.4751150380228434,0.8452152987050778,0.4040173268473187,0.9281358267653996,descrittivo
+Qwen/Qwen3-8B,H3,"Rotazione di ΔC, problemi meno controllo",NO_identico,0,13,0,91,0.0,,,,,,descrittivo
+Qwen/Qwen3-8B,H3,"Rotazione di ΔC, problemi meno controllo",tutti,13,13,91,91,1.0,1.2630744744825,-0.4668186531763047,2.9384084445783274,-1.1970289886129113,3.579939050595007,descrittivo

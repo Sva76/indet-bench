@@ -104,6 +104,10 @@ Entries added for the design of the v2 generator ([V2_GENERATOR_SPEC.md](V2_GENE
 | `gururangan2018artifacts` | ACL Anthology N18-2017 | added. Hypothesis-only baselines |
 | `xiong2024confidence` | arXiv 2306.13063; ICLR 2024 poster page | added. Black-box confidence elicitation (verbalised, consistency-based) |
 
+## Verification log, geometry track (20 December 2026)
+
+The 15 entries added for the geometry track (`lavi2026unanswerability` to `rimsky2024caa` in the `.bib` file) were checked field by field: published papers against Crossref (title, authors, venue, pages, DOI; none retracted), preprints against the arXiv API (title, authors, date, comments on acceptance). Where the arXiv comment states acceptance at a venue and no publisher DOI was found, the entry keeps the arXiv DOI and records the venue in `note`. The status report marks every source that was consulted only through an abstract or summary with "(not read in full)".
+
 ## Still to do before a formal release
 
 - Replace `yan2026wrongprediction` with its ACL Anthology record once it is listed.

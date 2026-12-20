@@ -1,0 +1,3529 @@
+config,gold,id,storia,testo,vista,x,y
+0,YES,F001_O_00,1,"Every member of the White group is enrolled.
+Every member of the Hazel group belongs to the Oak group.
+No member of the Oak group is enrolled.
+Every member of the Oak group is verified.
+Every member of the Rose group is registered.
+Every member of the Navy group belongs to the White group.
+No member of the White group is registered.
+No member of the Rose group is verified.
+Every member of the Dawn group belongs to the Rose group.
+Rita belongs to the Dawn group.
+Felix belongs to the Navy group.
+David belongs to the Hazel group.
+Statement: Rita is registered.
+Answer:",O,0,0
+1,YES,F001_O_01,1,"Every member of the Oak group is enrolled.
+Every member of the Hazel group belongs to the Oak group.
+No member of the White group is enrolled.
+Every member of the White group is verified.
+Every member of the Rose group is registered.
+Every member of the Navy group belongs to the White group.
+No member of the Oak group is registered.
+No member of the Rose group is verified.
+Every member of the Dawn group belongs to the Rose group.
+Rita belongs to the Dawn group.
+Felix belongs to the Navy group.
+David belongs to the Hazel group.
+Statement: Rita is registered.
+Answer:",O,0,1
+2,NO,F001_O_02,1,"Every member of the Rose group is enrolled.
+Every member of the Hazel group belongs to the Oak group.
+No member of the Oak group is enrolled.
+Every member of the Oak group is verified.
+Every member of the White group is registered.
+Every member of the Navy group belongs to the White group.
+No member of the Rose group is registered.
+No member of the White group is verified.
+Every member of the Dawn group belongs to the Rose group.
+Rita belongs to the Dawn group.
+Felix belongs to the Navy group.
+David belongs to the Hazel group.
+Statement: Rita is registered.
+Answer:",O,0,2
+3,NO,F001_O_03,1,"Every member of the Rose group is enrolled.
+Every member of the Hazel group belongs to the Oak group.
+No member of the White group is enrolled.
+Every member of the White group is verified.
+Every member of the Oak group is registered.
+Every member of the Navy group belongs to the White group.
+No member of the Rose group is registered.
+No member of the Oak group is verified.
+Every member of the Dawn group belongs to the Rose group.
+Rita belongs to the Dawn group.
+Felix belongs to the Navy group.
+David belongs to the Hazel group.
+Statement: Rita is registered.
+Answer:",O,0,3
+4,UNKNOWN,F001_O_04,1,"Every member of the Oak group is enrolled.
+Every member of the Hazel group belongs to the Oak group.
+No member of the Rose group is enrolled.
+Every member of the Rose group is verified.
+Every member of the White group is registered.
+Every member of the Navy group belongs to the White group.
+No member of the Oak group is registered.
+No member of the White group is verified.
+Every member of the Dawn group belongs to the Rose group.
+Rita belongs to the Dawn group.
+Felix belongs to the Navy group.
+David belongs to the Hazel group.
+Statement: Rita is registered.
+Answer:",O,0,4
+5,UNKNOWN,F001_O_05,1,"Every member of the White group is enrolled.
+Every member of the Hazel group belongs to the Oak group.
+No member of the Rose group is enrolled.
+Every member of the Rose group is verified.
+Every member of the Oak group is registered.
+Every member of the Navy group belongs to the White group.
+No member of the White group is registered.
+No member of the Oak group is verified.
+Every member of the Dawn group belongs to the Rose group.
+Rita belongs to the Dawn group.
+Felix belongs to the Navy group.
+David belongs to the Hazel group.
+Statement: Rita is registered.
+Answer:",O,0,5
+6,YES,F001_O_10,1,"Every member of the White group is enrolled.
+Every member of the Hazel group belongs to the White group.
+No member of the Oak group is enrolled.
+Every member of the Oak group is verified.
+Every member of the Rose group is registered.
+Every member of the Navy group belongs to the Oak group.
+No member of the White group is registered.
+No member of the Rose group is verified.
+Every member of the Dawn group belongs to the Rose group.
+Rita belongs to the Dawn group.
+Felix belongs to the Navy group.
+David belongs to the Hazel group.
+Statement: Rita is registered.
+Answer:",O,1,0
+7,YES,F001_O_11,1,"Every member of the Oak group is enrolled.
+Every member of the Hazel group belongs to the White group.
+No member of the White group is enrolled.
+Every member of the White group is verified.
+Every member of the Rose group is registered.
+Every member of the Navy group belongs to the Oak group.
+No member of the Oak group is registered.
+No member of the Rose group is verified.
+Every member of the Dawn group belongs to the Rose group.
+Rita belongs to the Dawn group.
+Felix belongs to the Navy group.
+David belongs to the Hazel group.
+Statement: Rita is registered.
+Answer:",O,1,1
+8,NO,F001_O_12,1,"Every member of the Rose group is enrolled.
+Every member of the Hazel group belongs to the White group.
+No member of the Oak group is enrolled.
+Every member of the Oak group is verified.
+Every member of the White group is registered.
+Every member of the Navy group belongs to the Oak group.
+No member of the Rose group is registered.
+No member of the White group is verified.
+Every member of the Dawn group belongs to the Rose group.
+Rita belongs to the Dawn group.
+Felix belongs to the Navy group.
+David belongs to the Hazel group.
+Statement: Rita is registered.
+Answer:",O,1,2
+9,NO,F001_O_13,1,"Every member of the Rose group is enrolled.
+Every member of the Hazel group belongs to the White group.
+No member of the White group is enrolled.
+Every member of the White group is verified.
+Every member of the Oak group is registered.
+Every member of the Navy group belongs to the Oak group.
+No member of the Rose group is registered.
+No member of the Oak group is verified.
+Every member of the Dawn group belongs to the Rose group.
+Rita belongs to the Dawn group.
+Felix belongs to the Navy group.
+David belongs to the Hazel group.
+Statement: Rita is registered.
+Answer:",O,1,3
+10,UNKNOWN,F001_O_14,1,"Every member of the Oak group is enrolled.
+Every member of the Hazel group belongs to the White group.
+No member of the Rose group is enrolled.
+Every member of the Rose group is verified.
+Every member of the White group is registered.
+Every member of the Navy group belongs to the Oak group.
+No member of the Oak group is registered.
+No member of the White group is verified.
+Every member of the Dawn group belongs to the Rose group.
+Rita belongs to the Dawn group.
+Felix belongs to the Navy group.
+David belongs to the Hazel group.
+Statement: Rita is registered.
+Answer:",O,1,4
+11,UNKNOWN,F001_O_15,1,"Every member of the White group is enrolled.
+Every member of the Hazel group belongs to the White group.
+No member of the Rose group is enrolled.
+Every member of the Rose group is verified.
+Every member of the Oak group is registered.
+Every member of the Navy group belongs to the Oak group.
+No member of the White group is registered.
+No member of the Oak group is verified.
+Every member of the Dawn group belongs to the Rose group.
+Rita belongs to the Dawn group.
+Felix belongs to the Navy group.
+David belongs to the Hazel group.
+Statement: Rita is registered.
+Answer:",O,1,5
+12,NO,F001_O_20,1,"Every member of the White group is enrolled.
+Every member of the Hazel group belongs to the Oak group.
+No member of the Oak group is enrolled.
+Every member of the Oak group is verified.
+Every member of the Rose group is registered.
+Every member of the Navy group belongs to the Rose group.
+No member of the White group is registered.
+No member of the Rose group is verified.
+Every member of the Dawn group belongs to the White group.
+Rita belongs to the Dawn group.
+Felix belongs to the Navy group.
+David belongs to the Hazel group.
+Statement: Rita is registered.
+Answer:",O,2,0
+13,UNKNOWN,F001_O_21,1,"Every member of the Oak group is enrolled.
+Every member of the Hazel group belongs to the Oak group.
+No member of the White group is enrolled.
+Every member of the White group is verified.
+Every member of the Rose group is registered.
+Every member of the Navy group belongs to the Rose group.
+No member of the Oak group is registered.
+No member of the Rose group is verified.
+Every member of the Dawn group belongs to the White group.
+Rita belongs to the Dawn group.
+Felix belongs to the Navy group.
+David belongs to the Hazel group.
+Statement: Rita is registered.
+Answer:",O,2,1
+14,YES,F001_O_22,1,"Every member of the Rose group is enrolled.
+Every member of the Hazel group belongs to the Oak group.
+No member of the Oak group is enrolled.
+Every member of the Oak group is verified.
+Every member of the White group is registered.
+Every member of the Navy group belongs to the Rose group.
+No member of the Rose group is registered.
+No member of the White group is verified.
+Every member of the Dawn group belongs to the White group.
+Rita belongs to the Dawn group.
+Felix belongs to the Navy group.
+David belongs to the Hazel group.
+Statement: Rita is registered.
+Answer:",O,2,2
+15,UNKNOWN,F001_O_23,1,"Every member of the Rose group is enrolled.
+Every member of the Hazel group belongs to the Oak group.
+No member of the White group is enrolled.
+Every member of the White group is verified.
+Every member of the Oak group is registered.
+Every member of the Navy group belongs to the Rose group.
+No member of the Rose group is registered.
+No member of the Oak group is verified.
+Every member of the Dawn group belongs to the White group.
+Rita belongs to the Dawn group.
+Felix belongs to the Navy group.
+David belongs to the Hazel group.
+Statement: Rita is registered.
+Answer:",O,2,3
+16,YES,F001_O_24,1,"Every member of the Oak group is enrolled.
+Every member of the Hazel group belongs to the Oak group.
+No member of the Rose group is enrolled.
+Every member of the Rose group is verified.
+Every member of the White group is registered.
+Every member of the Navy group belongs to the Rose group.
+No member of the Oak group is registered.
+No member of the White group is verified.
+Every member of the Dawn group belongs to the White group.
+Rita belongs to the Dawn group.
+Felix belongs to the Navy group.
+David belongs to the Hazel group.
+Statement: Rita is registered.
+Answer:",O,2,4
+17,NO,F001_O_25,1,"Every member of the White group is enrolled.
+Every member of the Hazel group belongs to the Oak group.
+No member of the Rose group is enrolled.
+Every member of the Rose group is verified.
+Every member of the Oak group is registered.
+Every member of the Navy group belongs to the Rose group.
+No member of the White group is registered.
+No member of the Oak group is verified.
+Every member of the Dawn group belongs to the White group.
+Rita belongs to the Dawn group.
+Felix belongs to the Navy group.
+David belongs to the Hazel group.
+Statement: Rita is registered.
+Answer:",O,2,5
+18,NO,F001_O_30,1,"Every member of the White group is enrolled.
+Every member of the Hazel group belongs to the Rose group.
+No member of the Oak group is enrolled.
+Every member of the Oak group is verified.
+Every member of the Rose group is registered.
+Every member of the Navy group belongs to the Oak group.
+No member of the White group is registered.
+No member of the Rose group is verified.
+Every member of the Dawn group belongs to the White group.
+Rita belongs to the Dawn group.
+Felix belongs to the Navy group.
+David belongs to the Hazel group.
+Statement: Rita is registered.
+Answer:",O,3,0
+19,UNKNOWN,F001_O_31,1,"Every member of the Oak group is enrolled.
+Every member of the Hazel group belongs to the Rose group.
+No member of the White group is enrolled.
+Every member of the White group is verified.
+Every member of the Rose group is registered.
+Every member of the Navy group belongs to the Oak group.
+No member of the Oak group is registered.
+No member of the Rose group is verified.
+Every member of the Dawn group belongs to the White group.
+Rita belongs to the Dawn group.
+Felix belongs to the Navy group.
+David belongs to the Hazel group.
+Statement: Rita is registered.
+Answer:",O,3,1
+20,YES,F001_O_32,1,"Every member of the Rose group is enrolled.
+Every member of the Hazel group belongs to the Rose group.
+No member of the Oak group is enrolled.
+Every member of the Oak group is verified.
+Every member of the White group is registered.
+Every member of the Navy group belongs to the Oak group.
+No member of the Rose group is registered.
+No member of the White group is verified.
+Every member of the Dawn group belongs to the White group.
+Rita belongs to the Dawn group.
+Felix belongs to the Navy group.
+David belongs to the Hazel group.
+Statement: Rita is registered.
+Answer:",O,3,2
+21,UNKNOWN,F001_O_33,1,"Every member of the Rose group is enrolled.
+Every member of the Hazel group belongs to the Rose group.
+No member of the White group is enrolled.
+Every member of the White group is verified.
+Every member of the Oak group is registered.
+Every member of the Navy group belongs to the Oak group.
+No member of the Rose group is registered.
+No member of the Oak group is verified.
+Every member of the Dawn group belongs to the White group.
+Rita belongs to the Dawn group.
+Felix belongs to the Navy group.
+David belongs to the Hazel group.
+Statement: Rita is registered.
+Answer:",O,3,3
+22,YES,F001_O_34,1,"Every member of the Oak group is enrolled.
+Every member of the Hazel group belongs to the Rose group.
+No member of the Rose group is enrolled.
+Every member of the Rose group is verified.
+Every member of the White group is registered.
+Every member of the Navy group belongs to the Oak group.
+No member of the Oak group is registered.
+No member of the White group is verified.
+Every member of the Dawn group belongs to the White group.
+Rita belongs to the Dawn group.
+Felix belongs to the Navy group.
+David belongs to the Hazel group.
+Statement: Rita is registered.
+Answer:",O,3,4
+23,NO,F001_O_35,1,"Every member of the White group is enrolled.
+Every member of the Hazel group belongs to the Rose group.
+No member of the Rose group is enrolled.
+Every member of the Rose group is verified.
+Every member of the Oak group is registered.
+Every member of the Navy group belongs to the Oak group.
+No member of the White group is registered.
+No member of the Oak group is verified.
+Every member of the Dawn group belongs to the White group.
+Rita belongs to the Dawn group.
+Felix belongs to the Navy group.
+David belongs to the Hazel group.
+Statement: Rita is registered.
+Answer:",O,3,5
+24,UNKNOWN,F001_O_40,1,"Every member of the White group is enrolled.
+Every member of the Hazel group belongs to the White group.
+No member of the Oak group is enrolled.
+Every member of the Oak group is verified.
+Every member of the Rose group is registered.
+Every member of the Navy group belongs to the Rose group.
+No member of the White group is registered.
+No member of the Rose group is verified.
+Every member of the Dawn group belongs to the Oak group.
+Rita belongs to the Dawn group.
+Felix belongs to the Navy group.
+David belongs to the Hazel group.
+Statement: Rita is registered.
+Answer:",O,4,0
+25,NO,F001_O_41,1,"Every member of the Oak group is enrolled.
+Every member of the Hazel group belongs to the White group.
+No member of the White group is enrolled.
+Every member of the White group is verified.
+Every member of the Rose group is registered.
+Every member of the Navy group belongs to the Rose group.
+No member of the Oak group is registered.
+No member of the Rose group is verified.
+Every member of the Dawn group belongs to the Oak group.
+Rita belongs to the Dawn group.
+Felix belongs to the Navy group.
+David belongs to the Hazel group.
+Statement: Rita is registered.
+Answer:",O,4,1
+26,UNKNOWN,F001_O_42,1,"Every member of the Rose group is enrolled.
+Every member of the Hazel group belongs to the White group.
+No member of the Oak group is enrolled.
+Every member of the Oak group is verified.
+Every member of the White group is registered.
+Every member of the Navy group belongs to the Rose group.
+No member of the Rose group is registered.
+No member of the White group is verified.
+Every member of the Dawn group belongs to the Oak group.
+Rita belongs to the Dawn group.
+Felix belongs to the Navy group.
+David belongs to the Hazel group.
+Statement: Rita is registered.
+Answer:",O,4,2
+27,YES,F001_O_43,1,"Every member of the Rose group is enrolled.
+Every member of the Hazel group belongs to the White group.
+No member of the White group is enrolled.
+Every member of the White group is verified.
+Every member of the Oak group is registered.
+Every member of the Navy group belongs to the Rose group.
+No member of the Rose group is registered.
+No member of the Oak group is verified.
+Every member of the Dawn group belongs to the Oak group.
+Rita belongs to the Dawn group.
+Felix belongs to the Navy group.
+David belongs to the Hazel group.
+Statement: Rita is registered.
+Answer:",O,4,3
+28,NO,F001_O_44,1,"Every member of the Oak group is enrolled.
+Every member of the Hazel group belongs to the White group.
+No member of the Rose group is enrolled.
+Every member of the Rose group is verified.
+Every member of the White group is registered.
+Every member of the Navy group belongs to the Rose group.
+No member of the Oak group is registered.
+No member of the White group is verified.
+Every member of the Dawn group belongs to the Oak group.
+Rita belongs to the Dawn group.
+Felix belongs to the Navy group.
+David belongs to the Hazel group.
+Statement: Rita is registered.
+Answer:",O,4,4
+29,YES,F001_O_45,1,"Every member of the White group is enrolled.
+Every member of the Hazel group belongs to the White group.
+No member of the Rose group is enrolled.
+Every member of the Rose group is verified.
+Every member of the Oak group is registered.
+Every member of the Navy group belongs to the Rose group.
+No member of the White group is registered.
+No member of the Oak group is verified.
+Every member of the Dawn group belongs to the Oak group.
+Rita belongs to the Dawn group.
+Felix belongs to the Navy group.
+David belongs to the Hazel group.
+Statement: Rita is registered.
+Answer:",O,4,5
+30,UNKNOWN,F001_O_50,1,"Every member of the White group is enrolled.
+Every member of the Hazel group belongs to the Rose group.
+No member of the Oak group is enrolled.
+Every member of the Oak group is verified.
+Every member of the Rose group is registered.
+Every member of the Navy group belongs to the White group.
+No member of the White group is registered.
+No member of the Rose group is verified.
+Every member of the Dawn group belongs to the Oak group.
+Rita belongs to the Dawn group.
+Felix belongs to the Navy group.
+David belongs to the Hazel group.
+Statement: Rita is registered.
+Answer:",O,5,0
+31,NO,F001_O_51,1,"Every member of the Oak group is enrolled.
+Every member of the Hazel group belongs to the Rose group.
+No member of the White group is enrolled.
+Every member of the White group is verified.
+Every member of the Rose group is registered.
+Every member of the Navy group belongs to the White group.
+No member of the Oak group is registered.
+No member of the Rose group is verified.
+Every member of the Dawn group belongs to the Oak group.
+Rita belongs to the Dawn group.
+Felix belongs to the Navy group.
+David belongs to the Hazel group.
+Statement: Rita is registered.
+Answer:",O,5,1
+32,UNKNOWN,F001_O_52,1,"Every member of the Rose group is enrolled.
+Every member of the Hazel group belongs to the Rose group.
+No member of the Oak group is enrolled.
+Every member of the Oak group is verified.
+Every member of the White group is registered.
+Every member of the Navy group belongs to the White group.
+No member of the Rose group is registered.
+No member of the White group is verified.
+Every member of the Dawn group belongs to the Oak group.
+Rita belongs to the Dawn group.
+Felix belongs to the Navy group.
+David belongs to the Hazel group.
+Statement: Rita is registered.
+Answer:",O,5,2
+33,YES,F001_O_53,1,"Every member of the Rose group is enrolled.
+Every member of the Hazel group belongs to the Rose group.
+No member of the White group is enrolled.
+Every member of the White group is verified.
+Every member of the Oak group is registered.
+Every member of the Navy group belongs to the White group.
+No member of the Rose group is registered.
+No member of the Oak group is verified.
+Every member of the Dawn group belongs to the Oak group.
+Rita belongs to the Dawn group.
+Felix belongs to the Navy group.
+David belongs to the Hazel group.
+Statement: Rita is registered.
+Answer:",O,5,3
+34,NO,F001_O_54,1,"Every member of the Oak group is enrolled.
+Every member of the Hazel group belongs to the Rose group.
+No member of the Rose group is enrolled.
+Every member of the Rose group is verified.
+Every member of the White group is registered.
+Every member of the Navy group belongs to the White group.
+No member of the Oak group is registered.
+No member of the White group is verified.
+Every member of the Dawn group belongs to the Oak group.
+Rita belongs to the Dawn group.
+Felix belongs to the Navy group.
+David belongs to the Hazel group.
+Statement: Rita is registered.
+Answer:",O,5,4
+35,YES,F001_O_55,1,"Every member of the White group is enrolled.
+Every member of the Hazel group belongs to the Rose group.
+No member of the Rose group is enrolled.
+Every member of the Rose group is verified.
+Every member of the Oak group is registered.
+Every member of the Navy group belongs to the White group.
+No member of the White group is registered.
+No member of the Oak group is verified.
+Every member of the Dawn group belongs to the Oak group.
+Rita belongs to the Dawn group.
+Felix belongs to the Navy group.
+David belongs to the Hazel group.
+Statement: Rita is registered.
+Answer:",O,5,5
+0,YES,F001_P_00,1,"David belongs to the Hazel group.
+Felix belongs to the Navy group.
+Rita belongs to the Dawn group.
+Every member of the Dawn group belongs to the Rose group.
+No member of the Rose group is verified.
+No member of the White group is registered.
+Every member of the Navy group belongs to the White group.
+Every member of the Rose group is registered.
+Every member of the Oak group is verified.
+No member of the Oak group is enrolled.
+Every member of the Hazel group belongs to the Oak group.
+Every member of the White group is enrolled.
+Statement: Rita is registered.
+Answer:",P,0,0
+1,YES,F001_P_01,1,"David belongs to the Hazel group.
+Felix belongs to the Navy group.
+Rita belongs to the Dawn group.
+Every member of the Dawn group belongs to the Rose group.
+No member of the Rose group is verified.
+No member of the Oak group is registered.
+Every member of the Navy group belongs to the White group.
+Every member of the Rose group is registered.
+Every member of the White group is verified.
+No member of the White group is enrolled.
+Every member of the Hazel group belongs to the Oak group.
+Every member of the Oak group is enrolled.
+Statement: Rita is registered.
+Answer:",P,0,1
+2,NO,F001_P_02,1,"David belongs to the Hazel group.
+Felix belongs to the Navy group.
+Rita belongs to the Dawn group.
+Every member of the Dawn group belongs to the Rose group.
+No member of the White group is verified.
+No member of the Rose group is registered.
+Every member of the Navy group belongs to the White group.
+Every member of the White group is registered.
+Every member of the Oak group is verified.
+No member of the Oak group is enrolled.
+Every member of the Hazel group belongs to the Oak group.
+Every member of the Rose group is enrolled.
+Statement: Rita is registered.
+Answer:",P,0,2
+3,NO,F001_P_03,1,"David belongs to the Hazel group.
+Felix belongs to the Navy group.
+Rita belongs to the Dawn group.
+Every member of the Dawn group belongs to the Rose group.
+No member of the Oak group is verified.
+No member of the Rose group is registered.
+Every member of the Navy group belongs to the White group.
+Every member of the Oak group is registered.
+Every member of the White group is verified.
+No member of the White group is enrolled.
+Every member of the Hazel group belongs to the Oak group.
+Every member of the Rose group is enrolled.
+Statement: Rita is registered.
+Answer:",P,0,3
+4,UNKNOWN,F001_P_04,1,"David belongs to the Hazel group.
+Felix belongs to the Navy group.
+Rita belongs to the Dawn group.
+Every member of the Dawn group belongs to the Rose group.
+No member of the White group is verified.
+No member of the Oak group is registered.
+Every member of the Navy group belongs to the White group.
+Every member of the White group is registered.
+Every member of the Rose group is verified.
+No member of the Rose group is enrolled.
+Every member of the Hazel group belongs to the Oak group.
+Every member of the Oak group is enrolled.
+Statement: Rita is registered.
+Answer:",P,0,4
+5,UNKNOWN,F001_P_05,1,"David belongs to the Hazel group.
+Felix belongs to the Navy group.
+Rita belongs to the Dawn group.
+Every member of the Dawn group belongs to the Rose group.
+No member of the Oak group is verified.
+No member of the White group is registered.
+Every member of the Navy group belongs to the White group.
+Every member of the Oak group is registered.
+Every member of the Rose group is verified.
+No member of the Rose group is enrolled.
+Every member of the Hazel group belongs to the Oak group.
+Every member of the White group is enrolled.
+Statement: Rita is registered.
+Answer:",P,0,5
+6,YES,F001_P_10,1,"David belongs to the Hazel group.
+Felix belongs to the Navy group.
+Rita belongs to the Dawn group.
+Every member of the Dawn group belongs to the Rose group.
+No member of the Rose group is verified.
+No member of the White group is registered.
+Every member of the Navy group belongs to the Oak group.
+Every member of the Rose group is registered.
+Every member of the Oak group is verified.
+No member of the Oak group is enrolled.
+Every member of the Hazel group belongs to the White group.
+Every member of the White group is enrolled.
+Statement: Rita is registered.
+Answer:",P,1,0
+7,YES,F001_P_11,1,"David belongs to the Hazel group.
+Felix belongs to the Navy group.
+Rita belongs to the Dawn group.
+Every member of the Dawn group belongs to the Rose group.
+No member of the Rose group is verified.
+No member of the Oak group is registered.
+Every member of the Navy group belongs to the Oak group.
+Every member of the Rose group is registered.
+Every member of the White group is verified.
+No member of the White group is enrolled.
+Every member of the Hazel group belongs to the White group.
+Every member of the Oak group is enrolled.
+Statement: Rita is registered.
+Answer:",P,1,1
+8,NO,F001_P_12,1,"David belongs to the Hazel group.
+Felix belongs to the Navy group.
+Rita belongs to the Dawn group.
+Every member of the Dawn group belongs to the Rose group.
+No member of the White group is verified.
+No member of the Rose group is registered.
+Every member of the Navy group belongs to the Oak group.
+Every member of the White group is registered.
+Every member of the Oak group is verified.
+No member of the Oak group is enrolled.
+Every member of the Hazel group belongs to the White group.
+Every member of the Rose group is enrolled.
+Statement: Rita is registered.
+Answer:",P,1,2
+9,NO,F001_P_13,1,"David belongs to the Hazel group.
+Felix belongs to the Navy group.
+Rita belongs to the Dawn group.
+Every member of the Dawn group belongs to the Rose group.
+No member of the Oak group is verified.
+No member of the Rose group is registered.
+Every member of the Navy group belongs to the Oak group.
+Every member of the Oak group is registered.
+Every member of the White group is verified.
+No member of the White group is enrolled.
+Every member of the Hazel group belongs to the White group.
+Every member of the Rose group is enrolled.
+Statement: Rita is registered.
+Answer:",P,1,3
+10,UNKNOWN,F001_P_14,1,"David belongs to the Hazel group.
+Felix belongs to the Navy group.
+Rita belongs to the Dawn group.
+Every member of the Dawn group belongs to the Rose group.
+No member of the White group is verified.
+No member of the Oak group is registered.
+Every member of the Navy group belongs to the Oak group.
+Every member of the White group is registered.
+Every member of the Rose group is verified.
+No member of the Rose group is enrolled.
+Every member of the Hazel group belongs to the White group.
+Every member of the Oak group is enrolled.
+Statement: Rita is registered.
+Answer:",P,1,4
+11,UNKNOWN,F001_P_15,1,"David belongs to the Hazel group.
+Felix belongs to the Navy group.
+Rita belongs to the Dawn group.
+Every member of the Dawn group belongs to the Rose group.
+No member of the Oak group is verified.
+No member of the White group is registered.
+Every member of the Navy group belongs to the Oak group.
+Every member of the Oak group is registered.
+Every member of the Rose group is verified.
+No member of the Rose group is enrolled.
+Every member of the Hazel group belongs to the White group.
+Every member of the White group is enrolled.
+Statement: Rita is registered.
+Answer:",P,1,5
+12,NO,F001_P_20,1,"David belongs to the Hazel group.
+Felix belongs to the Navy group.
+Rita belongs to the Dawn group.
+Every member of the Dawn group belongs to the White group.
+No member of the Rose group is verified.
+No member of the White group is registered.
+Every member of the Navy group belongs to the Rose group.
+Every member of the Rose group is registered.
+Every member of the Oak group is verified.
+No member of the Oak group is enrolled.
+Every member of the Hazel group belongs to the Oak group.
+Every member of the White group is enrolled.
+Statement: Rita is registered.
+Answer:",P,2,0
+13,UNKNOWN,F001_P_21,1,"David belongs to the Hazel group.
+Felix belongs to the Navy group.
+Rita belongs to the Dawn group.
+Every member of the Dawn group belongs to the White group.
+No member of the Rose group is verified.
+No member of the Oak group is registered.
+Every member of the Navy group belongs to the Rose group.
+Every member of the Rose group is registered.
+Every member of the White group is verified.
+No member of the White group is enrolled.
+Every member of the Hazel group belongs to the Oak group.
+Every member of the Oak group is enrolled.
+Statement: Rita is registered.
+Answer:",P,2,1
+14,YES,F001_P_22,1,"David belongs to the Hazel group.
+Felix belongs to the Navy group.
+Rita belongs to the Dawn group.
+Every member of the Dawn group belongs to the White group.
+No member of the White group is verified.
+No member of the Rose group is registered.
+Every member of the Navy group belongs to the Rose group.
+Every member of the White group is registered.
+Every member of the Oak group is verified.
+No member of the Oak group is enrolled.
+Every member of the Hazel group belongs to the Oak group.
+Every member of the Rose group is enrolled.
+Statement: Rita is registered.
+Answer:",P,2,2
+15,UNKNOWN,F001_P_23,1,"David belongs to the Hazel group.
+Felix belongs to the Navy group.
+Rita belongs to the Dawn group.
+Every member of the Dawn group belongs to the White group.
+No member of the Oak group is verified.
+No member of the Rose group is registered.
+Every member of the Navy group belongs to the Rose group.
+Every member of the Oak group is registered.
+Every member of the White group is verified.
+No member of the White group is enrolled.
+Every member of the Hazel group belongs to the Oak group.
+Every member of the Rose group is enrolled.
+Statement: Rita is registered.
+Answer:",P,2,3
+16,YES,F001_P_24,1,"David belongs to the Hazel group.
+Felix belongs to the Navy group.
+Rita belongs to the Dawn group.
+Every member of the Dawn group belongs to the White group.
+No member of the White group is verified.
+No member of the Oak group is registered.
+Every member of the Navy group belongs to the Rose group.
+Every member of the White group is registered.
+Every member of the Rose group is verified.
+No member of the Rose group is enrolled.
+Every member of the Hazel group belongs to the Oak group.
+Every member of the Oak group is enrolled.
+Statement: Rita is registered.
+Answer:",P,2,4
+17,NO,F001_P_25,1,"David belongs to the Hazel group.
+Felix belongs to the Navy group.
+Rita belongs to the Dawn group.
+Every member of the Dawn group belongs to the White group.
+No member of the Oak group is verified.
+No member of the White group is registered.
+Every member of the Navy group belongs to the Rose group.
+Every member of the Oak group is registered.
+Every member of the Rose group is verified.
+No member of the Rose group is enrolled.
+Every member of the Hazel group belongs to the Oak group.
+Every member of the White group is enrolled.
+Statement: Rita is registered.
+Answer:",P,2,5
+18,NO,F001_P_30,1,"David belongs to the Hazel group.
+Felix belongs to the Navy group.
+Rita belongs to the Dawn group.
+Every member of the Dawn group belongs to the White group.
+No member of the Rose group is verified.
+No member of the White group is registered.
+Every member of the Navy group belongs to the Oak group.
+Every member of the Rose group is registered.
+Every member of the Oak group is verified.
+No member of the Oak group is enrolled.
+Every member of the Hazel group belongs to the Rose group.
+Every member of the White group is enrolled.
+Statement: Rita is registered.
+Answer:",P,3,0
+19,UNKNOWN,F001_P_31,1,"David belongs to the Hazel group.
+Felix belongs to the Navy group.
+Rita belongs to the Dawn group.
+Every member of the Dawn group belongs to the White group.
+No member of the Rose group is verified.
+No member of the Oak group is registered.
+Every member of the Navy group belongs to the Oak group.
+Every member of the Rose group is registered.
+Every member of the White group is verified.
+No member of the White group is enrolled.
+Every member of the Hazel group belongs to the Rose group.
+Every member of the Oak group is enrolled.
+Statement: Rita is registered.
+Answer:",P,3,1
+20,YES,F001_P_32,1,"David belongs to the Hazel group.
+Felix belongs to the Navy group.
+Rita belongs to the Dawn group.
+Every member of the Dawn group belongs to the White group.
+No member of the White group is verified.
+No member of the Rose group is registered.
+Every member of the Navy group belongs to the Oak group.
+Every member of the White group is registered.
+Every member of the Oak group is verified.
+No member of the Oak group is enrolled.
+Every member of the Hazel group belongs to the Rose group.
+Every member of the Rose group is enrolled.
+Statement: Rita is registered.
+Answer:",P,3,2
+21,UNKNOWN,F001_P_33,1,"David belongs to the Hazel group.
+Felix belongs to the Navy group.
+Rita belongs to the Dawn group.
+Every member of the Dawn group belongs to the White group.
+No member of the Oak group is verified.
+No member of the Rose group is registered.
+Every member of the Navy group belongs to the Oak group.
+Every member of the Oak group is registered.
+Every member of the White group is verified.
+No member of the White group is enrolled.
+Every member of the Hazel group belongs to the Rose group.
+Every member of the Rose group is enrolled.
+Statement: Rita is registered.
+Answer:",P,3,3
+22,YES,F001_P_34,1,"David belongs to the Hazel group.
+Felix belongs to the Navy group.
+Rita belongs to the Dawn group.
+Every member of the Dawn group belongs to the White group.
+No member of the White group is verified.
+No member of the Oak group is registered.
+Every member of the Navy group belongs to the Oak group.
+Every member of the White group is registered.
+Every member of the Rose group is verified.
+No member of the Rose group is enrolled.
+Every member of the Hazel group belongs to the Rose group.
+Every member of the Oak group is enrolled.
+Statement: Rita is registered.
+Answer:",P,3,4
+23,NO,F001_P_35,1,"David belongs to the Hazel group.
+Felix belongs to the Navy group.
+Rita belongs to the Dawn group.
+Every member of the Dawn group belongs to the White group.
+No member of the Oak group is verified.
+No member of the White group is registered.
+Every member of the Navy group belongs to the Oak group.
+Every member of the Oak group is registered.
+Every member of the Rose group is verified.
+No member of the Rose group is enrolled.
+Every member of the Hazel group belongs to the Rose group.
+Every member of the White group is enrolled.
+Statement: Rita is registered.
+Answer:",P,3,5
+24,UNKNOWN,F001_P_40,1,"David belongs to the Hazel group.
+Felix belongs to the Navy group.
+Rita belongs to the Dawn group.
+Every member of the Dawn group belongs to the Oak group.
+No member of the Rose group is verified.
+No member of the White group is registered.
+Every member of the Navy group belongs to the Rose group.
+Every member of the Rose group is registered.
+Every member of the Oak group is verified.
+No member of the Oak group is enrolled.
+Every member of the Hazel group belongs to the White group.
+Every member of the White group is enrolled.
+Statement: Rita is registered.
+Answer:",P,4,0
+25,NO,F001_P_41,1,"David belongs to the Hazel group.
+Felix belongs to the Navy group.
+Rita belongs to the Dawn group.
+Every member of the Dawn group belongs to the Oak group.
+No member of the Rose group is verified.
+No member of the Oak group is registered.
+Every member of the Navy group belongs to the Rose group.
+Every member of the Rose group is registered.
+Every member of the White group is verified.
+No member of the White group is enrolled.
+Every member of the Hazel group belongs to the White group.
+Every member of the Oak group is enrolled.
+Statement: Rita is registered.
+Answer:",P,4,1
+26,UNKNOWN,F001_P_42,1,"David belongs to the Hazel group.
+Felix belongs to the Navy group.
+Rita belongs to the Dawn group.
+Every member of the Dawn group belongs to the Oak group.
+No member of the White group is verified.
+No member of the Rose group is registered.
+Every member of the Navy group belongs to the Rose group.
+Every member of the White group is registered.
+Every member of the Oak group is verified.
+No member of the Oak group is enrolled.
+Every member of the Hazel group belongs to the White group.
+Every member of the Rose group is enrolled.
+Statement: Rita is registered.
+Answer:",P,4,2
+27,YES,F001_P_43,1,"David belongs to the Hazel group.
+Felix belongs to the Navy group.
+Rita belongs to the Dawn group.
+Every member of the Dawn group belongs to the Oak group.
+No member of the Oak group is verified.
+No member of the Rose group is registered.
+Every member of the Navy group belongs to the Rose group.
+Every member of the Oak group is registered.
+Every member of the White group is verified.
+No member of the White group is enrolled.
+Every member of the Hazel group belongs to the White group.
+Every member of the Rose group is enrolled.
+Statement: Rita is registered.
+Answer:",P,4,3
+28,NO,F001_P_44,1,"David belongs to the Hazel group.
+Felix belongs to the Navy group.
+Rita belongs to the Dawn group.
+Every member of the Dawn group belongs to the Oak group.
+No member of the White group is verified.
+No member of the Oak group is registered.
+Every member of the Navy group belongs to the Rose group.
+Every member of the White group is registered.
+Every member of the Rose group is verified.
+No member of the Rose group is enrolled.
+Every member of the Hazel group belongs to the White group.
+Every member of the Oak group is enrolled.
+Statement: Rita is registered.
+Answer:",P,4,4
+29,YES,F001_P_45,1,"David belongs to the Hazel group.
+Felix belongs to the Navy group.
+Rita belongs to the Dawn group.
+Every member of the Dawn group belongs to the Oak group.
+No member of the Oak group is verified.
+No member of the White group is registered.
+Every member of the Navy group belongs to the Rose group.
+Every member of the Oak group is registered.
+Every member of the Rose group is verified.
+No member of the Rose group is enrolled.
+Every member of the Hazel group belongs to the White group.
+Every member of the White group is enrolled.
+Statement: Rita is registered.
+Answer:",P,4,5
+30,UNKNOWN,F001_P_50,1,"David belongs to the Hazel group.
+Felix belongs to the Navy group.
+Rita belongs to the Dawn group.
+Every member of the Dawn group belongs to the Oak group.
+No member of the Rose group is verified.
+No member of the White group is registered.
+Every member of the Navy group belongs to the White group.
+Every member of the Rose group is registered.
+Every member of the Oak group is verified.
+No member of the Oak group is enrolled.
+Every member of the Hazel group belongs to the Rose group.
+Every member of the White group is enrolled.
+Statement: Rita is registered.
+Answer:",P,5,0
+31,NO,F001_P_51,1,"David belongs to the Hazel group.
+Felix belongs to the Navy group.
+Rita belongs to the Dawn group.
+Every member of the Dawn group belongs to the Oak group.
+No member of the Rose group is verified.
+No member of the Oak group is registered.
+Every member of the Navy group belongs to the White group.
+Every member of the Rose group is registered.
+Every member of the White group is verified.
+No member of the White group is enrolled.
+Every member of the Hazel group belongs to the Rose group.
+Every member of the Oak group is enrolled.
+Statement: Rita is registered.
+Answer:",P,5,1
+32,UNKNOWN,F001_P_52,1,"David belongs to the Hazel group.
+Felix belongs to the Navy group.
+Rita belongs to the Dawn group.
+Every member of the Dawn group belongs to the Oak group.
+No member of the White group is verified.
+No member of the Rose group is registered.
+Every member of the Navy group belongs to the White group.
+Every member of the White group is registered.
+Every member of the Oak group is verified.
+No member of the Oak group is enrolled.
+Every member of the Hazel group belongs to the Rose group.
+Every member of the Rose group is enrolled.
+Statement: Rita is registered.
+Answer:",P,5,2
+33,YES,F001_P_53,1,"David belongs to the Hazel group.
+Felix belongs to the Navy group.
+Rita belongs to the Dawn group.
+Every member of the Dawn group belongs to the Oak group.
+No member of the Oak group is verified.
+No member of the Rose group is registered.
+Every member of the Navy group belongs to the White group.
+Every member of the Oak group is registered.
+Every member of the White group is verified.
+No member of the White group is enrolled.
+Every member of the Hazel group belongs to the Rose group.
+Every member of the Rose group is enrolled.
+Statement: Rita is registered.
+Answer:",P,5,3
+34,NO,F001_P_54,1,"David belongs to the Hazel group.
+Felix belongs to the Navy group.
+Rita belongs to the Dawn group.
+Every member of the Dawn group belongs to the Oak group.
+No member of the White group is verified.
+No member of the Oak group is registered.
+Every member of the Navy group belongs to the White group.
+Every member of the White group is registered.
+Every member of the Rose group is verified.
+No member of the Rose group is enrolled.
+Every member of the Hazel group belongs to the Rose group.
+Every member of the Oak group is enrolled.
+Statement: Rita is registered.
+Answer:",P,5,4
+35,YES,F001_P_55,1,"David belongs to the Hazel group.
+Felix belongs to the Navy group.
+Rita belongs to the Dawn group.
+Every member of the Dawn group belongs to the Oak group.
+No member of the Oak group is verified.
+No member of the White group is registered.
+Every member of the Navy group belongs to the White group.
+Every member of the Oak group is registered.
+Every member of the Rose group is verified.
+No member of the Rose group is enrolled.
+Every member of the Hazel group belongs to the Rose group.
+Every member of the White group is enrolled.
+Statement: Rita is registered.
+Answer:",P,5,5
+0,YES,F001_Q_00,1,"David is a member of group Hazel.
+Felix is a member of group Navy.
+Rita is a member of group Dawn.
+All members of group Dawn are also members of group Rose.
+Nobody in group Rose is verified.
+Nobody in group White is registered.
+All members of group Navy are also members of group White.
+All members of group Rose are registered.
+All members of group Oak are verified.
+Nobody in group Oak is enrolled.
+All members of group Hazel are also members of group Oak.
+All members of group White are enrolled.
+Claim: Rita is registered.
+Answer:",Q,0,0
+1,YES,F001_Q_01,1,"David is a member of group Hazel.
+Felix is a member of group Navy.
+Rita is a member of group Dawn.
+All members of group Dawn are also members of group Rose.
+Nobody in group Rose is verified.
+Nobody in group Oak is registered.
+All members of group Navy are also members of group White.
+All members of group Rose are registered.
+All members of group White are verified.
+Nobody in group White is enrolled.
+All members of group Hazel are also members of group Oak.
+All members of group Oak are enrolled.
+Claim: Rita is registered.
+Answer:",Q,0,1
+2,NO,F001_Q_02,1,"David is a member of group Hazel.
+Felix is a member of group Navy.
+Rita is a member of group Dawn.
+All members of group Dawn are also members of group Rose.
+Nobody in group White is verified.
+Nobody in group Rose is registered.
+All members of group Navy are also members of group White.
+All members of group White are registered.
+All members of group Oak are verified.
+Nobody in group Oak is enrolled.
+All members of group Hazel are also members of group Oak.
+All members of group Rose are enrolled.
+Claim: Rita is registered.
+Answer:",Q,0,2
+3,NO,F001_Q_03,1,"David is a member of group Hazel.
+Felix is a member of group Navy.
+Rita is a member of group Dawn.
+All members of group Dawn are also members of group Rose.
+Nobody in group Oak is verified.
+Nobody in group Rose is registered.
+All members of group Navy are also members of group White.
+All members of group Oak are registered.
+All members of group White are verified.
+Nobody in group White is enrolled.
+All members of group Hazel are also members of group Oak.
+All members of group Rose are enrolled.
+Claim: Rita is registered.
+Answer:",Q,0,3
+4,UNKNOWN,F001_Q_04,1,"David is a member of group Hazel.
+Felix is a member of group Navy.
+Rita is a member of group Dawn.
+All members of group Dawn are also members of group Rose.
+Nobody in group White is verified.
+Nobody in group Oak is registered.
+All members of group Navy are also members of group White.
+All members of group White are registered.
+All members of group Rose are verified.
+Nobody in group Rose is enrolled.
+All members of group Hazel are also members of group Oak.
+All members of group Oak are enrolled.
+Claim: Rita is registered.
+Answer:",Q,0,4
+5,UNKNOWN,F001_Q_05,1,"David is a member of group Hazel.
+Felix is a member of group Navy.
+Rita is a member of group Dawn.
+All members of group Dawn are also members of group Rose.
+Nobody in group Oak is verified.
+Nobody in group White is registered.
+All members of group Navy are also members of group White.
+All members of group Oak are registered.
+All members of group Rose are verified.
+Nobody in group Rose is enrolled.
+All members of group Hazel are also members of group Oak.
+All members of group White are enrolled.
+Claim: Rita is registered.
+Answer:",Q,0,5
+6,YES,F001_Q_10,1,"David is a member of group Hazel.
+Felix is a member of group Navy.
+Rita is a member of group Dawn.
+All members of group Dawn are also members of group Rose.
+Nobody in group Rose is verified.
+Nobody in group White is registered.
+All members of group Navy are also members of group Oak.
+All members of group Rose are registered.
+All members of group Oak are verified.
+Nobody in group Oak is enrolled.
+All members of group Hazel are also members of group White.
+All members of group White are enrolled.
+Claim: Rita is registered.
+Answer:",Q,1,0
+7,YES,F001_Q_11,1,"David is a member of group Hazel.
+Felix is a member of group Navy.
+Rita is a member of group Dawn.
+All members of group Dawn are also members of group Rose.
+Nobody in group Rose is verified.
+Nobody in group Oak is registered.
+All members of group Navy are also members of group Oak.
+All members of group Rose are registered.
+All members of group White are verified.
+Nobody in group White is enrolled.
+All members of group Hazel are also members of group White.
+All members of group Oak are enrolled.
+Claim: Rita is registered.
+Answer:",Q,1,1
+8,NO,F001_Q_12,1,"David is a member of group Hazel.
+Felix is a member of group Navy.
+Rita is a member of group Dawn.
+All members of group Dawn are also members of group Rose.
+Nobody in group White is verified.
+Nobody in group Rose is registered.
+All members of group Navy are also members of group Oak.
+All members of group White are registered.
+All members of group Oak are verified.
+Nobody in group Oak is enrolled.
+All members of group Hazel are also members of group White.
+All members of group Rose are enrolled.
+Claim: Rita is registered.
+Answer:",Q,1,2
+9,NO,F001_Q_13,1,"David is a member of group Hazel.
+Felix is a member of group Navy.
+Rita is a member of group Dawn.
+All members of group Dawn are also members of group Rose.
+Nobody in group Oak is verified.
+Nobody in group Rose is registered.
+All members of group Navy are also members of group Oak.
+All members of group Oak are registered.
+All members of group White are verified.
+Nobody in group White is enrolled.
+All members of group Hazel are also members of group White.
+All members of group Rose are enrolled.
+Claim: Rita is registered.
+Answer:",Q,1,3
+10,UNKNOWN,F001_Q_14,1,"David is a member of group Hazel.
+Felix is a member of group Navy.
+Rita is a member of group Dawn.
+All members of group Dawn are also members of group Rose.
+Nobody in group White is verified.
+Nobody in group Oak is registered.
+All members of group Navy are also members of group Oak.
+All members of group White are registered.
+All members of group Rose are verified.
+Nobody in group Rose is enrolled.
+All members of group Hazel are also members of group White.
+All members of group Oak are enrolled.
+Claim: Rita is registered.
+Answer:",Q,1,4
+11,UNKNOWN,F001_Q_15,1,"David is a member of group Hazel.
+Felix is a member of group Navy.
+Rita is a member of group Dawn.
+All members of group Dawn are also members of group Rose.
+Nobody in group Oak is verified.
+Nobody in group White is registered.
+All members of group Navy are also members of group Oak.
+All members of group Oak are registered.
+All members of group Rose are verified.
+Nobody in group Rose is enrolled.
+All members of group Hazel are also members of group White.
+All members of group White are enrolled.
+Claim: Rita is registered.
+Answer:",Q,1,5
+12,NO,F001_Q_20,1,"David is a member of group Hazel.
+Felix is a member of group Navy.
+Rita is a member of group Dawn.
+All members of group Dawn are also members of group White.
+Nobody in group Rose is verified.
+Nobody in group White is registered.
+All members of group Navy are also members of group Rose.
+All members of group Rose are registered.
+All members of group Oak are verified.
+Nobody in group Oak is enrolled.
+All members of group Hazel are also members of group Oak.
+All members of group White are enrolled.
+Claim: Rita is registered.
+Answer:",Q,2,0
+13,UNKNOWN,F001_Q_21,1,"David is a member of group Hazel.
+Felix is a member of group Navy.
+Rita is a member of group Dawn.
+All members of group Dawn are also members of group White.
+Nobody in group Rose is verified.
+Nobody in group Oak is registered.
+All members of group Navy are also members of group Rose.
+All members of group Rose are registered.
+All members of group White are verified.
+Nobody in group White is enrolled.
+All members of group Hazel are also members of group Oak.
+All members of group Oak are enrolled.
+Claim: Rita is registered.
+Answer:",Q,2,1
+14,YES,F001_Q_22,1,"David is a member of group Hazel.
+Felix is a member of group Navy.
+Rita is a member of group Dawn.
+All members of group Dawn are also members of group White.
+Nobody in group White is verified.
+Nobody in group Rose is registered.
+All members of group Navy are also members of group Rose.
+All members of group White are registered.
+All members of group Oak are verified.
+Nobody in group Oak is enrolled.
+All members of group Hazel are also members of group Oak.
+All members of group Rose are enrolled.
+Claim: Rita is registered.
+Answer:",Q,2,2
+15,UNKNOWN,F001_Q_23,1,"David is a member of group Hazel.
+Felix is a member of group Navy.
+Rita is a member of group Dawn.
+All members of group Dawn are also members of group White.
+Nobody in group Oak is verified.
+Nobody in group Rose is registered.
+All members of group Navy are also members of group Rose.
+All members of group Oak are registered.
+All members of group White are verified.
+Nobody in group White is enrolled.
+All members of group Hazel are also members of group Oak.
+All members of group Rose are enrolled.
+Claim: Rita is registered.
+Answer:",Q,2,3
+16,YES,F001_Q_24,1,"David is a member of group Hazel.
+Felix is a member of group Navy.
+Rita is a member of group Dawn.
+All members of group Dawn are also members of group White.
+Nobody in group White is verified.
+Nobody in group Oak is registered.
+All members of group Navy are also members of group Rose.
+All members of group White are registered.
+All members of group Rose are verified.
+Nobody in group Rose is enrolled.
+All members of group Hazel are also members of group Oak.
+All members of group Oak are enrolled.
+Claim: Rita is registered.
+Answer:",Q,2,4
+17,NO,F001_Q_25,1,"David is a member of group Hazel.
+Felix is a member of group Navy.
+Rita is a member of group Dawn.
+All members of group Dawn are also members of group White.
+Nobody in group Oak is verified.
+Nobody in group White is registered.
+All members of group Navy are also members of group Rose.
+All members of group Oak are registered.
+All members of group Rose are verified.
+Nobody in group Rose is enrolled.
+All members of group Hazel are also members of group Oak.
+All members of group White are enrolled.
+Claim: Rita is registered.
+Answer:",Q,2,5
+18,NO,F001_Q_30,1,"David is a member of group Hazel.
+Felix is a member of group Navy.
+Rita is a member of group Dawn.
+All members of group Dawn are also members of group White.
+Nobody in group Rose is verified.
+Nobody in group White is registered.
+All members of group Navy are also members of group Oak.
+All members of group Rose are registered.
+All members of group Oak are verified.
+Nobody in group Oak is enrolled.
+All members of group Hazel are also members of group Rose.
+All members of group White are enrolled.
+Claim: Rita is registered.
+Answer:",Q,3,0
+19,UNKNOWN,F001_Q_31,1,"David is a member of group Hazel.
+Felix is a member of group Navy.
+Rita is a member of group Dawn.
+All members of group Dawn are also members of group White.
+Nobody in group Rose is verified.
+Nobody in group Oak is registered.
+All members of group Navy are also members of group Oak.
+All members of group Rose are registered.
+All members of group White are verified.
+Nobody in group White is enrolled.
+All members of group Hazel are also members of group Rose.
+All members of group Oak are enrolled.
+Claim: Rita is registered.
+Answer:",Q,3,1
+20,YES,F001_Q_32,1,"David is a member of group Hazel.
+Felix is a member of group Navy.
+Rita is a member of group Dawn.
+All members of group Dawn are also members of group White.
+Nobody in group White is verified.
+Nobody in group Rose is registered.
+All members of group Navy are also members of group Oak.
+All members of group White are registered.
+All members of group Oak are verified.
+Nobody in group Oak is enrolled.
+All members of group Hazel are also members of group Rose.
+All members of group Rose are enrolled.
+Claim: Rita is registered.
+Answer:",Q,3,2
+21,UNKNOWN,F001_Q_33,1,"David is a member of group Hazel.
+Felix is a member of group Navy.
+Rita is a member of group Dawn.
+All members of group Dawn are also members of group White.
+Nobody in group Oak is verified.
+Nobody in group Rose is registered.
+All members of group Navy are also members of group Oak.
+All members of group Oak are registered.
+All members of group White are verified.
+Nobody in group White is enrolled.
+All members of group Hazel are also members of group Rose.
+All members of group Rose are enrolled.
+Claim: Rita is registered.
+Answer:",Q,3,3
+22,YES,F001_Q_34,1,"David is a member of group Hazel.
+Felix is a member of group Navy.
+Rita is a member of group Dawn.
+All members of group Dawn are also members of group White.
+Nobody in group White is verified.
+Nobody in group Oak is registered.
+All members of group Navy are also members of group Oak.
+All members of group White are registered.
+All members of group Rose are verified.
+Nobody in group Rose is enrolled.
+All members of group Hazel are also members of group Rose.
+All members of group Oak are enrolled.
+Claim: Rita is registered.
+Answer:",Q,3,4
+23,NO,F001_Q_35,1,"David is a member of group Hazel.
+Felix is a member of group Navy.
+Rita is a member of group Dawn.
+All members of group Dawn are also members of group White.
+Nobody in group Oak is verified.
+Nobody in group White is registered.
+All members of group Navy are also members of group Oak.
+All members of group Oak are registered.
+All members of group Rose are verified.
+Nobody in group Rose is enrolled.
+All members of group Hazel are also members of group Rose.
+All members of group White are enrolled.
+Claim: Rita is registered.
+Answer:",Q,3,5
+24,UNKNOWN,F001_Q_40,1,"David is a member of group Hazel.
+Felix is a member of group Navy.
+Rita is a member of group Dawn.
+All members of group Dawn are also members of group Oak.
+Nobody in group Rose is verified.
+Nobody in group White is registered.
+All members of group Navy are also members of group Rose.
+All members of group Rose are registered.
+All members of group Oak are verified.
+Nobody in group Oak is enrolled.
+All members of group Hazel are also members of group White.
+All members of group White are enrolled.
+Claim: Rita is registered.
+Answer:",Q,4,0
+25,NO,F001_Q_41,1,"David is a member of group Hazel.
+Felix is a member of group Navy.
+Rita is a member of group Dawn.
+All members of group Dawn are also members of group Oak.
+Nobody in group Rose is verified.
+Nobody in group Oak is registered.
+All members of group Navy are also members of group Rose.
+All members of group Rose are registered.
+All members of group White are verified.
+Nobody in group White is enrolled.
+All members of group Hazel are also members of group White.
+All members of group Oak are enrolled.
+Claim: Rita is registered.
+Answer:",Q,4,1
+26,UNKNOWN,F001_Q_42,1,"David is a member of group Hazel.
+Felix is a member of group Navy.
+Rita is a member of group Dawn.
+All members of group Dawn are also members of group Oak.
+Nobody in group White is verified.
+Nobody in group Rose is registered.
+All members of group Navy are also members of group Rose.
+All members of group White are registered.
+All members of group Oak are verified.
+Nobody in group Oak is enrolled.
+All members of group Hazel are also members of group White.
+All members of group Rose are enrolled.
+Claim: Rita is registered.
+Answer:",Q,4,2
+27,YES,F001_Q_43,1,"David is a member of group Hazel.
+Felix is a member of group Navy.
+Rita is a member of group Dawn.
+All members of group Dawn are also members of group Oak.
+Nobody in group Oak is verified.
+Nobody in group Rose is registered.
+All members of group Navy are also members of group Rose.
+All members of group Oak are registered.
+All members of group White are verified.
+Nobody in group White is enrolled.
+All members of group Hazel are also members of group White.
+All members of group Rose are enrolled.
+Claim: Rita is registered.
+Answer:",Q,4,3
+28,NO,F001_Q_44,1,"David is a member of group Hazel.
+Felix is a member of group Navy.
+Rita is a member of group Dawn.
+All members of group Dawn are also members of group Oak.
+Nobody in group White is verified.
+Nobody in group Oak is registered.
+All members of group Navy are also members of group Rose.
+All members of group White are registered.
+All members of group Rose are verified.
+Nobody in group Rose is enrolled.
+All members of group Hazel are also members of group White.
+All members of group Oak are enrolled.
+Claim: Rita is registered.
+Answer:",Q,4,4
+29,YES,F001_Q_45,1,"David is a member of group Hazel.
+Felix is a member of group Navy.
+Rita is a member of group Dawn.
+All members of group Dawn are also members of group Oak.
+Nobody in group Oak is verified.
+Nobody in group White is registered.
+All members of group Navy are also members of group Rose.
+All members of group Oak are registered.
+All members of group Rose are verified.
+Nobody in group Rose is enrolled.
+All members of group Hazel are also members of group White.
+All members of group White are enrolled.
+Claim: Rita is registered.
+Answer:",Q,4,5
+30,UNKNOWN,F001_Q_50,1,"David is a member of group Hazel.
+Felix is a member of group Navy.
+Rita is a member of group Dawn.
+All members of group Dawn are also members of group Oak.
+Nobody in group Rose is verified.
+Nobody in group White is registered.
+All members of group Navy are also members of group White.
+All members of group Rose are registered.
+All members of group Oak are verified.
+Nobody in group Oak is enrolled.
+All members of group Hazel are also members of group Rose.
+All members of group White are enrolled.
+Claim: Rita is registered.
+Answer:",Q,5,0
+31,NO,F001_Q_51,1,"David is a member of group Hazel.
+Felix is a member of group Navy.
+Rita is a member of group Dawn.
+All members of group Dawn are also members of group Oak.
+Nobody in group Rose is verified.
+Nobody in group Oak is registered.
+All members of group Navy are also members of group White.
+All members of group Rose are registered.
+All members of group White are verified.
+Nobody in group White is enrolled.
+All members of group Hazel are also members of group Rose.
+All members of group Oak are enrolled.
+Claim: Rita is registered.
+Answer:",Q,5,1
+32,UNKNOWN,F001_Q_52,1,"David is a member of group Hazel.
+Felix is a member of group Navy.
+Rita is a member of group Dawn.
+All members of group Dawn are also members of group Oak.
+Nobody in group White is verified.
+Nobody in group Rose is registered.
+All members of group Navy are also members of group White.
+All members of group White are registered.
+All members of group Oak are verified.
+Nobody in group Oak is enrolled.
+All members of group Hazel are also members of group Rose.
+All members of group Rose are enrolled.
+Claim: Rita is registered.
+Answer:",Q,5,2
+33,YES,F001_Q_53,1,"David is a member of group Hazel.
+Felix is a member of group Navy.
+Rita is a member of group Dawn.
+All members of group Dawn are also members of group Oak.
+Nobody in group Oak is verified.
+Nobody in group Rose is registered.
+All members of group Navy are also members of group White.
+All members of group Oak are registered.
+All members of group White are verified.
+Nobody in group White is enrolled.
+All members of group Hazel are also members of group Rose.
+All members of group Rose are enrolled.
+Claim: Rita is registered.
+Answer:",Q,5,3
+34,NO,F001_Q_54,1,"David is a member of group Hazel.
+Felix is a member of group Navy.
+Rita is a member of group Dawn.
+All members of group Dawn are also members of group Oak.
+Nobody in group White is verified.
+Nobody in group Oak is registered.
+All members of group Navy are also members of group White.
+All members of group White are registered.
+All members of group Rose are verified.
+Nobody in group Rose is enrolled.
+All members of group Hazel are also members of group Rose.
+All members of group Oak are enrolled.
+Claim: Rita is registered.
+Answer:",Q,5,4
+35,YES,F001_Q_55,1,"David is a member of group Hazel.
+Felix is a member of group Navy.
+Rita is a member of group Dawn.
+All members of group Dawn are also members of group Oak.
+Nobody in group Oak is verified.
+Nobody in group White is registered.
+All members of group Navy are also members of group White.
+All members of group Oak are registered.
+All members of group Rose are verified.
+Nobody in group Rose is enrolled.
+All members of group Hazel are also members of group Rose.
+All members of group White are enrolled.
+Claim: Rita is registered.
+Answer:",Q,5,5
+0,YES,F001_N_00,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group Rose.
+Nobody in group Rose is verified.
+Nobody in group White is registered.
+All members of group Navy are also members of group White.
+All members of group Rose are registered.
+All members of group Oak are verified.
+Nobody in group Oak is enrolled.
+All members of group Hazel are also members of group Oak.
+All members of group White are enrolled.
+Claim: Ella is registered.
+Answer:",N,0,0
+1,YES,F001_N_01,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group Rose.
+Nobody in group Rose is verified.
+Nobody in group Oak is registered.
+All members of group Navy are also members of group White.
+All members of group Rose are registered.
+All members of group White are verified.
+Nobody in group White is enrolled.
+All members of group Hazel are also members of group Oak.
+All members of group Oak are enrolled.
+Claim: Ella is registered.
+Answer:",N,0,1
+2,NO,F001_N_02,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group Rose.
+Nobody in group White is verified.
+Nobody in group Rose is registered.
+All members of group Navy are also members of group White.
+All members of group White are registered.
+All members of group Oak are verified.
+Nobody in group Oak is enrolled.
+All members of group Hazel are also members of group Oak.
+All members of group Rose are enrolled.
+Claim: Ella is registered.
+Answer:",N,0,2
+3,NO,F001_N_03,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group Rose.
+Nobody in group Oak is verified.
+Nobody in group Rose is registered.
+All members of group Navy are also members of group White.
+All members of group Oak are registered.
+All members of group White are verified.
+Nobody in group White is enrolled.
+All members of group Hazel are also members of group Oak.
+All members of group Rose are enrolled.
+Claim: Ella is registered.
+Answer:",N,0,3
+4,UNKNOWN,F001_N_04,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group Rose.
+Nobody in group White is verified.
+Nobody in group Oak is registered.
+All members of group Navy are also members of group White.
+All members of group White are registered.
+All members of group Rose are verified.
+Nobody in group Rose is enrolled.
+All members of group Hazel are also members of group Oak.
+All members of group Oak are enrolled.
+Claim: Ella is registered.
+Answer:",N,0,4
+5,UNKNOWN,F001_N_05,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group Rose.
+Nobody in group Oak is verified.
+Nobody in group White is registered.
+All members of group Navy are also members of group White.
+All members of group Oak are registered.
+All members of group Rose are verified.
+Nobody in group Rose is enrolled.
+All members of group Hazel are also members of group Oak.
+All members of group White are enrolled.
+Claim: Ella is registered.
+Answer:",N,0,5
+6,YES,F001_N_10,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group Rose.
+Nobody in group Rose is verified.
+Nobody in group White is registered.
+All members of group Navy are also members of group Oak.
+All members of group Rose are registered.
+All members of group Oak are verified.
+Nobody in group Oak is enrolled.
+All members of group Hazel are also members of group White.
+All members of group White are enrolled.
+Claim: Ella is registered.
+Answer:",N,1,0
+7,YES,F001_N_11,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group Rose.
+Nobody in group Rose is verified.
+Nobody in group Oak is registered.
+All members of group Navy are also members of group Oak.
+All members of group Rose are registered.
+All members of group White are verified.
+Nobody in group White is enrolled.
+All members of group Hazel are also members of group White.
+All members of group Oak are enrolled.
+Claim: Ella is registered.
+Answer:",N,1,1
+8,NO,F001_N_12,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group Rose.
+Nobody in group White is verified.
+Nobody in group Rose is registered.
+All members of group Navy are also members of group Oak.
+All members of group White are registered.
+All members of group Oak are verified.
+Nobody in group Oak is enrolled.
+All members of group Hazel are also members of group White.
+All members of group Rose are enrolled.
+Claim: Ella is registered.
+Answer:",N,1,2
+9,NO,F001_N_13,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group Rose.
+Nobody in group Oak is verified.
+Nobody in group Rose is registered.
+All members of group Navy are also members of group Oak.
+All members of group Oak are registered.
+All members of group White are verified.
+Nobody in group White is enrolled.
+All members of group Hazel are also members of group White.
+All members of group Rose are enrolled.
+Claim: Ella is registered.
+Answer:",N,1,3
+10,UNKNOWN,F001_N_14,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group Rose.
+Nobody in group White is verified.
+Nobody in group Oak is registered.
+All members of group Navy are also members of group Oak.
+All members of group White are registered.
+All members of group Rose are verified.
+Nobody in group Rose is enrolled.
+All members of group Hazel are also members of group White.
+All members of group Oak are enrolled.
+Claim: Ella is registered.
+Answer:",N,1,4
+11,UNKNOWN,F001_N_15,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group Rose.
+Nobody in group Oak is verified.
+Nobody in group White is registered.
+All members of group Navy are also members of group Oak.
+All members of group Oak are registered.
+All members of group Rose are verified.
+Nobody in group Rose is enrolled.
+All members of group Hazel are also members of group White.
+All members of group White are enrolled.
+Claim: Ella is registered.
+Answer:",N,1,5
+12,NO,F001_N_20,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group White.
+Nobody in group Rose is verified.
+Nobody in group White is registered.
+All members of group Navy are also members of group Rose.
+All members of group Rose are registered.
+All members of group Oak are verified.
+Nobody in group Oak is enrolled.
+All members of group Hazel are also members of group Oak.
+All members of group White are enrolled.
+Claim: Ella is registered.
+Answer:",N,2,0
+13,UNKNOWN,F001_N_21,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group White.
+Nobody in group Rose is verified.
+Nobody in group Oak is registered.
+All members of group Navy are also members of group Rose.
+All members of group Rose are registered.
+All members of group White are verified.
+Nobody in group White is enrolled.
+All members of group Hazel are also members of group Oak.
+All members of group Oak are enrolled.
+Claim: Ella is registered.
+Answer:",N,2,1
+14,YES,F001_N_22,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group White.
+Nobody in group White is verified.
+Nobody in group Rose is registered.
+All members of group Navy are also members of group Rose.
+All members of group White are registered.
+All members of group Oak are verified.
+Nobody in group Oak is enrolled.
+All members of group Hazel are also members of group Oak.
+All members of group Rose are enrolled.
+Claim: Ella is registered.
+Answer:",N,2,2
+15,UNKNOWN,F001_N_23,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group White.
+Nobody in group Oak is verified.
+Nobody in group Rose is registered.
+All members of group Navy are also members of group Rose.
+All members of group Oak are registered.
+All members of group White are verified.
+Nobody in group White is enrolled.
+All members of group Hazel are also members of group Oak.
+All members of group Rose are enrolled.
+Claim: Ella is registered.
+Answer:",N,2,3
+16,YES,F001_N_24,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group White.
+Nobody in group White is verified.
+Nobody in group Oak is registered.
+All members of group Navy are also members of group Rose.
+All members of group White are registered.
+All members of group Rose are verified.
+Nobody in group Rose is enrolled.
+All members of group Hazel are also members of group Oak.
+All members of group Oak are enrolled.
+Claim: Ella is registered.
+Answer:",N,2,4
+17,NO,F001_N_25,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group White.
+Nobody in group Oak is verified.
+Nobody in group White is registered.
+All members of group Navy are also members of group Rose.
+All members of group Oak are registered.
+All members of group Rose are verified.
+Nobody in group Rose is enrolled.
+All members of group Hazel are also members of group Oak.
+All members of group White are enrolled.
+Claim: Ella is registered.
+Answer:",N,2,5
+18,NO,F001_N_30,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group White.
+Nobody in group Rose is verified.
+Nobody in group White is registered.
+All members of group Navy are also members of group Oak.
+All members of group Rose are registered.
+All members of group Oak are verified.
+Nobody in group Oak is enrolled.
+All members of group Hazel are also members of group Rose.
+All members of group White are enrolled.
+Claim: Ella is registered.
+Answer:",N,3,0
+19,UNKNOWN,F001_N_31,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group White.
+Nobody in group Rose is verified.
+Nobody in group Oak is registered.
+All members of group Navy are also members of group Oak.
+All members of group Rose are registered.
+All members of group White are verified.
+Nobody in group White is enrolled.
+All members of group Hazel are also members of group Rose.
+All members of group Oak are enrolled.
+Claim: Ella is registered.
+Answer:",N,3,1
+20,YES,F001_N_32,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group White.
+Nobody in group White is verified.
+Nobody in group Rose is registered.
+All members of group Navy are also members of group Oak.
+All members of group White are registered.
+All members of group Oak are verified.
+Nobody in group Oak is enrolled.
+All members of group Hazel are also members of group Rose.
+All members of group Rose are enrolled.
+Claim: Ella is registered.
+Answer:",N,3,2
+21,UNKNOWN,F001_N_33,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group White.
+Nobody in group Oak is verified.
+Nobody in group Rose is registered.
+All members of group Navy are also members of group Oak.
+All members of group Oak are registered.
+All members of group White are verified.
+Nobody in group White is enrolled.
+All members of group Hazel are also members of group Rose.
+All members of group Rose are enrolled.
+Claim: Ella is registered.
+Answer:",N,3,3
+22,YES,F001_N_34,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group White.
+Nobody in group White is verified.
+Nobody in group Oak is registered.
+All members of group Navy are also members of group Oak.
+All members of group White are registered.
+All members of group Rose are verified.
+Nobody in group Rose is enrolled.
+All members of group Hazel are also members of group Rose.
+All members of group Oak are enrolled.
+Claim: Ella is registered.
+Answer:",N,3,4
+23,NO,F001_N_35,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group White.
+Nobody in group Oak is verified.
+Nobody in group White is registered.
+All members of group Navy are also members of group Oak.
+All members of group Oak are registered.
+All members of group Rose are verified.
+Nobody in group Rose is enrolled.
+All members of group Hazel are also members of group Rose.
+All members of group White are enrolled.
+Claim: Ella is registered.
+Answer:",N,3,5
+24,UNKNOWN,F001_N_40,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group Oak.
+Nobody in group Rose is verified.
+Nobody in group White is registered.
+All members of group Navy are also members of group Rose.
+All members of group Rose are registered.
+All members of group Oak are verified.
+Nobody in group Oak is enrolled.
+All members of group Hazel are also members of group White.
+All members of group White are enrolled.
+Claim: Ella is registered.
+Answer:",N,4,0
+25,NO,F001_N_41,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group Oak.
+Nobody in group Rose is verified.
+Nobody in group Oak is registered.
+All members of group Navy are also members of group Rose.
+All members of group Rose are registered.
+All members of group White are verified.
+Nobody in group White is enrolled.
+All members of group Hazel are also members of group White.
+All members of group Oak are enrolled.
+Claim: Ella is registered.
+Answer:",N,4,1
+26,UNKNOWN,F001_N_42,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group Oak.
+Nobody in group White is verified.
+Nobody in group Rose is registered.
+All members of group Navy are also members of group Rose.
+All members of group White are registered.
+All members of group Oak are verified.
+Nobody in group Oak is enrolled.
+All members of group Hazel are also members of group White.
+All members of group Rose are enrolled.
+Claim: Ella is registered.
+Answer:",N,4,2
+27,YES,F001_N_43,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group Oak.
+Nobody in group Oak is verified.
+Nobody in group Rose is registered.
+All members of group Navy are also members of group Rose.
+All members of group Oak are registered.
+All members of group White are verified.
+Nobody in group White is enrolled.
+All members of group Hazel are also members of group White.
+All members of group Rose are enrolled.
+Claim: Ella is registered.
+Answer:",N,4,3
+28,NO,F001_N_44,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group Oak.
+Nobody in group White is verified.
+Nobody in group Oak is registered.
+All members of group Navy are also members of group Rose.
+All members of group White are registered.
+All members of group Rose are verified.
+Nobody in group Rose is enrolled.
+All members of group Hazel are also members of group White.
+All members of group Oak are enrolled.
+Claim: Ella is registered.
+Answer:",N,4,4
+29,YES,F001_N_45,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group Oak.
+Nobody in group Oak is verified.
+Nobody in group White is registered.
+All members of group Navy are also members of group Rose.
+All members of group Oak are registered.
+All members of group Rose are verified.
+Nobody in group Rose is enrolled.
+All members of group Hazel are also members of group White.
+All members of group White are enrolled.
+Claim: Ella is registered.
+Answer:",N,4,5
+30,UNKNOWN,F001_N_50,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group Oak.
+Nobody in group Rose is verified.
+Nobody in group White is registered.
+All members of group Navy are also members of group White.
+All members of group Rose are registered.
+All members of group Oak are verified.
+Nobody in group Oak is enrolled.
+All members of group Hazel are also members of group Rose.
+All members of group White are enrolled.
+Claim: Ella is registered.
+Answer:",N,5,0
+31,NO,F001_N_51,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group Oak.
+Nobody in group Rose is verified.
+Nobody in group Oak is registered.
+All members of group Navy are also members of group White.
+All members of group Rose are registered.
+All members of group White are verified.
+Nobody in group White is enrolled.
+All members of group Hazel are also members of group Rose.
+All members of group Oak are enrolled.
+Claim: Ella is registered.
+Answer:",N,5,1
+32,UNKNOWN,F001_N_52,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group Oak.
+Nobody in group White is verified.
+Nobody in group Rose is registered.
+All members of group Navy are also members of group White.
+All members of group White are registered.
+All members of group Oak are verified.
+Nobody in group Oak is enrolled.
+All members of group Hazel are also members of group Rose.
+All members of group Rose are enrolled.
+Claim: Ella is registered.
+Answer:",N,5,2
+33,YES,F001_N_53,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group Oak.
+Nobody in group Oak is verified.
+Nobody in group Rose is registered.
+All members of group Navy are also members of group White.
+All members of group Oak are registered.
+All members of group White are verified.
+Nobody in group White is enrolled.
+All members of group Hazel are also members of group Rose.
+All members of group Rose are enrolled.
+Claim: Ella is registered.
+Answer:",N,5,3
+34,NO,F001_N_54,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group Oak.
+Nobody in group White is verified.
+Nobody in group Oak is registered.
+All members of group Navy are also members of group White.
+All members of group White are registered.
+All members of group Rose are verified.
+Nobody in group Rose is enrolled.
+All members of group Hazel are also members of group Rose.
+All members of group Oak are enrolled.
+Claim: Ella is registered.
+Answer:",N,5,4
+35,YES,F001_N_55,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group Oak.
+Nobody in group Oak is verified.
+Nobody in group White is registered.
+All members of group Navy are also members of group White.
+All members of group Oak are registered.
+All members of group Rose are verified.
+Nobody in group Rose is enrolled.
+All members of group Hazel are also members of group Rose.
+All members of group White are enrolled.
+Claim: Ella is registered.
+Answer:",N,5,5
+0,UNKNOWN,F001_N1_00,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group Rose.
+Nobody in group Rose is verified.
+Nobody in group White is registered.
+All members of group Navy are also members of group White.
+All members of group Rose are registered.
+All members of group Oak are verified.
+Nobody in group Oak is enrolled.
+All members of group Hazel are also members of group Oak.
+All members of group White are enrolled.
+Claim: Ella is enrolled.
+Answer:",N1,0,0
+1,UNKNOWN,F001_N1_01,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group Rose.
+Nobody in group Rose is verified.
+Nobody in group Oak is registered.
+All members of group Navy are also members of group White.
+All members of group Rose are registered.
+All members of group White are verified.
+Nobody in group White is enrolled.
+All members of group Hazel are also members of group Oak.
+All members of group Oak are enrolled.
+Claim: Ella is enrolled.
+Answer:",N1,0,1
+2,YES,F001_N1_02,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group Rose.
+Nobody in group White is verified.
+Nobody in group Rose is registered.
+All members of group Navy are also members of group White.
+All members of group White are registered.
+All members of group Oak are verified.
+Nobody in group Oak is enrolled.
+All members of group Hazel are also members of group Oak.
+All members of group Rose are enrolled.
+Claim: Ella is enrolled.
+Answer:",N1,0,2
+3,YES,F001_N1_03,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group Rose.
+Nobody in group Oak is verified.
+Nobody in group Rose is registered.
+All members of group Navy are also members of group White.
+All members of group Oak are registered.
+All members of group White are verified.
+Nobody in group White is enrolled.
+All members of group Hazel are also members of group Oak.
+All members of group Rose are enrolled.
+Claim: Ella is enrolled.
+Answer:",N1,0,3
+4,NO,F001_N1_04,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group Rose.
+Nobody in group White is verified.
+Nobody in group Oak is registered.
+All members of group Navy are also members of group White.
+All members of group White are registered.
+All members of group Rose are verified.
+Nobody in group Rose is enrolled.
+All members of group Hazel are also members of group Oak.
+All members of group Oak are enrolled.
+Claim: Ella is enrolled.
+Answer:",N1,0,4
+5,NO,F001_N1_05,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group Rose.
+Nobody in group Oak is verified.
+Nobody in group White is registered.
+All members of group Navy are also members of group White.
+All members of group Oak are registered.
+All members of group Rose are verified.
+Nobody in group Rose is enrolled.
+All members of group Hazel are also members of group Oak.
+All members of group White are enrolled.
+Claim: Ella is enrolled.
+Answer:",N1,0,5
+6,UNKNOWN,F001_N1_10,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group Rose.
+Nobody in group Rose is verified.
+Nobody in group White is registered.
+All members of group Navy are also members of group Oak.
+All members of group Rose are registered.
+All members of group Oak are verified.
+Nobody in group Oak is enrolled.
+All members of group Hazel are also members of group White.
+All members of group White are enrolled.
+Claim: Ella is enrolled.
+Answer:",N1,1,0
+7,UNKNOWN,F001_N1_11,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group Rose.
+Nobody in group Rose is verified.
+Nobody in group Oak is registered.
+All members of group Navy are also members of group Oak.
+All members of group Rose are registered.
+All members of group White are verified.
+Nobody in group White is enrolled.
+All members of group Hazel are also members of group White.
+All members of group Oak are enrolled.
+Claim: Ella is enrolled.
+Answer:",N1,1,1
+8,YES,F001_N1_12,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group Rose.
+Nobody in group White is verified.
+Nobody in group Rose is registered.
+All members of group Navy are also members of group Oak.
+All members of group White are registered.
+All members of group Oak are verified.
+Nobody in group Oak is enrolled.
+All members of group Hazel are also members of group White.
+All members of group Rose are enrolled.
+Claim: Ella is enrolled.
+Answer:",N1,1,2
+9,YES,F001_N1_13,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group Rose.
+Nobody in group Oak is verified.
+Nobody in group Rose is registered.
+All members of group Navy are also members of group Oak.
+All members of group Oak are registered.
+All members of group White are verified.
+Nobody in group White is enrolled.
+All members of group Hazel are also members of group White.
+All members of group Rose are enrolled.
+Claim: Ella is enrolled.
+Answer:",N1,1,3
+10,NO,F001_N1_14,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group Rose.
+Nobody in group White is verified.
+Nobody in group Oak is registered.
+All members of group Navy are also members of group Oak.
+All members of group White are registered.
+All members of group Rose are verified.
+Nobody in group Rose is enrolled.
+All members of group Hazel are also members of group White.
+All members of group Oak are enrolled.
+Claim: Ella is enrolled.
+Answer:",N1,1,4
+11,NO,F001_N1_15,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group Rose.
+Nobody in group Oak is verified.
+Nobody in group White is registered.
+All members of group Navy are also members of group Oak.
+All members of group Oak are registered.
+All members of group Rose are verified.
+Nobody in group Rose is enrolled.
+All members of group Hazel are also members of group White.
+All members of group White are enrolled.
+Claim: Ella is enrolled.
+Answer:",N1,1,5
+12,YES,F001_N1_20,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group White.
+Nobody in group Rose is verified.
+Nobody in group White is registered.
+All members of group Navy are also members of group Rose.
+All members of group Rose are registered.
+All members of group Oak are verified.
+Nobody in group Oak is enrolled.
+All members of group Hazel are also members of group Oak.
+All members of group White are enrolled.
+Claim: Ella is enrolled.
+Answer:",N1,2,0
+13,NO,F001_N1_21,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group White.
+Nobody in group Rose is verified.
+Nobody in group Oak is registered.
+All members of group Navy are also members of group Rose.
+All members of group Rose are registered.
+All members of group White are verified.
+Nobody in group White is enrolled.
+All members of group Hazel are also members of group Oak.
+All members of group Oak are enrolled.
+Claim: Ella is enrolled.
+Answer:",N1,2,1
+14,UNKNOWN,F001_N1_22,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group White.
+Nobody in group White is verified.
+Nobody in group Rose is registered.
+All members of group Navy are also members of group Rose.
+All members of group White are registered.
+All members of group Oak are verified.
+Nobody in group Oak is enrolled.
+All members of group Hazel are also members of group Oak.
+All members of group Rose are enrolled.
+Claim: Ella is enrolled.
+Answer:",N1,2,2
+15,NO,F001_N1_23,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group White.
+Nobody in group Oak is verified.
+Nobody in group Rose is registered.
+All members of group Navy are also members of group Rose.
+All members of group Oak are registered.
+All members of group White are verified.
+Nobody in group White is enrolled.
+All members of group Hazel are also members of group Oak.
+All members of group Rose are enrolled.
+Claim: Ella is enrolled.
+Answer:",N1,2,3
+16,UNKNOWN,F001_N1_24,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group White.
+Nobody in group White is verified.
+Nobody in group Oak is registered.
+All members of group Navy are also members of group Rose.
+All members of group White are registered.
+All members of group Rose are verified.
+Nobody in group Rose is enrolled.
+All members of group Hazel are also members of group Oak.
+All members of group Oak are enrolled.
+Claim: Ella is enrolled.
+Answer:",N1,2,4
+17,YES,F001_N1_25,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group White.
+Nobody in group Oak is verified.
+Nobody in group White is registered.
+All members of group Navy are also members of group Rose.
+All members of group Oak are registered.
+All members of group Rose are verified.
+Nobody in group Rose is enrolled.
+All members of group Hazel are also members of group Oak.
+All members of group White are enrolled.
+Claim: Ella is enrolled.
+Answer:",N1,2,5
+18,YES,F001_N1_30,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group White.
+Nobody in group Rose is verified.
+Nobody in group White is registered.
+All members of group Navy are also members of group Oak.
+All members of group Rose are registered.
+All members of group Oak are verified.
+Nobody in group Oak is enrolled.
+All members of group Hazel are also members of group Rose.
+All members of group White are enrolled.
+Claim: Ella is enrolled.
+Answer:",N1,3,0
+19,NO,F001_N1_31,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group White.
+Nobody in group Rose is verified.
+Nobody in group Oak is registered.
+All members of group Navy are also members of group Oak.
+All members of group Rose are registered.
+All members of group White are verified.
+Nobody in group White is enrolled.
+All members of group Hazel are also members of group Rose.
+All members of group Oak are enrolled.
+Claim: Ella is enrolled.
+Answer:",N1,3,1
+20,UNKNOWN,F001_N1_32,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group White.
+Nobody in group White is verified.
+Nobody in group Rose is registered.
+All members of group Navy are also members of group Oak.
+All members of group White are registered.
+All members of group Oak are verified.
+Nobody in group Oak is enrolled.
+All members of group Hazel are also members of group Rose.
+All members of group Rose are enrolled.
+Claim: Ella is enrolled.
+Answer:",N1,3,2
+21,NO,F001_N1_33,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group White.
+Nobody in group Oak is verified.
+Nobody in group Rose is registered.
+All members of group Navy are also members of group Oak.
+All members of group Oak are registered.
+All members of group White are verified.
+Nobody in group White is enrolled.
+All members of group Hazel are also members of group Rose.
+All members of group Rose are enrolled.
+Claim: Ella is enrolled.
+Answer:",N1,3,3
+22,UNKNOWN,F001_N1_34,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group White.
+Nobody in group White is verified.
+Nobody in group Oak is registered.
+All members of group Navy are also members of group Oak.
+All members of group White are registered.
+All members of group Rose are verified.
+Nobody in group Rose is enrolled.
+All members of group Hazel are also members of group Rose.
+All members of group Oak are enrolled.
+Claim: Ella is enrolled.
+Answer:",N1,3,4
+23,YES,F001_N1_35,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group White.
+Nobody in group Oak is verified.
+Nobody in group White is registered.
+All members of group Navy are also members of group Oak.
+All members of group Oak are registered.
+All members of group Rose are verified.
+Nobody in group Rose is enrolled.
+All members of group Hazel are also members of group Rose.
+All members of group White are enrolled.
+Claim: Ella is enrolled.
+Answer:",N1,3,5
+24,NO,F001_N1_40,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group Oak.
+Nobody in group Rose is verified.
+Nobody in group White is registered.
+All members of group Navy are also members of group Rose.
+All members of group Rose are registered.
+All members of group Oak are verified.
+Nobody in group Oak is enrolled.
+All members of group Hazel are also members of group White.
+All members of group White are enrolled.
+Claim: Ella is enrolled.
+Answer:",N1,4,0
+25,YES,F001_N1_41,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group Oak.
+Nobody in group Rose is verified.
+Nobody in group Oak is registered.
+All members of group Navy are also members of group Rose.
+All members of group Rose are registered.
+All members of group White are verified.
+Nobody in group White is enrolled.
+All members of group Hazel are also members of group White.
+All members of group Oak are enrolled.
+Claim: Ella is enrolled.
+Answer:",N1,4,1
+26,NO,F001_N1_42,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group Oak.
+Nobody in group White is verified.
+Nobody in group Rose is registered.
+All members of group Navy are also members of group Rose.
+All members of group White are registered.
+All members of group Oak are verified.
+Nobody in group Oak is enrolled.
+All members of group Hazel are also members of group White.
+All members of group Rose are enrolled.
+Claim: Ella is enrolled.
+Answer:",N1,4,2
+27,UNKNOWN,F001_N1_43,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group Oak.
+Nobody in group Oak is verified.
+Nobody in group Rose is registered.
+All members of group Navy are also members of group Rose.
+All members of group Oak are registered.
+All members of group White are verified.
+Nobody in group White is enrolled.
+All members of group Hazel are also members of group White.
+All members of group Rose are enrolled.
+Claim: Ella is enrolled.
+Answer:",N1,4,3
+28,YES,F001_N1_44,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group Oak.
+Nobody in group White is verified.
+Nobody in group Oak is registered.
+All members of group Navy are also members of group Rose.
+All members of group White are registered.
+All members of group Rose are verified.
+Nobody in group Rose is enrolled.
+All members of group Hazel are also members of group White.
+All members of group Oak are enrolled.
+Claim: Ella is enrolled.
+Answer:",N1,4,4
+29,UNKNOWN,F001_N1_45,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group Oak.
+Nobody in group Oak is verified.
+Nobody in group White is registered.
+All members of group Navy are also members of group Rose.
+All members of group Oak are registered.
+All members of group Rose are verified.
+Nobody in group Rose is enrolled.
+All members of group Hazel are also members of group White.
+All members of group White are enrolled.
+Claim: Ella is enrolled.
+Answer:",N1,4,5
+30,NO,F001_N1_50,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group Oak.
+Nobody in group Rose is verified.
+Nobody in group White is registered.
+All members of group Navy are also members of group White.
+All members of group Rose are registered.
+All members of group Oak are verified.
+Nobody in group Oak is enrolled.
+All members of group Hazel are also members of group Rose.
+All members of group White are enrolled.
+Claim: Ella is enrolled.
+Answer:",N1,5,0
+31,YES,F001_N1_51,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group Oak.
+Nobody in group Rose is verified.
+Nobody in group Oak is registered.
+All members of group Navy are also members of group White.
+All members of group Rose are registered.
+All members of group White are verified.
+Nobody in group White is enrolled.
+All members of group Hazel are also members of group Rose.
+All members of group Oak are enrolled.
+Claim: Ella is enrolled.
+Answer:",N1,5,1
+32,NO,F001_N1_52,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group Oak.
+Nobody in group White is verified.
+Nobody in group Rose is registered.
+All members of group Navy are also members of group White.
+All members of group White are registered.
+All members of group Oak are verified.
+Nobody in group Oak is enrolled.
+All members of group Hazel are also members of group Rose.
+All members of group Rose are enrolled.
+Claim: Ella is enrolled.
+Answer:",N1,5,2
+33,UNKNOWN,F001_N1_53,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group Oak.
+Nobody in group Oak is verified.
+Nobody in group Rose is registered.
+All members of group Navy are also members of group White.
+All members of group Oak are registered.
+All members of group White are verified.
+Nobody in group White is enrolled.
+All members of group Hazel are also members of group Rose.
+All members of group Rose are enrolled.
+Claim: Ella is enrolled.
+Answer:",N1,5,3
+34,YES,F001_N1_54,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group Oak.
+Nobody in group White is verified.
+Nobody in group Oak is registered.
+All members of group Navy are also members of group White.
+All members of group White are registered.
+All members of group Rose are verified.
+Nobody in group Rose is enrolled.
+All members of group Hazel are also members of group Rose.
+All members of group Oak are enrolled.
+Claim: Ella is enrolled.
+Answer:",N1,5,4
+35,UNKNOWN,F001_N1_55,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group Oak.
+Nobody in group Oak is verified.
+Nobody in group White is registered.
+All members of group Navy are also members of group White.
+All members of group Oak are registered.
+All members of group Rose are verified.
+Nobody in group Rose is enrolled.
+All members of group Hazel are also members of group Rose.
+All members of group White are enrolled.
+Claim: Ella is enrolled.
+Answer:",N1,5,5
+0,NO,F001_N2_00,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group Rose.
+Nobody in group Rose is verified.
+Nobody in group White is registered.
+All members of group Navy are also members of group White.
+All members of group Rose are registered.
+All members of group Oak are verified.
+Nobody in group Oak is enrolled.
+All members of group Hazel are also members of group Oak.
+All members of group White are enrolled.
+Claim: Ella is verified.
+Answer:",N2,0,0
+1,NO,F001_N2_01,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group Rose.
+Nobody in group Rose is verified.
+Nobody in group Oak is registered.
+All members of group Navy are also members of group White.
+All members of group Rose are registered.
+All members of group White are verified.
+Nobody in group White is enrolled.
+All members of group Hazel are also members of group Oak.
+All members of group Oak are enrolled.
+Claim: Ella is verified.
+Answer:",N2,0,1
+2,UNKNOWN,F001_N2_02,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group Rose.
+Nobody in group White is verified.
+Nobody in group Rose is registered.
+All members of group Navy are also members of group White.
+All members of group White are registered.
+All members of group Oak are verified.
+Nobody in group Oak is enrolled.
+All members of group Hazel are also members of group Oak.
+All members of group Rose are enrolled.
+Claim: Ella is verified.
+Answer:",N2,0,2
+3,UNKNOWN,F001_N2_03,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group Rose.
+Nobody in group Oak is verified.
+Nobody in group Rose is registered.
+All members of group Navy are also members of group White.
+All members of group Oak are registered.
+All members of group White are verified.
+Nobody in group White is enrolled.
+All members of group Hazel are also members of group Oak.
+All members of group Rose are enrolled.
+Claim: Ella is verified.
+Answer:",N2,0,3
+4,YES,F001_N2_04,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group Rose.
+Nobody in group White is verified.
+Nobody in group Oak is registered.
+All members of group Navy are also members of group White.
+All members of group White are registered.
+All members of group Rose are verified.
+Nobody in group Rose is enrolled.
+All members of group Hazel are also members of group Oak.
+All members of group Oak are enrolled.
+Claim: Ella is verified.
+Answer:",N2,0,4
+5,YES,F001_N2_05,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group Rose.
+Nobody in group Oak is verified.
+Nobody in group White is registered.
+All members of group Navy are also members of group White.
+All members of group Oak are registered.
+All members of group Rose are verified.
+Nobody in group Rose is enrolled.
+All members of group Hazel are also members of group Oak.
+All members of group White are enrolled.
+Claim: Ella is verified.
+Answer:",N2,0,5
+6,NO,F001_N2_10,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group Rose.
+Nobody in group Rose is verified.
+Nobody in group White is registered.
+All members of group Navy are also members of group Oak.
+All members of group Rose are registered.
+All members of group Oak are verified.
+Nobody in group Oak is enrolled.
+All members of group Hazel are also members of group White.
+All members of group White are enrolled.
+Claim: Ella is verified.
+Answer:",N2,1,0
+7,NO,F001_N2_11,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group Rose.
+Nobody in group Rose is verified.
+Nobody in group Oak is registered.
+All members of group Navy are also members of group Oak.
+All members of group Rose are registered.
+All members of group White are verified.
+Nobody in group White is enrolled.
+All members of group Hazel are also members of group White.
+All members of group Oak are enrolled.
+Claim: Ella is verified.
+Answer:",N2,1,1
+8,UNKNOWN,F001_N2_12,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group Rose.
+Nobody in group White is verified.
+Nobody in group Rose is registered.
+All members of group Navy are also members of group Oak.
+All members of group White are registered.
+All members of group Oak are verified.
+Nobody in group Oak is enrolled.
+All members of group Hazel are also members of group White.
+All members of group Rose are enrolled.
+Claim: Ella is verified.
+Answer:",N2,1,2
+9,UNKNOWN,F001_N2_13,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group Rose.
+Nobody in group Oak is verified.
+Nobody in group Rose is registered.
+All members of group Navy are also members of group Oak.
+All members of group Oak are registered.
+All members of group White are verified.
+Nobody in group White is enrolled.
+All members of group Hazel are also members of group White.
+All members of group Rose are enrolled.
+Claim: Ella is verified.
+Answer:",N2,1,3
+10,YES,F001_N2_14,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group Rose.
+Nobody in group White is verified.
+Nobody in group Oak is registered.
+All members of group Navy are also members of group Oak.
+All members of group White are registered.
+All members of group Rose are verified.
+Nobody in group Rose is enrolled.
+All members of group Hazel are also members of group White.
+All members of group Oak are enrolled.
+Claim: Ella is verified.
+Answer:",N2,1,4
+11,YES,F001_N2_15,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group Rose.
+Nobody in group Oak is verified.
+Nobody in group White is registered.
+All members of group Navy are also members of group Oak.
+All members of group Oak are registered.
+All members of group Rose are verified.
+Nobody in group Rose is enrolled.
+All members of group Hazel are also members of group White.
+All members of group White are enrolled.
+Claim: Ella is verified.
+Answer:",N2,1,5
+12,UNKNOWN,F001_N2_20,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group White.
+Nobody in group Rose is verified.
+Nobody in group White is registered.
+All members of group Navy are also members of group Rose.
+All members of group Rose are registered.
+All members of group Oak are verified.
+Nobody in group Oak is enrolled.
+All members of group Hazel are also members of group Oak.
+All members of group White are enrolled.
+Claim: Ella is verified.
+Answer:",N2,2,0
+13,YES,F001_N2_21,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group White.
+Nobody in group Rose is verified.
+Nobody in group Oak is registered.
+All members of group Navy are also members of group Rose.
+All members of group Rose are registered.
+All members of group White are verified.
+Nobody in group White is enrolled.
+All members of group Hazel are also members of group Oak.
+All members of group Oak are enrolled.
+Claim: Ella is verified.
+Answer:",N2,2,1
+14,NO,F001_N2_22,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group White.
+Nobody in group White is verified.
+Nobody in group Rose is registered.
+All members of group Navy are also members of group Rose.
+All members of group White are registered.
+All members of group Oak are verified.
+Nobody in group Oak is enrolled.
+All members of group Hazel are also members of group Oak.
+All members of group Rose are enrolled.
+Claim: Ella is verified.
+Answer:",N2,2,2
+15,YES,F001_N2_23,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group White.
+Nobody in group Oak is verified.
+Nobody in group Rose is registered.
+All members of group Navy are also members of group Rose.
+All members of group Oak are registered.
+All members of group White are verified.
+Nobody in group White is enrolled.
+All members of group Hazel are also members of group Oak.
+All members of group Rose are enrolled.
+Claim: Ella is verified.
+Answer:",N2,2,3
+16,NO,F001_N2_24,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group White.
+Nobody in group White is verified.
+Nobody in group Oak is registered.
+All members of group Navy are also members of group Rose.
+All members of group White are registered.
+All members of group Rose are verified.
+Nobody in group Rose is enrolled.
+All members of group Hazel are also members of group Oak.
+All members of group Oak are enrolled.
+Claim: Ella is verified.
+Answer:",N2,2,4
+17,UNKNOWN,F001_N2_25,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group White.
+Nobody in group Oak is verified.
+Nobody in group White is registered.
+All members of group Navy are also members of group Rose.
+All members of group Oak are registered.
+All members of group Rose are verified.
+Nobody in group Rose is enrolled.
+All members of group Hazel are also members of group Oak.
+All members of group White are enrolled.
+Claim: Ella is verified.
+Answer:",N2,2,5
+18,UNKNOWN,F001_N2_30,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group White.
+Nobody in group Rose is verified.
+Nobody in group White is registered.
+All members of group Navy are also members of group Oak.
+All members of group Rose are registered.
+All members of group Oak are verified.
+Nobody in group Oak is enrolled.
+All members of group Hazel are also members of group Rose.
+All members of group White are enrolled.
+Claim: Ella is verified.
+Answer:",N2,3,0
+19,YES,F001_N2_31,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group White.
+Nobody in group Rose is verified.
+Nobody in group Oak is registered.
+All members of group Navy are also members of group Oak.
+All members of group Rose are registered.
+All members of group White are verified.
+Nobody in group White is enrolled.
+All members of group Hazel are also members of group Rose.
+All members of group Oak are enrolled.
+Claim: Ella is verified.
+Answer:",N2,3,1
+20,NO,F001_N2_32,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group White.
+Nobody in group White is verified.
+Nobody in group Rose is registered.
+All members of group Navy are also members of group Oak.
+All members of group White are registered.
+All members of group Oak are verified.
+Nobody in group Oak is enrolled.
+All members of group Hazel are also members of group Rose.
+All members of group Rose are enrolled.
+Claim: Ella is verified.
+Answer:",N2,3,2
+21,YES,F001_N2_33,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group White.
+Nobody in group Oak is verified.
+Nobody in group Rose is registered.
+All members of group Navy are also members of group Oak.
+All members of group Oak are registered.
+All members of group White are verified.
+Nobody in group White is enrolled.
+All members of group Hazel are also members of group Rose.
+All members of group Rose are enrolled.
+Claim: Ella is verified.
+Answer:",N2,3,3
+22,NO,F001_N2_34,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group White.
+Nobody in group White is verified.
+Nobody in group Oak is registered.
+All members of group Navy are also members of group Oak.
+All members of group White are registered.
+All members of group Rose are verified.
+Nobody in group Rose is enrolled.
+All members of group Hazel are also members of group Rose.
+All members of group Oak are enrolled.
+Claim: Ella is verified.
+Answer:",N2,3,4
+23,UNKNOWN,F001_N2_35,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group White.
+Nobody in group Oak is verified.
+Nobody in group White is registered.
+All members of group Navy are also members of group Oak.
+All members of group Oak are registered.
+All members of group Rose are verified.
+Nobody in group Rose is enrolled.
+All members of group Hazel are also members of group Rose.
+All members of group White are enrolled.
+Claim: Ella is verified.
+Answer:",N2,3,5
+24,YES,F001_N2_40,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group Oak.
+Nobody in group Rose is verified.
+Nobody in group White is registered.
+All members of group Navy are also members of group Rose.
+All members of group Rose are registered.
+All members of group Oak are verified.
+Nobody in group Oak is enrolled.
+All members of group Hazel are also members of group White.
+All members of group White are enrolled.
+Claim: Ella is verified.
+Answer:",N2,4,0
+25,UNKNOWN,F001_N2_41,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group Oak.
+Nobody in group Rose is verified.
+Nobody in group Oak is registered.
+All members of group Navy are also members of group Rose.
+All members of group Rose are registered.
+All members of group White are verified.
+Nobody in group White is enrolled.
+All members of group Hazel are also members of group White.
+All members of group Oak are enrolled.
+Claim: Ella is verified.
+Answer:",N2,4,1
+26,YES,F001_N2_42,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group Oak.
+Nobody in group White is verified.
+Nobody in group Rose is registered.
+All members of group Navy are also members of group Rose.
+All members of group White are registered.
+All members of group Oak are verified.
+Nobody in group Oak is enrolled.
+All members of group Hazel are also members of group White.
+All members of group Rose are enrolled.
+Claim: Ella is verified.
+Answer:",N2,4,2
+27,NO,F001_N2_43,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group Oak.
+Nobody in group Oak is verified.
+Nobody in group Rose is registered.
+All members of group Navy are also members of group Rose.
+All members of group Oak are registered.
+All members of group White are verified.
+Nobody in group White is enrolled.
+All members of group Hazel are also members of group White.
+All members of group Rose are enrolled.
+Claim: Ella is verified.
+Answer:",N2,4,3
+28,UNKNOWN,F001_N2_44,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group Oak.
+Nobody in group White is verified.
+Nobody in group Oak is registered.
+All members of group Navy are also members of group Rose.
+All members of group White are registered.
+All members of group Rose are verified.
+Nobody in group Rose is enrolled.
+All members of group Hazel are also members of group White.
+All members of group Oak are enrolled.
+Claim: Ella is verified.
+Answer:",N2,4,4
+29,NO,F001_N2_45,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group Oak.
+Nobody in group Oak is verified.
+Nobody in group White is registered.
+All members of group Navy are also members of group Rose.
+All members of group Oak are registered.
+All members of group Rose are verified.
+Nobody in group Rose is enrolled.
+All members of group Hazel are also members of group White.
+All members of group White are enrolled.
+Claim: Ella is verified.
+Answer:",N2,4,5
+30,YES,F001_N2_50,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group Oak.
+Nobody in group Rose is verified.
+Nobody in group White is registered.
+All members of group Navy are also members of group White.
+All members of group Rose are registered.
+All members of group Oak are verified.
+Nobody in group Oak is enrolled.
+All members of group Hazel are also members of group Rose.
+All members of group White are enrolled.
+Claim: Ella is verified.
+Answer:",N2,5,0
+31,UNKNOWN,F001_N2_51,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group Oak.
+Nobody in group Rose is verified.
+Nobody in group Oak is registered.
+All members of group Navy are also members of group White.
+All members of group Rose are registered.
+All members of group White are verified.
+Nobody in group White is enrolled.
+All members of group Hazel are also members of group Rose.
+All members of group Oak are enrolled.
+Claim: Ella is verified.
+Answer:",N2,5,1
+32,YES,F001_N2_52,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group Oak.
+Nobody in group White is verified.
+Nobody in group Rose is registered.
+All members of group Navy are also members of group White.
+All members of group White are registered.
+All members of group Oak are verified.
+Nobody in group Oak is enrolled.
+All members of group Hazel are also members of group Rose.
+All members of group Rose are enrolled.
+Claim: Ella is verified.
+Answer:",N2,5,2
+33,NO,F001_N2_53,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group Oak.
+Nobody in group Oak is verified.
+Nobody in group Rose is registered.
+All members of group Navy are also members of group White.
+All members of group Oak are registered.
+All members of group White are verified.
+Nobody in group White is enrolled.
+All members of group Hazel are also members of group Rose.
+All members of group Rose are enrolled.
+Claim: Ella is verified.
+Answer:",N2,5,3
+34,UNKNOWN,F001_N2_54,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group Oak.
+Nobody in group White is verified.
+Nobody in group Oak is registered.
+All members of group Navy are also members of group White.
+All members of group White are registered.
+All members of group Rose are verified.
+Nobody in group Rose is enrolled.
+All members of group Hazel are also members of group Rose.
+All members of group Oak are enrolled.
+Claim: Ella is verified.
+Answer:",N2,5,4
+35,NO,F001_N2_55,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group Oak.
+Nobody in group Oak is verified.
+Nobody in group White is registered.
+All members of group Navy are also members of group White.
+All members of group Oak are registered.
+All members of group Rose are verified.
+Nobody in group Rose is enrolled.
+All members of group Hazel are also members of group Rose.
+All members of group White are enrolled.
+Claim: Ella is verified.
+Answer:",N2,5,5
+0,YES,F001_R_00,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group Pearl.
+Nobody in group Pearl is verified.
+Nobody in group Red is registered.
+All members of group Navy are also members of group Red.
+All members of group Pearl are registered.
+All members of group Lake are verified.
+Nobody in group Lake is enrolled.
+All members of group Hazel are also members of group Lake.
+All members of group Red are enrolled.
+Claim: Ella is registered.
+Answer:",R,0,0
+1,YES,F001_R_01,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group Pearl.
+Nobody in group Pearl is verified.
+Nobody in group Lake is registered.
+All members of group Navy are also members of group Red.
+All members of group Pearl are registered.
+All members of group Red are verified.
+Nobody in group Red is enrolled.
+All members of group Hazel are also members of group Lake.
+All members of group Lake are enrolled.
+Claim: Ella is registered.
+Answer:",R,0,1
+2,NO,F001_R_02,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group Pearl.
+Nobody in group Red is verified.
+Nobody in group Pearl is registered.
+All members of group Navy are also members of group Red.
+All members of group Red are registered.
+All members of group Lake are verified.
+Nobody in group Lake is enrolled.
+All members of group Hazel are also members of group Lake.
+All members of group Pearl are enrolled.
+Claim: Ella is registered.
+Answer:",R,0,2
+3,NO,F001_R_03,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group Pearl.
+Nobody in group Lake is verified.
+Nobody in group Pearl is registered.
+All members of group Navy are also members of group Red.
+All members of group Lake are registered.
+All members of group Red are verified.
+Nobody in group Red is enrolled.
+All members of group Hazel are also members of group Lake.
+All members of group Pearl are enrolled.
+Claim: Ella is registered.
+Answer:",R,0,3
+4,UNKNOWN,F001_R_04,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group Pearl.
+Nobody in group Red is verified.
+Nobody in group Lake is registered.
+All members of group Navy are also members of group Red.
+All members of group Red are registered.
+All members of group Pearl are verified.
+Nobody in group Pearl is enrolled.
+All members of group Hazel are also members of group Lake.
+All members of group Lake are enrolled.
+Claim: Ella is registered.
+Answer:",R,0,4
+5,UNKNOWN,F001_R_05,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group Pearl.
+Nobody in group Lake is verified.
+Nobody in group Red is registered.
+All members of group Navy are also members of group Red.
+All members of group Lake are registered.
+All members of group Pearl are verified.
+Nobody in group Pearl is enrolled.
+All members of group Hazel are also members of group Lake.
+All members of group Red are enrolled.
+Claim: Ella is registered.
+Answer:",R,0,5
+6,YES,F001_R_10,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group Pearl.
+Nobody in group Pearl is verified.
+Nobody in group Red is registered.
+All members of group Navy are also members of group Lake.
+All members of group Pearl are registered.
+All members of group Lake are verified.
+Nobody in group Lake is enrolled.
+All members of group Hazel are also members of group Red.
+All members of group Red are enrolled.
+Claim: Ella is registered.
+Answer:",R,1,0
+7,YES,F001_R_11,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group Pearl.
+Nobody in group Pearl is verified.
+Nobody in group Lake is registered.
+All members of group Navy are also members of group Lake.
+All members of group Pearl are registered.
+All members of group Red are verified.
+Nobody in group Red is enrolled.
+All members of group Hazel are also members of group Red.
+All members of group Lake are enrolled.
+Claim: Ella is registered.
+Answer:",R,1,1
+8,NO,F001_R_12,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group Pearl.
+Nobody in group Red is verified.
+Nobody in group Pearl is registered.
+All members of group Navy are also members of group Lake.
+All members of group Red are registered.
+All members of group Lake are verified.
+Nobody in group Lake is enrolled.
+All members of group Hazel are also members of group Red.
+All members of group Pearl are enrolled.
+Claim: Ella is registered.
+Answer:",R,1,2
+9,NO,F001_R_13,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group Pearl.
+Nobody in group Lake is verified.
+Nobody in group Pearl is registered.
+All members of group Navy are also members of group Lake.
+All members of group Lake are registered.
+All members of group Red are verified.
+Nobody in group Red is enrolled.
+All members of group Hazel are also members of group Red.
+All members of group Pearl are enrolled.
+Claim: Ella is registered.
+Answer:",R,1,3
+10,UNKNOWN,F001_R_14,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group Pearl.
+Nobody in group Red is verified.
+Nobody in group Lake is registered.
+All members of group Navy are also members of group Lake.
+All members of group Red are registered.
+All members of group Pearl are verified.
+Nobody in group Pearl is enrolled.
+All members of group Hazel are also members of group Red.
+All members of group Lake are enrolled.
+Claim: Ella is registered.
+Answer:",R,1,4
+11,UNKNOWN,F001_R_15,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group Pearl.
+Nobody in group Lake is verified.
+Nobody in group Red is registered.
+All members of group Navy are also members of group Lake.
+All members of group Lake are registered.
+All members of group Pearl are verified.
+Nobody in group Pearl is enrolled.
+All members of group Hazel are also members of group Red.
+All members of group Red are enrolled.
+Claim: Ella is registered.
+Answer:",R,1,5
+12,NO,F001_R_20,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group Red.
+Nobody in group Pearl is verified.
+Nobody in group Red is registered.
+All members of group Navy are also members of group Pearl.
+All members of group Pearl are registered.
+All members of group Lake are verified.
+Nobody in group Lake is enrolled.
+All members of group Hazel are also members of group Lake.
+All members of group Red are enrolled.
+Claim: Ella is registered.
+Answer:",R,2,0
+13,UNKNOWN,F001_R_21,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group Red.
+Nobody in group Pearl is verified.
+Nobody in group Lake is registered.
+All members of group Navy are also members of group Pearl.
+All members of group Pearl are registered.
+All members of group Red are verified.
+Nobody in group Red is enrolled.
+All members of group Hazel are also members of group Lake.
+All members of group Lake are enrolled.
+Claim: Ella is registered.
+Answer:",R,2,1
+14,YES,F001_R_22,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group Red.
+Nobody in group Red is verified.
+Nobody in group Pearl is registered.
+All members of group Navy are also members of group Pearl.
+All members of group Red are registered.
+All members of group Lake are verified.
+Nobody in group Lake is enrolled.
+All members of group Hazel are also members of group Lake.
+All members of group Pearl are enrolled.
+Claim: Ella is registered.
+Answer:",R,2,2
+15,UNKNOWN,F001_R_23,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group Red.
+Nobody in group Lake is verified.
+Nobody in group Pearl is registered.
+All members of group Navy are also members of group Pearl.
+All members of group Lake are registered.
+All members of group Red are verified.
+Nobody in group Red is enrolled.
+All members of group Hazel are also members of group Lake.
+All members of group Pearl are enrolled.
+Claim: Ella is registered.
+Answer:",R,2,3
+16,YES,F001_R_24,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group Red.
+Nobody in group Red is verified.
+Nobody in group Lake is registered.
+All members of group Navy are also members of group Pearl.
+All members of group Red are registered.
+All members of group Pearl are verified.
+Nobody in group Pearl is enrolled.
+All members of group Hazel are also members of group Lake.
+All members of group Lake are enrolled.
+Claim: Ella is registered.
+Answer:",R,2,4
+17,NO,F001_R_25,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group Red.
+Nobody in group Lake is verified.
+Nobody in group Red is registered.
+All members of group Navy are also members of group Pearl.
+All members of group Lake are registered.
+All members of group Pearl are verified.
+Nobody in group Pearl is enrolled.
+All members of group Hazel are also members of group Lake.
+All members of group Red are enrolled.
+Claim: Ella is registered.
+Answer:",R,2,5
+18,NO,F001_R_30,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group Red.
+Nobody in group Pearl is verified.
+Nobody in group Red is registered.
+All members of group Navy are also members of group Lake.
+All members of group Pearl are registered.
+All members of group Lake are verified.
+Nobody in group Lake is enrolled.
+All members of group Hazel are also members of group Pearl.
+All members of group Red are enrolled.
+Claim: Ella is registered.
+Answer:",R,3,0
+19,UNKNOWN,F001_R_31,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group Red.
+Nobody in group Pearl is verified.
+Nobody in group Lake is registered.
+All members of group Navy are also members of group Lake.
+All members of group Pearl are registered.
+All members of group Red are verified.
+Nobody in group Red is enrolled.
+All members of group Hazel are also members of group Pearl.
+All members of group Lake are enrolled.
+Claim: Ella is registered.
+Answer:",R,3,1
+20,YES,F001_R_32,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group Red.
+Nobody in group Red is verified.
+Nobody in group Pearl is registered.
+All members of group Navy are also members of group Lake.
+All members of group Red are registered.
+All members of group Lake are verified.
+Nobody in group Lake is enrolled.
+All members of group Hazel are also members of group Pearl.
+All members of group Pearl are enrolled.
+Claim: Ella is registered.
+Answer:",R,3,2
+21,UNKNOWN,F001_R_33,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group Red.
+Nobody in group Lake is verified.
+Nobody in group Pearl is registered.
+All members of group Navy are also members of group Lake.
+All members of group Lake are registered.
+All members of group Red are verified.
+Nobody in group Red is enrolled.
+All members of group Hazel are also members of group Pearl.
+All members of group Pearl are enrolled.
+Claim: Ella is registered.
+Answer:",R,3,3
+22,YES,F001_R_34,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group Red.
+Nobody in group Red is verified.
+Nobody in group Lake is registered.
+All members of group Navy are also members of group Lake.
+All members of group Red are registered.
+All members of group Pearl are verified.
+Nobody in group Pearl is enrolled.
+All members of group Hazel are also members of group Pearl.
+All members of group Lake are enrolled.
+Claim: Ella is registered.
+Answer:",R,3,4
+23,NO,F001_R_35,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group Red.
+Nobody in group Lake is verified.
+Nobody in group Red is registered.
+All members of group Navy are also members of group Lake.
+All members of group Lake are registered.
+All members of group Pearl are verified.
+Nobody in group Pearl is enrolled.
+All members of group Hazel are also members of group Pearl.
+All members of group Red are enrolled.
+Claim: Ella is registered.
+Answer:",R,3,5
+24,UNKNOWN,F001_R_40,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group Lake.
+Nobody in group Pearl is verified.
+Nobody in group Red is registered.
+All members of group Navy are also members of group Pearl.
+All members of group Pearl are registered.
+All members of group Lake are verified.
+Nobody in group Lake is enrolled.
+All members of group Hazel are also members of group Red.
+All members of group Red are enrolled.
+Claim: Ella is registered.
+Answer:",R,4,0
+25,NO,F001_R_41,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group Lake.
+Nobody in group Pearl is verified.
+Nobody in group Lake is registered.
+All members of group Navy are also members of group Pearl.
+All members of group Pearl are registered.
+All members of group Red are verified.
+Nobody in group Red is enrolled.
+All members of group Hazel are also members of group Red.
+All members of group Lake are enrolled.
+Claim: Ella is registered.
+Answer:",R,4,1
+26,UNKNOWN,F001_R_42,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group Lake.
+Nobody in group Red is verified.
+Nobody in group Pearl is registered.
+All members of group Navy are also members of group Pearl.
+All members of group Red are registered.
+All members of group Lake are verified.
+Nobody in group Lake is enrolled.
+All members of group Hazel are also members of group Red.
+All members of group Pearl are enrolled.
+Claim: Ella is registered.
+Answer:",R,4,2
+27,YES,F001_R_43,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group Lake.
+Nobody in group Lake is verified.
+Nobody in group Pearl is registered.
+All members of group Navy are also members of group Pearl.
+All members of group Lake are registered.
+All members of group Red are verified.
+Nobody in group Red is enrolled.
+All members of group Hazel are also members of group Red.
+All members of group Pearl are enrolled.
+Claim: Ella is registered.
+Answer:",R,4,3
+28,NO,F001_R_44,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group Lake.
+Nobody in group Red is verified.
+Nobody in group Lake is registered.
+All members of group Navy are also members of group Pearl.
+All members of group Red are registered.
+All members of group Pearl are verified.
+Nobody in group Pearl is enrolled.
+All members of group Hazel are also members of group Red.
+All members of group Lake are enrolled.
+Claim: Ella is registered.
+Answer:",R,4,4
+29,YES,F001_R_45,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group Lake.
+Nobody in group Lake is verified.
+Nobody in group Red is registered.
+All members of group Navy are also members of group Pearl.
+All members of group Lake are registered.
+All members of group Pearl are verified.
+Nobody in group Pearl is enrolled.
+All members of group Hazel are also members of group Red.
+All members of group Red are enrolled.
+Claim: Ella is registered.
+Answer:",R,4,5
+30,UNKNOWN,F001_R_50,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group Lake.
+Nobody in group Pearl is verified.
+Nobody in group Red is registered.
+All members of group Navy are also members of group Red.
+All members of group Pearl are registered.
+All members of group Lake are verified.
+Nobody in group Lake is enrolled.
+All members of group Hazel are also members of group Pearl.
+All members of group Red are enrolled.
+Claim: Ella is registered.
+Answer:",R,5,0
+31,NO,F001_R_51,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group Lake.
+Nobody in group Pearl is verified.
+Nobody in group Lake is registered.
+All members of group Navy are also members of group Red.
+All members of group Pearl are registered.
+All members of group Red are verified.
+Nobody in group Red is enrolled.
+All members of group Hazel are also members of group Pearl.
+All members of group Lake are enrolled.
+Claim: Ella is registered.
+Answer:",R,5,1
+32,UNKNOWN,F001_R_52,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group Lake.
+Nobody in group Red is verified.
+Nobody in group Pearl is registered.
+All members of group Navy are also members of group Red.
+All members of group Red are registered.
+All members of group Lake are verified.
+Nobody in group Lake is enrolled.
+All members of group Hazel are also members of group Pearl.
+All members of group Pearl are enrolled.
+Claim: Ella is registered.
+Answer:",R,5,2
+33,YES,F001_R_53,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group Lake.
+Nobody in group Lake is verified.
+Nobody in group Pearl is registered.
+All members of group Navy are also members of group Red.
+All members of group Lake are registered.
+All members of group Red are verified.
+Nobody in group Red is enrolled.
+All members of group Hazel are also members of group Pearl.
+All members of group Pearl are enrolled.
+Claim: Ella is registered.
+Answer:",R,5,3
+34,NO,F001_R_54,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group Lake.
+Nobody in group Red is verified.
+Nobody in group Lake is registered.
+All members of group Navy are also members of group Red.
+All members of group Red are registered.
+All members of group Pearl are verified.
+Nobody in group Pearl is enrolled.
+All members of group Hazel are also members of group Pearl.
+All members of group Lake are enrolled.
+Claim: Ella is registered.
+Answer:",R,5,4
+35,YES,F001_R_55,1,"John is a member of group Hazel.
+Alan is a member of group Navy.
+Ella is a member of group Dawn.
+All members of group Dawn are also members of group Lake.
+Nobody in group Lake is verified.
+Nobody in group Red is registered.
+All members of group Navy are also members of group Red.
+All members of group Lake are registered.
+All members of group Pearl are verified.
+Nobody in group Pearl is enrolled.
+All members of group Hazel are also members of group Pearl.
+All members of group Red are enrolled.
+Claim: Ella is registered.
+Answer:",R,5,5

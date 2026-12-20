@@ -1,0 +1,52 @@
+[
+ {
+  "file": "v11_context/outputs/esplorazione/Qwen3-8B/contrasti_layer.csv",
+  "bytes": 10151829,
+  "sha256": "53890c3afedcd771ac91ace346fa18750a1e4db643e77bac3ebf6cd070c97d46"
+ },
+ {
+  "file": "v11_6_v11_7_invariance/outputs_v11_7/strati.csv",
+  "bytes": 8742194,
+  "sha256": "413fbcc08de95000df848ab79db6e7e83223e2a1fe778174c0b7d8c99ad85a96"
+ },
+ {
+  "file": "v11_8_resonance/outputs/storie.csv",
+  "bytes": 5022844,
+  "sha256": "833cd74a19824a2e24268d3f9b422e2fa704229d1ec076c58094b1393c870699"
+ },
+ {
+  "file": "v11_8_resonance/outputs/strati.csv",
+  "bytes": 23183259,
+  "sha256": "ba750e028323ebf917c7a7ec4263569ca20a0d276db384157e272deca7cf26a0"
+ },
+ {
+  "file": "v11_9_composition/outputs/strati.csv",
+  "bytes": 17764732,
+  "sha256": "689ddf9b84da71f9c34eeb80eb33fbe247bd8744dc39ddc140fd2061f4c72234"
+ },
+ {
+  "file": "v12_0_single_signature/outputs/token.json",
+  "bytes": 6981477,
+  "sha256": "106d9e2391ff1ef728d64e8feee83a1b1b8d157268f4893dbd0b0c5691dda72e"
+ },
+ {
+  "file": "v12_1_relations/outputs/token.json",
+  "bytes": 17279425,
+  "sha256": "442a5e56203e464d7d95da22d85effdb03adfa1eedd9006116c141ae0122a12f"
+ },
+ {
+  "file": "v12_1_relations/outputs/stimoli.csv",
+  "bytes": 10398710,
+  "sha256": "521cd624e432d31db4338b51fbc68220bc45512f3d083c28a1760e61b8180850"
+ },
+ {
+  "file": "v12_1_relations/verification_12_1_1/token.json",
+  "bytes": 17279425,
+  "sha256": "442a5e56203e464d7d95da22d85effdb03adfa1eedd9006116c141ae0122a12f"
+ },
+ {
+  "file": "v12_1_relations/verification_12_1_1/stimoli.csv",
+  "bytes": 10398710,
+  "sha256": "521cd624e432d31db4338b51fbc68220bc45512f3d083c28a1760e61b8180850"
+ }
+]

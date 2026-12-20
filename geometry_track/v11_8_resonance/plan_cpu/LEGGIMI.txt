@@ -1,0 +1,29 @@
+IndetBench v11.8 | Piano e rianalisi v11.1 | Solo CPU
+Questo archivio contiene la verifica dei dati di partenza. Il notebook incorpora già tutto il necessario.
+Apri prima il grafico angoli_v111.png. Il file riepilogo_v111.csv riporta gli stessi dati e la fascia 21–36.
+
+1. Sequenza unica con le stesse 50 coppie
+In sequenza50_v111.csv ogni riga riassume una fascia e un confronto. Le 50 coppie sono state inserite nello stesso testo di 100 schede.
+Per ciascuna storia, la coppia isolata e quella inclusa nella sequenza hanno lo stesso ordine interno. Si legge la fine di ogni scheda.
+Si mediano prima gli strati, i due versi della sequenza e i due ordini interni alla coppia, poi le 50 storie.
+La colonna ridotte conta le storie in cui diminuisce l'apertura media. La riduzione percentuale è 100 × (1 − media in sequenza / media da sola).
+V1 ha B falsa e C vera. In V3 C è ignota con B falsa. In V2 B è vera e C falsa. La congiunzione rimane falsa nei tre casi.
+V1–V2 mostra che l'angolo si riduce anche con entrambi i predicati determinati. Cambiano entrambi i predicati, quindi è un confronto descrittivo.
+Le coppie nello stesso testo condividono il contesto. Non si trattano come 50 repliche indipendenti per un test di significatività.
+Il file sequenza50_ordini_v111.csv conserva le misure suddivise per storia, ordine interno ed esterno e posizione.
+
+2. Bersaglio finale in richieste separate
+Questa misura usa una diversa posizione di lettura. Non confrontare direttamente i valori assoluti delle aperture con quelli della sequenza unica.
+Qwen3-8B, esperimento precedente v11.1, braccio v11, formato singole, coppia V1–V3.
+Per k pari a 2, 5, 10 e 20 il bersaglio era preceduto da k meno una scheda V1. Il controllo mescolava le parole.
+Le medie sono calcolate prima entro storia sugli strati della fascia e sugli ordini presenti, poi sulle 50 storie.
+Le aperture sono in gradi fra stati pre-risposta. Differenza equivale ad apertura_gruppo meno apertura_controllo.
+Gli intervalli percentile al 95% della differenza usano 10.000 campioni appaiati per storia. Sono descrittivi e puntuali.
+H3 è la rotazione dello spostamento V3−V1 rispetto all'isolato con problemi meno quella con testo mescolato.
+Il criterio storico NO_identico non era soddisfatto in queste righe. Le aperture comprendono tutte le 50 storie.
+Il calo dell'angolo è presente anche nel controllo. Da solo non isola l'effetto specifico dell'indeterminatezza.
+
+Il piano v11.8 riguarda 66 bersagli già studiati, distinti dalle 50 storie precedenti. Le prime 4 storie servono al collaudo.
+La colonna anomalia individua i 12 casi della verifica che ricadono nei 33 dell'intera coorte primaria da 134 storie.
+Le colonne rif_U e rif_P contengono i punteggi storici su B negli strati 21–36. Nessuna nuova inferenza Qwen figura qui.
+Per il nuovo esperimento leggi protocollo.json. SHA256.json elenca gli hash delle altre voci.

@@ -1,0 +1,65 @@
+INDETBENCH    /    v12.1    /    VERIFICA CPU DEL 19 DICEMBRE 2026
+
+Il documento IndetBench_v12_1_Risultati.pdf presenta i risultati. La correzione
+12.1.1 riguarda l'analisi per fascia. Conserva il piano e l'acquisizione v12.1.
+
+DATI DI ORIGINE
+IndetBench_v12_1_COMPLETO_72_20261219T083733472732Z.zip
+SHA-256    351f34263c0c1df50574ee6a28745d819b648eded11b2956b52ac140279c5a55
+Piano      77d5340b190945df
+Modello    Qwen/Qwen3-8B
+Copertura  72 famiglie × 36 configurazioni × 7 versioni = 18.144 testi distinti
+
+Tutti i 26 file elencati nel manifest iniziale hanno superato la verifica SHA-256.
+La cartella originale/ conserva il manifest iniziale e la vecchia fasce.csv.
+Gli altri 25 file iniziali sono identici e si trovano alla radice. Il nuovo
+SHA256.json copre ogni file del pacchetto eccetto se stesso. LEGGIMI.txt è
+la guida dell'acquisizione iniziale. Il log della verifica prima della correzione
+è in originale/verifica.log.
+
+CORREZIONE
+La selezione delle fasce si fermava all'ultimo strato disponibile anche quando
+il limite superiore era 20. Quindi la vecchia fascia 1–20 duplicava 1–36.
+Nella nuova fasce.csv cambiano 206 righe su 216 per 1–20. Gli originali primi
+senza pareggi in tutte le modifiche P, Q e N scendono da 84 a 14 su 2.592.
+Restano 96 per 21–36 e 84 per 1–36. Le tre prove principali restano invariate.
+La tabella è stata ricalcolata dai coseni in misure.npz e controllata anche
+con una selezione esplicita degli indici. In fasce.csv il campo stabili_tutte
+è ripetuto nelle righe P, Q e N. Per sommarlo usare una sola vista per fascia.
+Il confronto congiunto riguarda le stesse configurazioni nelle tre versioni.
+Le probabilità di riconoscimento nelle versioni sono dipendenti.
+
+COME RIPRODURRE IL RICALCOLO
+Conservare il file ZIP. Estrarre i due script nella stessa cartella dello ZIP.
+Usare Python 3 con NumPy e pandas. Eseguire i comandi separatamente.
+
+python verifica_cpu.py IndetBench_v12_1_Verifica.zip verifica
+python riesame.py IndetBench_v12_1_Verifica.zip riesame
+
+Il primo comando richiede una nuova cartella di destinazione. Ricostruisce il
+piano e le dieci tabelle di analisi. Il secondo esegue un calcolo indipendente.
+Rilegge i ruoli dai testi, ricostruisce i tre test, i confronti esplorativi e
+le fasce. Le ultime cifre decimali possono cambiare con l'ordine delle somme.
+Si può passare lo ZIP originale anche a entrambi gli script.
+Il notebook IndetBench_v12_1_1_Relazioni.ipynb è predisposto su RILEGGI_CPU
+per chi vuole ripartire dai blocchi vettoriali su Drive. I vettori completi
+sono esterni allo ZIP. Il controllo qui svolto parte dai coseni e dalle
+proiezioni esportati. Per la correzione delle fasce non serve rilanciare Qwen.
+
+LETTURA DELLE MISURE
+Le proiezioni usano l'asse v12.0 costruito escludendo le catene. Le domande
+sono state presentate singolarmente. La graduatoria si costruisce dopo la
+lettura di ciascun testo. T1 e T2 confrontano UNKNOWN, NO e YES in ogni terna.
+T3 confronta due assegnazioni di relazioni nell'insieme dei candidati con lo
+stesso esito per la persona della domanda. Le persone non interrogate cambiano
+ruolo nell'alternativa. T3 non supera il criterio stabilito.
+
+primari.csv e analisi/primari_indipendenti.csv riportano le tre prove sullo
+stesso campione, con correzione Holm su tre confronti unilaterali. Le 72
+famiglie sono le unità statistiche. Le verifiche aggiuntive sono esplorative.
+analisi/testa_a_testa.csv misura quante volte UNKNOWN supera l'altra etichetta.
+analisi/secondari.csv distingue i margini medi dalle differenze nelle quote
+dei primi posti fra tre. analisi/fasce_sintesi.csv contiene i totali corretti.
+Le tabelle sul primo token descrivono il token più probabile al passo iniziale.
+Il massimo ristretto a tre etichette è un ulteriore indicatore separato.
+Non ci sono continuazioni che permettano di misurare la risposta finale.

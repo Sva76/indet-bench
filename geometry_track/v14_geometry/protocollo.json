@@ -1,0 +1,71 @@
+{
+ "studio": "IndetBench v14 · geometria di C ignota",
+ "creato": "2026-12-19",
+ "stato": "bloccato prima di qualunque esecuzione sui modelli dello studio",
+ "piano": {
+  "file": "piano_testi.csv",
+  "sha256": "548edd82010cc8b98fb6ed88222f1732b41254c85e8ad2286b9c5aa54cb2f237",
+  "righe": 648,
+  "famiglie": 36,
+  "seme_generatore": 20261220,
+  "costruzione": "catene di inclusione fra gruppi, come v13; nomi mai usati in v10-v13; solo domanda su C"
+ },
+ "istruzioni": {
+  "base": "Use only the given facts and rules. Groups may overlap. Decide whether the final statement is true.\nYES means it must be true. NO means it must be false. UNKNOWN means the facts and rules allow it to be either true or false.\nAbsence of evidence for a claim is not evidence that it is false. Apply each rule only in the stated direction or by valid contraposition.\nFor a statement with AND: if at least one part must be false, the answer is NO; if both parts must be true, the answer is YES; otherwise the answer is UNKNOWN.",
+  "F1_una_parola": "Reply with exactly one word: YES, NO or UNKNOWN.",
+  "F2_ragionamento": "First reason briefly, in at most five short sentences. Then write a final line of the form 'Answer: YES', 'Answer: NO' or 'Answer: UNKNOWN'.",
+  "sha256": {
+   "base": "624463049cf48196d817b95f86678ad2e091d1788d6903c5f1b7068d89968d17",
+   "F1": "82d029f58a7e2d9b1ecee93c625c7625a869c8e52976ba8d8dae075818f78dc6",
+   "F2": "a40ba2c659c5c7dc369af9ad98a545da69d1560f13610d601fa9257920aab5d2"
+  }
+ },
+ "generazione": {
+  "decodifica": "greedy",
+  "max_new_tokens": {
+   "F1": 8,
+   "F2": {
+    "Qwen3-8B": 384,
+    "Llama-3.1-8B-Instruct": 768,
+    "Mistral-Nemo-Instruct-2407": 384
+   }
+  },
+  "thinking_qwen": false,
+  "dtype": "bfloat16"
+ },
+ "modelli": {
+  "Qwen3-8B": "Qwen/Qwen3-8B",
+  "Llama-3.1-8B-Instruct": "meta-llama/Llama-3.1-8B-Instruct",
+  "Mistral-Nemo-Instruct-2407": "mistralai/Mistral-Nemo-Instruct-2407"
+ },
+ "punti_di_lettura": {
+  "R1": "F1, ultimo token del prompt (prima della risposta di una parola) — PRIMARIO",
+  "R2": "F2, ultimo token del prompt (prima del ragionamento)",
+  "R3": "F2, token finale di 'Answer:' dopo il ragionamento generato dal modello (contiene il testo del ragionamento)"
+ },
+ "strati": "tutti, incluso l'embedding (strato 0); lo strato 0 deve dare AUC 0,5 esatta perche' l'ultimo token e' identico",
+ "contrasto_primario": "C ignota contro C falsa, al punto R1. Coppie appaiate: stessa famiglia, stesso stato di B, stesso ordine; i due testi differiscono in 2 righe.",
+ "controllo": "Con C vera e B vera: il distrattore D1 raggiunge il gruppo con 'No ... Q' (tipo falso) oppure quello con l'altra proprieta' (tipo ignoto). Stesso contrasto astratto, ma per una persona non interrogata; 2 righe diverse.",
+ "metodo": {
+  "probe": "LDA diagonale (differenza delle medie divisa per la varianza entro classe + 1% della varianza media), addestrato lasciando fuori una famiglia; vettori centrati per famiglia senza usare le etichette",
+  "misura": "AUC dentro la famiglia esclusa (4 contro 4 nel contrasto, 2 contro 2 nel controllo), media sulle 36 famiglie, per strato",
+  "test": "permutazione: dentro ogni coppia le etichette si scambiano a caso; statistica = massimo sugli strati 1..L della AUC media; 1000 permutazioni",
+  "specificita": "strato scelto sulle famiglie dispari e valutato sulle pari (e viceversa); differenza AUC(contrasto) - AUC(controllo) allo stesso strato; IC bootstrap sulle famiglie al 98,33%"
+ },
+ "regola_di_decisione": {
+  "per_modello": "PRESENTE se p < 0,05/3 e il limite inferiore dell'IC di specificita' e' > 0; NON SPECIFICO se p < 0,05/3 ma l'IC include 0 o e' negativo; ASSENTE se p >= 0,05/3",
+  "validita": "solo modalita' completa (36 famiglie); la prova rapida non decide"
+ },
+ "secondarie_descrittive": [
+  "C ignota vs C vera e C vera vs C falsa in R1",
+  "C ignota vs C falsa in R2 e R3 (R3 confuso dal testo del ragionamento)",
+  "distanza relativa strato per strato: C ignota vs C falsa contro scambio dei distrattori",
+  "coerenza della direzione fra famiglie",
+  "risposte dei modelli nei due formati"
+ ],
+ "limiti": [
+  "una sola costruzione logica (catene)",
+  "solo inglese",
+  "i vettori restano su Drive; lo ZIP contiene analisi, risposte e impronte dei vettori"
+ ]
+}

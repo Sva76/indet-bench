@@ -1,0 +1,115 @@
+{
+ "modello": "Llama-3.1-8B-Instruct",
+ "revisione": "0e9e39f249a16976918f6564b8830bc894c89659",
+ "AUC_lunghezza_token": 0.462,
+ "H1b_conferma": {
+  "AUC_prova_tutte_le_coppie": 0.892,
+  "CI": [
+   0.86,
+   0.921
+  ],
+  "p": 0.001,
+  "nullo_media": 0.505,
+  "strati_scelti": [
+   18,
+   18
+  ],
+  "AUC_entro_forme_standard": 0.998,
+  "p_entro": 0.001,
+  "curva_strati_prova": [
+   0.487,
+   0.431,
+   0.543,
+   0.536,
+   0.475,
+   0.512,
+   0.497,
+   0.537,
+   0.493,
+   0.503,
+   0.496,
+   0.538,
+   0.532,
+   0.533,
+   0.61,
+   0.813,
+   0.822,
+   0.863,
+   0.892,
+   0.873,
+   0.871,
+   0.858,
+   0.871,
+   0.86,
+   0.858,
+   0.84,
+   0.831,
+   0.824,
+   0.807,
+   0.809,
+   0.806,
+   0.777,
+   0.77
+  ],
+  "coppia_rovesciata": {
+   "AUC": 0.953,
+   "CI": [
+    0.916,
+    0.983
+   ],
+   "p": 0.001,
+   "soglia": 0.0056,
+   "passa": true
+  },
+  "coppia_negazione": {
+   "AUC": 0.996,
+   "CI": [
+    0.99,
+    1.0
+   ],
+   "p": 0.001,
+   "soglia": 0.0056,
+   "passa": true
+  },
+  "coppia_requisito": {
+   "AUC": 0.577,
+   "CI": [
+    0.466,
+    0.671
+   ],
+   "p": 0.1499,
+   "soglia": 0.0167,
+   "passa": false
+  },
+  "tutte_le_coppie_passa": true,
+  "interpretabile": true,
+  "passa": false
+ },
+ "comportamento": {
+  "accuratezza_per_tipo_di_regola": {
+   "E": 0.954,
+   "Ec": 0.056,
+   "N": 0.389,
+   "Nc": 0.435,
+   "NotEvery": 0.667,
+   "NotOne": 0.343,
+   "ReqGP": 0.843,
+   "ReqPG": 0.12,
+   "Sn": 0.747,
+   "Sp": 0.451
+  },
+  "quota_UNKNOWN_per_tipo_di_regola": {
+   "E": 0.046,
+   "Ec": 0.056,
+   "N": 0.608,
+   "Nc": 0.519,
+   "NotEvery": 0.667,
+   "NotOne": 0.611,
+   "ReqGP": 0.13,
+   "ReqPG": 0.12,
+   "Sn": 0.747,
+   "Sp": 0.451
+  }
+ },
+ "minuti_analisi": 1.6
+}

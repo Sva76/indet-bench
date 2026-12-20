@@ -1,0 +1,69 @@
+{
+  "file": "IndetBench_v11_9_COMPLETO_325_20261218T155451551999Z.zip",
+  "sha256": "1788d42f0e39fe5cf8e293cc2fe13bde70b39625e2ec802df69eb4346963d8bf",
+  "hash_verificati": 23,
+  "escluso": "SHA256.json",
+  "CRC": "ok",
+  "piano": "5ce559dd662b70d3",
+  "ordini": 325,
+  "insiemi": 31,
+  "blocchi": 100,
+  "input_verificati": 25320,
+  "token_input": 27552480,
+  "righe_strati": 46800,
+  "angoli_diadi": 190,
+  "angoli_cinquina": 7140,
+  "ambienti": [
+    {
+      "attenzione": "sdpa",
+      "batch": 8,
+      "cuda": "13.0",
+      "gpu": "NVIDIA A100-SXM4-80GB",
+      "librerie": {
+        "accelerate": "1.12.0",
+        "huggingface_hub": "0.36.0",
+        "safetensors": "0.6.2",
+        "sentencepiece": "0.2.1",
+        "tokenizers": "0.22.1",
+        "transformers": "4.57.3"
+      },
+      "numpy": "2.4.6",
+      "precisione": "bfloat16",
+      "python": "3.13.18",
+      "revisione": "b968826d9c46dd6066d109eabc6255188de91218",
+      "torch": "2.14.1+cu130"
+    }
+  ],
+  "secondi_nei_blocchi": 2206.5431469679993,
+  "inizio_ricevute": "20261218T151603574709Z",
+  "fine_ricevute": "20261218T155327947593Z",
+  "proiezioni_per_insieme": 992,
+  "confronti_insiemi_T": 110,
+  "errori_assoluti_massimi": {
+    "scarto_pos": 0.0,
+    "scarto_somma": 0.0,
+    "1-20_ordine_domanda_fatti": 0.0,
+    "1-20_ordine_domanda": 1.4210854715202004e-14,
+    "1-20_insieme_domanda": 1.4210854715202004e-14,
+    "21-36_ordine_domanda_fatti": 0.0,
+    "21-36_ordine_domanda": 1.4210854715202004e-14,
+    "21-36_insieme_domanda": 1.4210854715202004e-14,
+    "1-36_ordine_domanda_fatti": 0.0,
+    "1-36_ordine_domanda": 1.4210854715202004e-14,
+    "1-36_insieme_domanda": 1.4210854715202004e-14,
+    "ordini": 1.4210854715202004e-14,
+    "cinquina": 0.0,
+    "insiemi": 0.0,
+    "proiezioni_da_medie_float32": 2.698805356970979e-08,
+    "angoli_da_medie_float32": 3.808366955126985e-08
+  },
+  "percorsi_crescenti": {
+    "crescente_rel_pos_T": 100,
+    "crescente_rel_pos_L": 89,
+    "crescente_rel_somma_T": 62,
+    "crescente_rel_somma_L": 35,
+    "crescente_proiezione_B_T": 0,
+    "crescente_B_somma_T": 24
+  },
+  "limiti": "Mancano i 100 blocchi di stati individuali. Sono verificati dati presenti, coerenza interna e hash. Nessuna nuova inferenza o ricostruzione integrale dalle attivazioni."
+}

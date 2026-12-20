@@ -1,0 +1,261 @@
+{
+ "modello": "Llama-3.1-8B-Instruct",
+ "revisione": "0e9e39f249a16976918f6564b8830bc894c89659",
+ "token": {
+  "modello": "Llama-3.1-8B-Instruct",
+  "AUC_token_proprieta_chiesta_A": 0.5,
+  "AUC_token_nome_chiesto_B": 0.57,
+  "attenzione": [
+   "AUC_token_nome_chiesto_B"
+  ]
+ },
+ "comportamento": {
+  "A_accuratezza": 0.53,
+  "B_accuratezza_per_forma": {
+   "E": 0.546,
+   "Ec": 0.468,
+   "N": 0.148,
+   "Nc": 0.131,
+   "Sn": 0.711,
+   "Sp": 0.576
+  },
+  "B_quota_UNKNOWN_per_forma": {
+   "E": 0.427,
+   "Ec": 0.468,
+   "N": 0.728,
+   "Nc": 0.691,
+   "Sn": 0.711,
+   "Sp": 0.576
+  },
+  "B_accuratezza_per_profondita": {
+   "1": 0.466,
+   "2": 0.389,
+   "3": 0.435
+  },
+  "B_accuratezza_per_ordine": {
+   "avanti": 0.417,
+   "indietro": 0.403,
+   "misto": 0.47
+  }
+ },
+ "H0": {
+  "AUC_ignoto_contro_determinato": 0.768,
+  "p": 0.001,
+  "strati_scelti": [
+   16,
+   16
+  ],
+  "nullo_media": 0.495,
+  "AUC_ignoto_sopra_YES": 0.857,
+  "CI_YES": [
+   0.816,
+   0.897
+  ],
+  "AUC_ignoto_sopra_NO": 0.68,
+  "CI_NO": [
+   0.633,
+   0.736
+  ],
+  "passa": true,
+  "curva_strati": [
+   0.515,
+   0.489,
+   0.435,
+   0.467,
+   0.475,
+   0.491,
+   0.493,
+   0.504,
+   0.501,
+   0.5,
+   0.501,
+   0.488,
+   0.489,
+   0.559,
+   0.605,
+   0.658,
+   0.768,
+   0.757,
+   0.74,
+   0.731,
+   0.727,
+   0.722,
+   0.716,
+   0.711,
+   0.71,
+   0.708,
+   0.707,
+   0.709,
+   0.708,
+   0.706,
+   0.706,
+   0.703,
+   0.696
+  ]
+ },
+ "H1a": {
+  "accuratezza_6_forme": 0.884,
+  "caso": 0.167,
+  "nullo_media": 0.17,
+  "p": 0.001,
+  "passa": true
+ },
+ "H1b": {
+  "AUC_standard_verso_rovesciate": 0.934,
+  "p1": 0.001,
+  "nullo1": 0.501,
+  "AUC_rovesciate_verso_standard": 0.544,
+  "p2": 0.1998,
+  "nullo2": 0.503,
+  "passa": false
+ },
+ "H2": {
+  "primaria": "1->3",
+  "AUC": 0.533,
+  "p": 0.2268,
+  "nullo_media": 0.498,
+  "passa": false,
+  "matrice": {
+   "1->1": 0.97,
+   "1->2": 0.722,
+   "1->3": 0.533,
+   "2->1": 0.838,
+   "2->2": 0.659,
+   "2->3": 0.515,
+   "3->1": 0.737,
+   "3->2": 0.582,
+   "3->3": 0.58
+  },
+  "CI": {
+   "1->1": [
+    0.955,
+    0.983
+   ],
+   "1->2": [
+    0.667,
+    0.775
+   ],
+   "1->3": [
+    0.451,
+    0.614
+   ],
+   "2->1": [
+    0.813,
+    0.862
+   ],
+   "2->2": [
+    0.618,
+    0.706
+   ],
+   "2->3": [
+    0.437,
+    0.599
+   ],
+   "3->1": [
+    0.713,
+    0.759
+   ],
+   "3->2": [
+    0.501,
+    0.661
+   ],
+   "3->3": [
+    0.487,
+    0.682
+   ]
+  },
+  "differenza_entro_meno_trasferimento": 0.047,
+  "CI_differenza": [
+   -0.047,
+   0.135
+  ]
+ },
+ "H3": {
+  "primaria": "avanti->misto",
+  "AUC": 0.723,
+  "p": 0.001,
+  "nullo_media": 0.497,
+  "passa": true,
+  "matrice": {
+   "avanti->avanti": 0.792,
+   "avanti->indietro": 0.77,
+   "avanti->misto": 0.723,
+   "indietro->avanti": 0.767,
+   "indietro->indietro": 0.789,
+   "indietro->misto": 0.727,
+   "misto->avanti": 0.783,
+   "misto->indietro": 0.796,
+   "misto->misto": 0.744
+  },
+  "CI": {
+   "avanti->avanti": [
+    0.746,
+    0.835
+   ],
+   "avanti->indietro": [
+    0.732,
+    0.809
+   ],
+   "avanti->misto": [
+    0.687,
+    0.758
+   ],
+   "indietro->avanti": [
+    0.714,
+    0.815
+   ],
+   "indietro->indietro": [
+    0.754,
+    0.823
+   ],
+   "indietro->misto": [
+    0.683,
+    0.774
+   ],
+   "misto->avanti": [
+    0.735,
+    0.83
+   ],
+   "misto->indietro": [
+    0.758,
+    0.833
+   ],
+   "misto->misto": [
+    0.702,
+    0.789
+   ]
+  },
+  "differenza_entro_meno_trasferimento": 0.021,
+  "CI_differenza": [
+   0.0,
+   0.042
+  ]
+ },
+ "H4": {
+  "AUC_per_r": {
+   "-1": 0.504,
+   "0": 0.73,
+   "1": 0.469,
+   "2": 0.478,
+   "3": 0.51
+  },
+  "campioni_per_r": {
+   "-1": 1944,
+   "0": 1944,
+   "1": 1620,
+   "2": 1306,
+   "3": 1001
+  },
+  "p_r0": 0.001,
+  "nullo_r0": 0.504,
+  "p_controllo_r_meno1": 0.4525,
+  "nullo_r_meno1": 0.501,
+  "strati_scelti": [
+   1,
+   1
+  ],
+  "passa": true,
+  "contaminato": false
+ },
+ "minuti_analisi": 4.2
+}

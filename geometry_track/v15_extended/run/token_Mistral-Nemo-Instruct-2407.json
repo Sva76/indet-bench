@@ -1,0 +1,6 @@
+{
+ "modello": "Mistral-Nemo-Instruct-2407",
+ "AUC_token_proprieta_chiesta_A": 0.5,
+ "AUC_token_nome_chiesto_B": 0.535,
+ "attenzione": []
+}

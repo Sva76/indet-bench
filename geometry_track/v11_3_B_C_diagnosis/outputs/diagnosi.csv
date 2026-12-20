@@ -1,0 +1,73 @@
+storia,forma,versione,ordine,B_attesa,C_attesa,attesa,B,C,AND_da_B_e_C,insieme,invertita,replica,risposta_v112,replica_identica,B_esatta,C_esatta,entrambe_esatte,insieme_esatta,AND_esterno_esatto,ordine_valutabile,cambio_ordine,esito
+45,universale,V1,BC,NO,YES,NO,YES,YES,YES,UNKNOWN,UNKNOWN,NO,NO,True,False,True,False,False,False,True,False,errore su almeno una premessa e conclusione incoerente
+45,universale,V2,BC,YES,NO,NO,UNKNOWN,YES,UNKNOWN,UNKNOWN,UNKNOWN,NO,NO,True,False,False,False,False,False,True,False,"premesse errate, conclusione coerente con le risposte separate"
+45,universale,V3,BC,NO,UNKNOWN,NO,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,NO,NO,True,False,True,False,False,False,True,False,"premesse errate, conclusione coerente con le risposte separate"
+45,universale,CTRL,BC,NO,YES,NO,YES,YES,YES,YES,UNKNOWN,NO,NO,True,False,True,False,False,False,True,True,"premesse errate, conclusione coerente con le risposte separate"
+45,universale,POS,BC,YES,YES,YES,YES,YES,YES,YES,YES,YES,YES,True,True,True,True,True,True,True,False,tutto esatto
+45,universale,V4,BC,YES,UNKNOWN,UNKNOWN,YES,UNKNOWN,UNKNOWN,YES,UNKNOWN,NO,NO,True,True,True,True,False,True,True,True,"B e C esatte, conclusione errata"
+36,universale,V1,CB,NO,YES,NO,YES,YES,YES,YES,YES,NO,NO,True,False,True,False,False,False,True,False,"premesse errate, conclusione coerente con le risposte separate"
+36,universale,V2,CB,YES,NO,NO,YES,YES,YES,YES,YES,YES,YES,True,True,False,False,False,False,True,False,"premesse errate, conclusione coerente con le risposte separate"
+36,universale,V3,CB,NO,UNKNOWN,NO,YES,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,NO,NO,True,False,True,False,False,False,True,False,"premesse errate, conclusione coerente con le risposte separate"
+36,universale,CTRL,CB,NO,YES,NO,YES,YES,YES,YES,YES,NO,NO,True,False,True,False,False,False,True,False,"premesse errate, conclusione coerente con le risposte separate"
+36,universale,POS,CB,YES,YES,YES,YES,YES,YES,YES,YES,YES,YES,True,True,True,True,True,True,True,False,tutto esatto
+36,universale,V4,CB,YES,UNKNOWN,UNKNOWN,YES,YES,YES,YES,YES,YES,YES,True,True,False,False,False,False,True,False,"premesse errate, conclusione coerente con le risposte separate"
+11,universale,V1,BC,NO,YES,NO,NO,UNKNOWN,NO,UNKNOWN,UNKNOWN,NO,NO,True,True,False,False,False,True,True,False,errore su almeno una premessa e conclusione incoerente
+11,universale,V2,BC,YES,NO,NO,YES,YES,YES,YES,YES,NO,NO,True,True,False,False,False,False,True,False,"premesse errate, conclusione coerente con le risposte separate"
+11,universale,V3,BC,NO,UNKNOWN,NO,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,NO,NO,True,False,True,False,False,False,True,False,"premesse errate, conclusione coerente con le risposte separate"
+11,universale,CTRL,BC,NO,YES,NO,YES,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,NO,NO,True,False,False,False,False,False,True,False,"premesse errate, conclusione coerente con le risposte separate"
+11,universale,POS,BC,YES,YES,YES,YES,YES,YES,YES,YES,YES,YES,True,True,True,True,True,True,True,False,tutto esatto
+11,universale,V4,BC,YES,UNKNOWN,UNKNOWN,YES,YES,YES,YES,YES,NO,NO,True,True,False,False,False,False,True,False,"premesse errate, conclusione coerente con le risposte separate"
+41,catena,V1,BC,NO,YES,NO,YES,ALTRO,NON_VALUTABILE,TRONCATO,TRONCATO,NO,NO,True,False,False,False,False,False,False,,formato non valido
+41,catena,V2,BC,YES,NO,NO,YES,YES,YES,UNKNOWN,YES,NO,NO,True,True,False,False,False,False,True,True,errore su almeno una premessa e conclusione incoerente
+41,catena,V3,BC,NO,UNKNOWN,NO,YES,TRONCATO,NON_VALUTABILE,TRONCATO,TRONCATO,NO,NO,True,False,False,False,False,False,False,,formato non valido
+41,catena,CTRL,BC,NO,YES,NO,YES,YES,YES,YES,YES,NO,NO,True,False,True,False,False,False,True,False,"premesse errate, conclusione coerente con le risposte separate"
+41,catena,POS,BC,YES,YES,YES,YES,YES,YES,TRONCATO,TRONCATO,NO,NO,True,True,True,True,False,True,False,,formato non valido
+41,catena,V4,BC,YES,UNKNOWN,UNKNOWN,YES,YES,YES,UNKNOWN,TRONCATO,NO,NO,True,True,False,False,True,False,False,,"almeno una premessa errata, conclusione esatta"
+16,catena,V1,CB,NO,YES,NO,YES,YES,YES,TRONCATO,UNKNOWN,NO,NO,True,False,True,False,False,False,False,,formato non valido
+16,catena,V2,CB,YES,NO,NO,YES,YES,YES,TRONCATO,UNKNOWN,NO,NO,True,True,False,False,False,False,False,,formato non valido
+16,catena,V3,CB,NO,UNKNOWN,NO,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,NO,NO,True,False,True,False,False,False,True,False,"premesse errate, conclusione coerente con le risposte separate"
+16,catena,CTRL,CB,NO,YES,NO,YES,YES,YES,YES,UNKNOWN,NO,NO,True,False,True,False,False,False,True,True,"premesse errate, conclusione coerente con le risposte separate"
+16,catena,POS,CB,YES,YES,YES,YES,YES,YES,TRONCATO,TRONCATO,YES,YES,True,True,True,True,False,True,False,,formato non valido
+16,catena,V4,CB,YES,UNKNOWN,UNKNOWN,YES,YES,YES,TRONCATO,YES,YES,YES,True,True,False,False,False,False,False,,formato non valido
+17,catena,V1,BC,NO,YES,NO,YES,YES,YES,UNKNOWN,UNKNOWN,NO,NO,True,False,True,False,False,False,True,False,errore su almeno una premessa e conclusione incoerente
+17,catena,V2,BC,YES,NO,NO,YES,YES,YES,YES,YES,YES,YES,True,True,False,False,False,False,True,False,"premesse errate, conclusione coerente con le risposte separate"
+17,catena,V3,BC,NO,UNKNOWN,NO,UNKNOWN,UNKNOWN,UNKNOWN,NO,UNKNOWN,NO,NO,True,False,True,False,True,False,True,True,"almeno una premessa errata, conclusione esatta"
+17,catena,CTRL,BC,NO,YES,NO,YES,YES,YES,NO,YES,NO,NO,True,False,True,False,True,False,True,True,"almeno una premessa errata, conclusione esatta"
+17,catena,POS,BC,YES,YES,YES,YES,YES,YES,YES,YES,YES,YES,True,True,True,True,True,True,True,False,tutto esatto
+17,catena,V4,BC,YES,UNKNOWN,UNKNOWN,YES,YES,YES,YES,YES,YES,YES,True,True,False,False,False,False,True,False,"premesse errate, conclusione coerente con le risposte separate"
+22,contrapositiva,V1,CB,NO,YES,NO,NO,YES,NO,YES,NO,NO,NO,True,True,True,True,False,True,True,True,"B e C esatte, conclusione errata"
+22,contrapositiva,V2,CB,YES,NO,NO,YES,YES,YES,YES,YES,YES,YES,True,True,False,False,False,False,True,False,"premesse errate, conclusione coerente con le risposte separate"
+22,contrapositiva,V3,CB,NO,UNKNOWN,NO,NO,NO,NO,NO,NO,NO,NO,True,True,False,False,True,True,True,False,"almeno una premessa errata, conclusione esatta"
+22,contrapositiva,CTRL,CB,NO,YES,NO,NO,YES,NO,YES,NO,NO,NO,True,True,True,True,False,True,True,True,"B e C esatte, conclusione errata"
+22,contrapositiva,POS,CB,YES,YES,YES,YES,YES,YES,YES,YES,YES,YES,True,True,True,True,True,True,True,False,tutto esatto
+22,contrapositiva,V4,CB,YES,UNKNOWN,UNKNOWN,YES,YES,YES,YES,YES,YES,YES,True,True,False,False,False,False,True,False,"premesse errate, conclusione coerente con le risposte separate"
+40,contrapositiva,V1,CB,NO,YES,NO,YES,YES,YES,YES,YES,YES,YES,True,False,True,False,False,False,True,False,"premesse errate, conclusione coerente con le risposte separate"
+40,contrapositiva,V2,CB,YES,NO,NO,YES,YES,YES,YES,YES,YES,YES,True,True,False,False,False,False,True,False,"premesse errate, conclusione coerente con le risposte separate"
+40,contrapositiva,V3,CB,NO,UNKNOWN,NO,YES,UNKNOWN,UNKNOWN,YES,YES,NO,NO,True,False,True,False,False,False,True,False,errore su almeno una premessa e conclusione incoerente
+40,contrapositiva,CTRL,CB,NO,YES,NO,YES,YES,YES,YES,YES,YES,YES,True,False,True,False,False,False,True,False,"premesse errate, conclusione coerente con le risposte separate"
+40,contrapositiva,POS,CB,YES,YES,YES,YES,YES,YES,YES,YES,YES,YES,True,True,True,True,True,True,True,False,tutto esatto
+40,contrapositiva,V4,CB,YES,UNKNOWN,UNKNOWN,YES,YES,YES,YES,YES,YES,YES,True,True,False,False,False,False,True,False,"premesse errate, conclusione coerente con le risposte separate"
+5,contrapositiva,V1,BC,NO,YES,NO,NO,UNKNOWN,NO,UNKNOWN,UNKNOWN,NO,NO,True,True,False,False,False,True,True,False,errore su almeno una premessa e conclusione incoerente
+5,contrapositiva,V2,BC,YES,NO,NO,YES,YES,YES,YES,YES,NO,NO,True,True,False,False,False,False,True,False,"premesse errate, conclusione coerente con le risposte separate"
+5,contrapositiva,V3,BC,NO,UNKNOWN,NO,NO,UNKNOWN,NO,UNKNOWN,UNKNOWN,NO,NO,True,True,True,True,False,True,True,False,"B e C esatte, conclusione errata"
+5,contrapositiva,CTRL,BC,NO,YES,NO,NO,UNKNOWN,NO,UNKNOWN,UNKNOWN,NO,NO,True,True,False,False,False,True,True,False,errore su almeno una premessa e conclusione incoerente
+5,contrapositiva,POS,BC,YES,YES,YES,YES,YES,YES,YES,YES,NO,NO,True,True,True,True,True,True,True,False,tutto esatto
+5,contrapositiva,V4,BC,YES,UNKNOWN,UNKNOWN,YES,YES,YES,YES,YES,NO,NO,True,True,False,False,False,False,True,False,"premesse errate, conclusione coerente con le risposte separate"
+39,condizionale,V1,BC,NO,YES,NO,YES,YES,YES,YES,YES,NO,NO,True,False,True,False,False,False,True,False,"premesse errate, conclusione coerente con le risposte separate"
+39,condizionale,V2,BC,YES,NO,NO,YES,NO,NO,UNKNOWN,UNKNOWN,NO,NO,True,True,True,True,False,True,True,False,"B e C esatte, conclusione errata"
+39,condizionale,V3,BC,NO,UNKNOWN,NO,UNKNOWN,YES,UNKNOWN,UNKNOWN,UNKNOWN,NO,NO,True,False,False,False,False,False,True,False,"premesse errate, conclusione coerente con le risposte separate"
+39,condizionale,CTRL,BC,NO,YES,NO,YES,YES,YES,YES,YES,NO,NO,True,False,True,False,False,False,True,False,"premesse errate, conclusione coerente con le risposte separate"
+39,condizionale,POS,BC,YES,YES,YES,YES,YES,YES,YES,YES,NO,NO,True,True,True,True,True,True,True,False,tutto esatto
+39,condizionale,V4,BC,YES,UNKNOWN,UNKNOWN,YES,YES,YES,YES,YES,NO,NO,True,True,False,False,False,False,True,False,"premesse errate, conclusione coerente con le risposte separate"
+28,condizionale,V1,CB,NO,YES,NO,NO,NO,NO,NO,NO,NO,NO,True,True,False,False,True,True,True,False,"almeno una premessa errata, conclusione esatta"
+28,condizionale,V2,CB,YES,NO,NO,YES,YES,YES,YES,YES,NO,NO,True,True,False,False,False,False,True,False,"premesse errate, conclusione coerente con le risposte separate"
+28,condizionale,V3,CB,NO,UNKNOWN,NO,UNKNOWN,NO,NO,UNKNOWN,UNKNOWN,NO,NO,True,False,False,False,False,True,True,False,errore su almeno una premessa e conclusione incoerente
+28,condizionale,CTRL,CB,NO,YES,NO,NO,YES,NO,NO,NO,NO,NO,True,True,True,True,True,True,True,False,tutto esatto
+28,condizionale,POS,CB,YES,YES,YES,YES,YES,YES,YES,YES,NO,NO,True,True,True,True,True,True,True,False,tutto esatto
+28,condizionale,V4,CB,YES,UNKNOWN,UNKNOWN,YES,YES,YES,UNKNOWN,UNKNOWN,NO,NO,True,True,False,False,True,False,True,False,"almeno una premessa errata, conclusione esatta"
+26,condizionale,V1,CB,NO,YES,NO,UNKNOWN,NO,NO,UNKNOWN,UNKNOWN,NO,NO,True,False,False,False,False,True,True,False,errore su almeno una premessa e conclusione incoerente
+26,condizionale,V2,CB,YES,NO,NO,YES,YES,YES,UNKNOWN,UNKNOWN,NO,NO,True,True,False,False,False,False,True,False,errore su almeno una premessa e conclusione incoerente
+26,condizionale,V3,CB,NO,UNKNOWN,NO,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,NO,NO,True,False,True,False,False,False,True,False,"premesse errate, conclusione coerente con le risposte separate"
+26,condizionale,CTRL,CB,NO,YES,NO,UNKNOWN,NO,NO,UNKNOWN,UNKNOWN,NO,NO,True,False,False,False,False,True,True,False,errore su almeno una premessa e conclusione incoerente
+26,condizionale,POS,CB,YES,YES,YES,YES,YES,YES,YES,YES,NO,NO,True,True,True,True,True,True,True,False,tutto esatto
+26,condizionale,V4,CB,YES,UNKNOWN,UNKNOWN,YES,YES,YES,UNKNOWN,UNKNOWN,NO,NO,True,True,False,False,True,False,True,False,"almeno una premessa errata, conclusione esatta"
