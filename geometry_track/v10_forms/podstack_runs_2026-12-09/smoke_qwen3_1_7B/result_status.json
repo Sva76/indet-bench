@@ -1,0 +1,27 @@
+{
+  "run": "IndetBench_Podstack_smoke_20261209T131453Z_05f34345",
+  "smoke": true,
+  "models_requested": [
+    "Qwen/Qwen3-1.7B",
+    "Qwen/Qwen3-8B",
+    "mistralai/Mistral-Nemo-Instruct-2407"
+  ],
+  "inference_complete": [
+    "Qwen/Qwen3-1.7B",
+    "Qwen/Qwen3-8B",
+    "mistralai/Mistral-Nemo-Instruct-2407"
+  ],
+  "models_analyzed": [
+    "Qwen/Qwen3-1.7B",
+    "Qwen/Qwen3-8B",
+    "mistralai/Mistral-Nemo-Instruct-2407"
+  ],
+  "all_models_analyzed": true,
+  "probes_requested": false,
+  "probe_status": {
+    "Qwen/Qwen3-1.7B": "not_measurable_or_not_run",
+    "Qwen/Qwen3-8B": "not_measurable_or_not_run",
+    "mistralai/Mistral-Nemo-Instruct-2407": "not_measurable_or_not_run"
+  },
+  "errors": []
+}

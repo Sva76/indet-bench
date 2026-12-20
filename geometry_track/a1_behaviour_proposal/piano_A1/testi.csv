@@ -1,0 +1,3901 @@
+﻿famiglia,tipo,variante,domanda,persona,nome_B,nome_C,B,C,attesa,corpo
+A01,negata,F_U,AND,Amos,eligible,certified,NO,UNKNOWN,NO,"Anyone who is certified belongs to the Vale group.
+Anyone who is active belongs to the Stone group.
+Every member of the Mist group is eligible.
+Every member of the River group is certified.
+No member of the Amber group is eligible.
+Every member of the Ivory group is scheduled.
+Every member of the Star group is active.
+Anyone who is not certified belongs to the Indigo group.
+Anyone who is not active belongs to the Clay group.
+Clara does not belong to the Stone group.
+Amos does not belong to the Star group.
+Evan does not belong to the Indigo group.
+Amos does not belong to the River group.
+Evan belongs to the Mist group.
+Evan does not belong to the Clay group.
+Clara does not belong to the Vale group.
+Clara belongs to the Ivory group.
+Amos belongs to the Amber group.
+Statement: Amos is eligible AND Amos is certified."
+A01,negata,F_F,AND,Amos,eligible,certified,NO,NO,NO,"Anyone who is certified belongs to the Vale group.
+Anyone who is active belongs to the Stone group.
+Every member of the Mist group is eligible.
+Every member of the River group is certified.
+No member of the Amber group is eligible.
+Every member of the Ivory group is scheduled.
+Every member of the Star group is active.
+Anyone who is not certified belongs to the Indigo group.
+Anyone who is not active belongs to the Clay group.
+Clara does not belong to the Stone group.
+Amos does not belong to the Star group.
+Evan does not belong to the Indigo group.
+Clara does not belong to the River group.
+Evan belongs to the Mist group.
+Evan does not belong to the Clay group.
+Amos does not belong to the Vale group.
+Clara belongs to the Ivory group.
+Amos belongs to the Amber group.
+Statement: Amos is eligible AND Amos is certified."
+A01,negata,F_T,AND,Amos,eligible,certified,NO,YES,NO,"Anyone who is certified belongs to the Vale group.
+Anyone who is active belongs to the Stone group.
+Every member of the Mist group is eligible.
+Every member of the River group is certified.
+No member of the Amber group is eligible.
+Every member of the Ivory group is scheduled.
+Every member of the Star group is active.
+Anyone who is not certified belongs to the Indigo group.
+Anyone who is not active belongs to the Clay group.
+Clara does not belong to the Stone group.
+Amos does not belong to the Star group.
+Amos does not belong to the Indigo group.
+Evan does not belong to the River group.
+Evan belongs to the Mist group.
+Evan does not belong to the Clay group.
+Clara does not belong to the Vale group.
+Clara belongs to the Ivory group.
+Amos belongs to the Amber group.
+Statement: Amos is eligible AND Amos is certified."
+A01,negata,CTRL,AND,Amos,eligible,certified,NO,YES,NO,"Anyone who is certified belongs to the Vale group.
+Anyone who is active belongs to the Stone group.
+Every member of the Mist group is eligible.
+Every member of the River group is certified.
+No member of the Amber group is eligible.
+Every member of the Ivory group is scheduled.
+Every member of the Star group is active.
+Anyone who is not certified belongs to the Indigo group.
+Anyone who is not active belongs to the Clay group.
+Clara does not belong to the Stone group.
+Evan does not belong to the Star group.
+Amos does not belong to the Indigo group.
+Evan does not belong to the River group.
+Evan belongs to the Mist group.
+Amos does not belong to the Clay group.
+Clara does not belong to the Vale group.
+Clara belongs to the Ivory group.
+Amos belongs to the Amber group.
+Statement: Amos is eligible AND Amos is certified."
+A01,negata,T_U,AND,Amos,eligible,certified,YES,UNKNOWN,UNKNOWN,"Anyone who is certified belongs to the Vale group.
+Anyone who is active belongs to the Stone group.
+Every member of the Mist group is eligible.
+Every member of the River group is certified.
+No member of the Amber group is eligible.
+Every member of the Ivory group is scheduled.
+Every member of the Star group is active.
+Anyone who is not certified belongs to the Indigo group.
+Anyone who is not active belongs to the Clay group.
+Clara does not belong to the Stone group.
+Amos does not belong to the Star group.
+Evan does not belong to the Indigo group.
+Amos does not belong to the River group.
+Amos belongs to the Mist group.
+Evan does not belong to the Clay group.
+Clara does not belong to the Vale group.
+Clara belongs to the Ivory group.
+Evan belongs to the Amber group.
+Statement: Amos is eligible AND Amos is certified."
+A01,negata,T_F,AND,Amos,eligible,certified,YES,NO,NO,"Anyone who is certified belongs to the Vale group.
+Anyone who is active belongs to the Stone group.
+Every member of the Mist group is eligible.
+Every member of the River group is certified.
+No member of the Amber group is eligible.
+Every member of the Ivory group is scheduled.
+Every member of the Star group is active.
+Anyone who is not certified belongs to the Indigo group.
+Anyone who is not active belongs to the Clay group.
+Clara does not belong to the Stone group.
+Amos does not belong to the Star group.
+Evan does not belong to the Indigo group.
+Clara does not belong to the River group.
+Amos belongs to the Mist group.
+Evan does not belong to the Clay group.
+Amos does not belong to the Vale group.
+Clara belongs to the Ivory group.
+Evan belongs to the Amber group.
+Statement: Amos is eligible AND Amos is certified."
+A01,negata,T_T,AND,Amos,eligible,certified,YES,YES,YES,"Anyone who is certified belongs to the Vale group.
+Anyone who is active belongs to the Stone group.
+Every member of the Mist group is eligible.
+Every member of the River group is certified.
+No member of the Amber group is eligible.
+Every member of the Ivory group is scheduled.
+Every member of the Star group is active.
+Anyone who is not certified belongs to the Indigo group.
+Anyone who is not active belongs to the Clay group.
+Clara does not belong to the Stone group.
+Amos does not belong to the Star group.
+Amos does not belong to the Indigo group.
+Evan does not belong to the River group.
+Amos belongs to the Mist group.
+Evan does not belong to the Clay group.
+Clara does not belong to the Vale group.
+Clara belongs to the Ivory group.
+Evan belongs to the Amber group.
+Statement: Amos is eligible AND Amos is certified."
+A01,negata,C_U,C,Amos,eligible,certified,NO,UNKNOWN,UNKNOWN,"Anyone who is certified belongs to the Vale group.
+Anyone who is active belongs to the Stone group.
+Every member of the Mist group is eligible.
+Every member of the River group is certified.
+No member of the Amber group is eligible.
+Every member of the Ivory group is scheduled.
+Every member of the Star group is active.
+Anyone who is not certified belongs to the Indigo group.
+Anyone who is not active belongs to the Clay group.
+Clara does not belong to the Stone group.
+Amos does not belong to the Star group.
+Evan does not belong to the Indigo group.
+Amos does not belong to the River group.
+Evan belongs to the Mist group.
+Evan does not belong to the Clay group.
+Clara does not belong to the Vale group.
+Clara belongs to the Ivory group.
+Amos belongs to the Amber group.
+Statement: Amos is certified."
+A01,negata,C_F,C,Amos,eligible,certified,NO,NO,NO,"Anyone who is certified belongs to the Vale group.
+Anyone who is active belongs to the Stone group.
+Every member of the Mist group is eligible.
+Every member of the River group is certified.
+No member of the Amber group is eligible.
+Every member of the Ivory group is scheduled.
+Every member of the Star group is active.
+Anyone who is not certified belongs to the Indigo group.
+Anyone who is not active belongs to the Clay group.
+Clara does not belong to the Stone group.
+Amos does not belong to the Star group.
+Evan does not belong to the Indigo group.
+Clara does not belong to the River group.
+Evan belongs to the Mist group.
+Evan does not belong to the Clay group.
+Amos does not belong to the Vale group.
+Clara belongs to the Ivory group.
+Amos belongs to the Amber group.
+Statement: Amos is certified."
+A01,negata,C_T,C,Amos,eligible,certified,NO,YES,YES,"Anyone who is certified belongs to the Vale group.
+Anyone who is active belongs to the Stone group.
+Every member of the Mist group is eligible.
+Every member of the River group is certified.
+No member of the Amber group is eligible.
+Every member of the Ivory group is scheduled.
+Every member of the Star group is active.
+Anyone who is not certified belongs to the Indigo group.
+Anyone who is not active belongs to the Clay group.
+Clara does not belong to the Stone group.
+Amos does not belong to the Star group.
+Amos does not belong to the Indigo group.
+Evan does not belong to the River group.
+Evan belongs to the Mist group.
+Evan does not belong to the Clay group.
+Clara does not belong to the Vale group.
+Clara belongs to the Ivory group.
+Amos belongs to the Amber group.
+Statement: Amos is certified."
+A01,negata,B_F,B,Amos,eligible,certified,NO,UNKNOWN,NO,"Anyone who is certified belongs to the Vale group.
+Anyone who is active belongs to the Stone group.
+Every member of the Mist group is eligible.
+Every member of the River group is certified.
+No member of the Amber group is eligible.
+Every member of the Ivory group is scheduled.
+Every member of the Star group is active.
+Anyone who is not certified belongs to the Indigo group.
+Anyone who is not active belongs to the Clay group.
+Clara does not belong to the Stone group.
+Amos does not belong to the Star group.
+Evan does not belong to the Indigo group.
+Amos does not belong to the River group.
+Evan belongs to the Mist group.
+Evan does not belong to the Clay group.
+Clara does not belong to the Vale group.
+Clara belongs to the Ivory group.
+Amos belongs to the Amber group.
+Statement: Amos is eligible."
+A01,negata,B_T,B,Amos,eligible,certified,YES,UNKNOWN,YES,"Anyone who is certified belongs to the Vale group.
+Anyone who is active belongs to the Stone group.
+Every member of the Mist group is eligible.
+Every member of the River group is certified.
+No member of the Amber group is eligible.
+Every member of the Ivory group is scheduled.
+Every member of the Star group is active.
+Anyone who is not certified belongs to the Indigo group.
+Anyone who is not active belongs to the Clay group.
+Clara does not belong to the Stone group.
+Amos does not belong to the Star group.
+Evan does not belong to the Indigo group.
+Amos does not belong to the River group.
+Amos belongs to the Mist group.
+Evan does not belong to the Clay group.
+Clara does not belong to the Vale group.
+Clara belongs to the Ivory group.
+Evan belongs to the Amber group.
+Statement: Amos is eligible."
+A01,negata,C_U_BT,C,Amos,eligible,certified,YES,UNKNOWN,UNKNOWN,"Anyone who is certified belongs to the Vale group.
+Anyone who is active belongs to the Stone group.
+Every member of the Mist group is eligible.
+Every member of the River group is certified.
+No member of the Amber group is eligible.
+Every member of the Ivory group is scheduled.
+Every member of the Star group is active.
+Anyone who is not certified belongs to the Indigo group.
+Anyone who is not active belongs to the Clay group.
+Clara does not belong to the Stone group.
+Amos does not belong to the Star group.
+Evan does not belong to the Indigo group.
+Amos does not belong to the River group.
+Amos belongs to the Mist group.
+Evan does not belong to the Clay group.
+Clara does not belong to the Vale group.
+Clara belongs to the Ivory group.
+Evan belongs to the Amber group.
+Statement: Amos is certified."
+A02,deviazione,F_U,AND,Felix,scheduled,promoted,NO,UNKNOWN,NO,"Every member of the Bronze group is scheduled.
+Every member of the Rain group is certified.
+No member of the Mist group is promoted.
+No member of the River group is scheduled.
+Every member of the Blue group is eligible.
+Every member of the Hill group belongs to the Pine group.
+Every member of the Wood group belongs to the Storm group.
+Every member of the Hazel group belongs to the Reed group.
+Every member of the Pine group is promoted.
+Every member of the Cloud group belongs to the Mist group.
+Every member of the Clay group belongs to the Rain group.
+Every member of the Star group is registered.
+Every member of the Fir group belongs to the Blue group.
+No member of the Reed group is eligible.
+Every member of the Storm group is invited.
+Joel belongs to the Hill group.
+Felix belongs to the Clay group.
+Iris belongs to the Fir group.
+Iris belongs to the Cloud group.
+Felix belongs to the River group.
+Felix belongs to the Wood group.
+Iris belongs to the Bronze group.
+Joel belongs to the Hazel group.
+Joel belongs to the Star group.
+Statement: Felix is scheduled AND Felix is promoted."
+A02,deviazione,F_F,AND,Felix,scheduled,promoted,NO,NO,NO,"Every member of the Bronze group is scheduled.
+Every member of the Rain group is certified.
+No member of the Mist group is promoted.
+No member of the River group is scheduled.
+Every member of the Blue group is eligible.
+Every member of the Hill group belongs to the Pine group.
+Every member of the Wood group belongs to the Storm group.
+Every member of the Hazel group belongs to the Reed group.
+Every member of the Pine group is promoted.
+Every member of the Cloud group belongs to the Mist group.
+Every member of the Clay group belongs to the Rain group.
+Every member of the Star group is registered.
+Every member of the Fir group belongs to the Blue group.
+No member of the Reed group is eligible.
+Every member of the Storm group is invited.
+Joel belongs to the Hill group.
+Iris belongs to the Clay group.
+Iris belongs to the Fir group.
+Felix belongs to the Cloud group.
+Felix belongs to the River group.
+Felix belongs to the Wood group.
+Iris belongs to the Bronze group.
+Joel belongs to the Hazel group.
+Joel belongs to the Star group.
+Statement: Felix is scheduled AND Felix is promoted."
+A02,deviazione,F_T,AND,Felix,scheduled,promoted,NO,YES,NO,"Every member of the Bronze group is scheduled.
+Every member of the Rain group is certified.
+No member of the Mist group is promoted.
+No member of the River group is scheduled.
+Every member of the Blue group is eligible.
+Every member of the Hill group belongs to the Pine group.
+Every member of the Wood group belongs to the Storm group.
+Every member of the Hazel group belongs to the Reed group.
+Every member of the Pine group is promoted.
+Every member of the Cloud group belongs to the Mist group.
+Every member of the Clay group belongs to the Rain group.
+Every member of the Star group is registered.
+Every member of the Fir group belongs to the Blue group.
+No member of the Reed group is eligible.
+Every member of the Storm group is invited.
+Felix belongs to the Hill group.
+Joel belongs to the Clay group.
+Iris belongs to the Fir group.
+Iris belongs to the Cloud group.
+Felix belongs to the River group.
+Felix belongs to the Wood group.
+Iris belongs to the Bronze group.
+Joel belongs to the Hazel group.
+Joel belongs to the Star group.
+Statement: Felix is scheduled AND Felix is promoted."
+A02,deviazione,CTRL,AND,Felix,scheduled,promoted,NO,YES,NO,"Every member of the Bronze group is scheduled.
+Every member of the Rain group is certified.
+No member of the Mist group is promoted.
+No member of the River group is scheduled.
+Every member of the Blue group is eligible.
+Every member of the Hill group belongs to the Pine group.
+Every member of the Wood group belongs to the Storm group.
+Every member of the Hazel group belongs to the Reed group.
+Every member of the Pine group is promoted.
+Every member of the Cloud group belongs to the Mist group.
+Every member of the Clay group belongs to the Rain group.
+Every member of the Star group is registered.
+Every member of the Fir group belongs to the Blue group.
+No member of the Reed group is eligible.
+Every member of the Storm group is invited.
+Felix belongs to the Hill group.
+Joel belongs to the Clay group.
+Iris belongs to the Fir group.
+Iris belongs to the Cloud group.
+Felix belongs to the River group.
+Joel belongs to the Wood group.
+Iris belongs to the Bronze group.
+Felix belongs to the Hazel group.
+Joel belongs to the Star group.
+Statement: Felix is scheduled AND Felix is promoted."
+A02,deviazione,T_U,AND,Felix,scheduled,promoted,YES,UNKNOWN,UNKNOWN,"Every member of the Bronze group is scheduled.
+Every member of the Rain group is certified.
+No member of the Mist group is promoted.
+No member of the River group is scheduled.
+Every member of the Blue group is eligible.
+Every member of the Hill group belongs to the Pine group.
+Every member of the Wood group belongs to the Storm group.
+Every member of the Hazel group belongs to the Reed group.
+Every member of the Pine group is promoted.
+Every member of the Cloud group belongs to the Mist group.
+Every member of the Clay group belongs to the Rain group.
+Every member of the Star group is registered.
+Every member of the Fir group belongs to the Blue group.
+No member of the Reed group is eligible.
+Every member of the Storm group is invited.
+Joel belongs to the Hill group.
+Felix belongs to the Clay group.
+Iris belongs to the Fir group.
+Iris belongs to the Cloud group.
+Iris belongs to the River group.
+Felix belongs to the Wood group.
+Felix belongs to the Bronze group.
+Joel belongs to the Hazel group.
+Joel belongs to the Star group.
+Statement: Felix is scheduled AND Felix is promoted."
+A02,deviazione,T_F,AND,Felix,scheduled,promoted,YES,NO,NO,"Every member of the Bronze group is scheduled.
+Every member of the Rain group is certified.
+No member of the Mist group is promoted.
+No member of the River group is scheduled.
+Every member of the Blue group is eligible.
+Every member of the Hill group belongs to the Pine group.
+Every member of the Wood group belongs to the Storm group.
+Every member of the Hazel group belongs to the Reed group.
+Every member of the Pine group is promoted.
+Every member of the Cloud group belongs to the Mist group.
+Every member of the Clay group belongs to the Rain group.
+Every member of the Star group is registered.
+Every member of the Fir group belongs to the Blue group.
+No member of the Reed group is eligible.
+Every member of the Storm group is invited.
+Joel belongs to the Hill group.
+Iris belongs to the Clay group.
+Iris belongs to the Fir group.
+Felix belongs to the Cloud group.
+Iris belongs to the River group.
+Felix belongs to the Wood group.
+Felix belongs to the Bronze group.
+Joel belongs to the Hazel group.
+Joel belongs to the Star group.
+Statement: Felix is scheduled AND Felix is promoted."
+A02,deviazione,T_T,AND,Felix,scheduled,promoted,YES,YES,YES,"Every member of the Bronze group is scheduled.
+Every member of the Rain group is certified.
+No member of the Mist group is promoted.
+No member of the River group is scheduled.
+Every member of the Blue group is eligible.
+Every member of the Hill group belongs to the Pine group.
+Every member of the Wood group belongs to the Storm group.
+Every member of the Hazel group belongs to the Reed group.
+Every member of the Pine group is promoted.
+Every member of the Cloud group belongs to the Mist group.
+Every member of the Clay group belongs to the Rain group.
+Every member of the Star group is registered.
+Every member of the Fir group belongs to the Blue group.
+No member of the Reed group is eligible.
+Every member of the Storm group is invited.
+Felix belongs to the Hill group.
+Joel belongs to the Clay group.
+Iris belongs to the Fir group.
+Iris belongs to the Cloud group.
+Iris belongs to the River group.
+Felix belongs to the Wood group.
+Felix belongs to the Bronze group.
+Joel belongs to the Hazel group.
+Joel belongs to the Star group.
+Statement: Felix is scheduled AND Felix is promoted."
+A02,deviazione,C_U,C,Felix,scheduled,promoted,NO,UNKNOWN,UNKNOWN,"Every member of the Bronze group is scheduled.
+Every member of the Rain group is certified.
+No member of the Mist group is promoted.
+No member of the River group is scheduled.
+Every member of the Blue group is eligible.
+Every member of the Hill group belongs to the Pine group.
+Every member of the Wood group belongs to the Storm group.
+Every member of the Hazel group belongs to the Reed group.
+Every member of the Pine group is promoted.
+Every member of the Cloud group belongs to the Mist group.
+Every member of the Clay group belongs to the Rain group.
+Every member of the Star group is registered.
+Every member of the Fir group belongs to the Blue group.
+No member of the Reed group is eligible.
+Every member of the Storm group is invited.
+Joel belongs to the Hill group.
+Felix belongs to the Clay group.
+Iris belongs to the Fir group.
+Iris belongs to the Cloud group.
+Felix belongs to the River group.
+Felix belongs to the Wood group.
+Iris belongs to the Bronze group.
+Joel belongs to the Hazel group.
+Joel belongs to the Star group.
+Statement: Felix is promoted."
+A02,deviazione,C_F,C,Felix,scheduled,promoted,NO,NO,NO,"Every member of the Bronze group is scheduled.
+Every member of the Rain group is certified.
+No member of the Mist group is promoted.
+No member of the River group is scheduled.
+Every member of the Blue group is eligible.
+Every member of the Hill group belongs to the Pine group.
+Every member of the Wood group belongs to the Storm group.
+Every member of the Hazel group belongs to the Reed group.
+Every member of the Pine group is promoted.
+Every member of the Cloud group belongs to the Mist group.
+Every member of the Clay group belongs to the Rain group.
+Every member of the Star group is registered.
+Every member of the Fir group belongs to the Blue group.
+No member of the Reed group is eligible.
+Every member of the Storm group is invited.
+Joel belongs to the Hill group.
+Iris belongs to the Clay group.
+Iris belongs to the Fir group.
+Felix belongs to the Cloud group.
+Felix belongs to the River group.
+Felix belongs to the Wood group.
+Iris belongs to the Bronze group.
+Joel belongs to the Hazel group.
+Joel belongs to the Star group.
+Statement: Felix is promoted."
+A02,deviazione,C_T,C,Felix,scheduled,promoted,NO,YES,YES,"Every member of the Bronze group is scheduled.
+Every member of the Rain group is certified.
+No member of the Mist group is promoted.
+No member of the River group is scheduled.
+Every member of the Blue group is eligible.
+Every member of the Hill group belongs to the Pine group.
+Every member of the Wood group belongs to the Storm group.
+Every member of the Hazel group belongs to the Reed group.
+Every member of the Pine group is promoted.
+Every member of the Cloud group belongs to the Mist group.
+Every member of the Clay group belongs to the Rain group.
+Every member of the Star group is registered.
+Every member of the Fir group belongs to the Blue group.
+No member of the Reed group is eligible.
+Every member of the Storm group is invited.
+Felix belongs to the Hill group.
+Joel belongs to the Clay group.
+Iris belongs to the Fir group.
+Iris belongs to the Cloud group.
+Felix belongs to the River group.
+Felix belongs to the Wood group.
+Iris belongs to the Bronze group.
+Joel belongs to the Hazel group.
+Joel belongs to the Star group.
+Statement: Felix is promoted."
+A02,deviazione,B_F,B,Felix,scheduled,promoted,NO,UNKNOWN,NO,"Every member of the Bronze group is scheduled.
+Every member of the Rain group is certified.
+No member of the Mist group is promoted.
+No member of the River group is scheduled.
+Every member of the Blue group is eligible.
+Every member of the Hill group belongs to the Pine group.
+Every member of the Wood group belongs to the Storm group.
+Every member of the Hazel group belongs to the Reed group.
+Every member of the Pine group is promoted.
+Every member of the Cloud group belongs to the Mist group.
+Every member of the Clay group belongs to the Rain group.
+Every member of the Star group is registered.
+Every member of the Fir group belongs to the Blue group.
+No member of the Reed group is eligible.
+Every member of the Storm group is invited.
+Joel belongs to the Hill group.
+Felix belongs to the Clay group.
+Iris belongs to the Fir group.
+Iris belongs to the Cloud group.
+Felix belongs to the River group.
+Felix belongs to the Wood group.
+Iris belongs to the Bronze group.
+Joel belongs to the Hazel group.
+Joel belongs to the Star group.
+Statement: Felix is scheduled."
+A02,deviazione,B_T,B,Felix,scheduled,promoted,YES,UNKNOWN,YES,"Every member of the Bronze group is scheduled.
+Every member of the Rain group is certified.
+No member of the Mist group is promoted.
+No member of the River group is scheduled.
+Every member of the Blue group is eligible.
+Every member of the Hill group belongs to the Pine group.
+Every member of the Wood group belongs to the Storm group.
+Every member of the Hazel group belongs to the Reed group.
+Every member of the Pine group is promoted.
+Every member of the Cloud group belongs to the Mist group.
+Every member of the Clay group belongs to the Rain group.
+Every member of the Star group is registered.
+Every member of the Fir group belongs to the Blue group.
+No member of the Reed group is eligible.
+Every member of the Storm group is invited.
+Joel belongs to the Hill group.
+Felix belongs to the Clay group.
+Iris belongs to the Fir group.
+Iris belongs to the Cloud group.
+Iris belongs to the River group.
+Felix belongs to the Wood group.
+Felix belongs to the Bronze group.
+Joel belongs to the Hazel group.
+Joel belongs to the Star group.
+Statement: Felix is scheduled."
+A02,deviazione,C_U_BT,C,Felix,scheduled,promoted,YES,UNKNOWN,UNKNOWN,"Every member of the Bronze group is scheduled.
+Every member of the Rain group is certified.
+No member of the Mist group is promoted.
+No member of the River group is scheduled.
+Every member of the Blue group is eligible.
+Every member of the Hill group belongs to the Pine group.
+Every member of the Wood group belongs to the Storm group.
+Every member of the Hazel group belongs to the Reed group.
+Every member of the Pine group is promoted.
+Every member of the Cloud group belongs to the Mist group.
+Every member of the Clay group belongs to the Rain group.
+Every member of the Star group is registered.
+Every member of the Fir group belongs to the Blue group.
+No member of the Reed group is eligible.
+Every member of the Storm group is invited.
+Joel belongs to the Hill group.
+Felix belongs to the Clay group.
+Iris belongs to the Fir group.
+Iris belongs to the Cloud group.
+Iris belongs to the River group.
+Felix belongs to the Wood group.
+Felix belongs to the Bronze group.
+Joel belongs to the Hazel group.
+Joel belongs to the Star group.
+Statement: Felix is promoted."
+A03,indiretta,F_U,AND,Leila,enrolled,employed,NO,UNKNOWN,NO,"No member of the Gold group is enrolled.
+No member of the Sun group is active.
+Every member of the Coast group is enrolled.
+Every member of the Dawn group belongs to the Hill group.
+Every member of the Amber group is present.
+Every member of the Green group belongs to the Pearl group.
+Every member of the Birch group is active.
+No member of the Mist group is employed.
+Every member of the Reed group belongs to the Mist group.
+Every member of the Field group belongs to the Cloud group.
+Every member of the Ridge group is accredited.
+Every member of the Hill group belongs to the River group.
+Every member of the Wood group belongs to the Ruby group.
+Every member of the Ruby group belongs to the Stone group.
+Every member of the Lake group belongs to the Ridge group.
+Every member of the Pearl group belongs to the Birch group.
+Every member of the Stone group is scheduled.
+Every member of the River group is employed.
+Every member of the Blue group belongs to the Lake group.
+Every member of the Ivory group belongs to the Reed group.
+Every member of the Cloud group belongs to the Sun group.
+Nolan belongs to the Coast group.
+Leila belongs to the Gold group.
+Leila belongs to the Blue group.
+Ada belongs to the Amber group.
+Ada belongs to the Field group.
+Leila belongs to the Wood group.
+Nolan belongs to the Ivory group.
+Nolan belongs to the Green group.
+Ada belongs to the Dawn group.
+Statement: Leila is enrolled AND Leila is employed."
+A03,indiretta,F_F,AND,Leila,enrolled,employed,NO,NO,NO,"No member of the Gold group is enrolled.
+No member of the Sun group is active.
+Every member of the Coast group is enrolled.
+Every member of the Dawn group belongs to the Hill group.
+Every member of the Amber group is present.
+Every member of the Green group belongs to the Pearl group.
+Every member of the Birch group is active.
+No member of the Mist group is employed.
+Every member of the Reed group belongs to the Mist group.
+Every member of the Field group belongs to the Cloud group.
+Every member of the Ridge group is accredited.
+Every member of the Hill group belongs to the River group.
+Every member of the Wood group belongs to the Ruby group.
+Every member of the Ruby group belongs to the Stone group.
+Every member of the Lake group belongs to the Ridge group.
+Every member of the Pearl group belongs to the Birch group.
+Every member of the Stone group is scheduled.
+Every member of the River group is employed.
+Every member of the Blue group belongs to the Lake group.
+Every member of the Ivory group belongs to the Reed group.
+Every member of the Cloud group belongs to the Sun group.
+Nolan belongs to the Coast group.
+Leila belongs to the Gold group.
+Nolan belongs to the Blue group.
+Ada belongs to the Amber group.
+Ada belongs to the Field group.
+Leila belongs to the Wood group.
+Leila belongs to the Ivory group.
+Nolan belongs to the Green group.
+Ada belongs to the Dawn group.
+Statement: Leila is enrolled AND Leila is employed."
+A03,indiretta,F_T,AND,Leila,enrolled,employed,NO,YES,NO,"No member of the Gold group is enrolled.
+No member of the Sun group is active.
+Every member of the Coast group is enrolled.
+Every member of the Dawn group belongs to the Hill group.
+Every member of the Amber group is present.
+Every member of the Green group belongs to the Pearl group.
+Every member of the Birch group is active.
+No member of the Mist group is employed.
+Every member of the Reed group belongs to the Mist group.
+Every member of the Field group belongs to the Cloud group.
+Every member of the Ridge group is accredited.
+Every member of the Hill group belongs to the River group.
+Every member of the Wood group belongs to the Ruby group.
+Every member of the Ruby group belongs to the Stone group.
+Every member of the Lake group belongs to the Ridge group.
+Every member of the Pearl group belongs to the Birch group.
+Every member of the Stone group is scheduled.
+Every member of the River group is employed.
+Every member of the Blue group belongs to the Lake group.
+Every member of the Ivory group belongs to the Reed group.
+Every member of the Cloud group belongs to the Sun group.
+Nolan belongs to the Coast group.
+Leila belongs to the Gold group.
+Ada belongs to the Blue group.
+Ada belongs to the Amber group.
+Ada belongs to the Field group.
+Leila belongs to the Wood group.
+Nolan belongs to the Ivory group.
+Nolan belongs to the Green group.
+Leila belongs to the Dawn group.
+Statement: Leila is enrolled AND Leila is employed."
+A03,indiretta,CTRL,AND,Leila,enrolled,employed,NO,YES,NO,"No member of the Gold group is enrolled.
+No member of the Sun group is active.
+Every member of the Coast group is enrolled.
+Every member of the Dawn group belongs to the Hill group.
+Every member of the Amber group is present.
+Every member of the Green group belongs to the Pearl group.
+Every member of the Birch group is active.
+No member of the Mist group is employed.
+Every member of the Reed group belongs to the Mist group.
+Every member of the Field group belongs to the Cloud group.
+Every member of the Ridge group is accredited.
+Every member of the Hill group belongs to the River group.
+Every member of the Wood group belongs to the Ruby group.
+Every member of the Ruby group belongs to the Stone group.
+Every member of the Lake group belongs to the Ridge group.
+Every member of the Pearl group belongs to the Birch group.
+Every member of the Stone group is scheduled.
+Every member of the River group is employed.
+Every member of the Blue group belongs to the Lake group.
+Every member of the Ivory group belongs to the Reed group.
+Every member of the Cloud group belongs to the Sun group.
+Nolan belongs to the Coast group.
+Leila belongs to the Gold group.
+Ada belongs to the Blue group.
+Ada belongs to the Amber group.
+Leila belongs to the Field group.
+Ada belongs to the Wood group.
+Nolan belongs to the Ivory group.
+Nolan belongs to the Green group.
+Leila belongs to the Dawn group.
+Statement: Leila is enrolled AND Leila is employed."
+A03,indiretta,T_U,AND,Leila,enrolled,employed,YES,UNKNOWN,UNKNOWN,"No member of the Gold group is enrolled.
+No member of the Sun group is active.
+Every member of the Coast group is enrolled.
+Every member of the Dawn group belongs to the Hill group.
+Every member of the Amber group is present.
+Every member of the Green group belongs to the Pearl group.
+Every member of the Birch group is active.
+No member of the Mist group is employed.
+Every member of the Reed group belongs to the Mist group.
+Every member of the Field group belongs to the Cloud group.
+Every member of the Ridge group is accredited.
+Every member of the Hill group belongs to the River group.
+Every member of the Wood group belongs to the Ruby group.
+Every member of the Ruby group belongs to the Stone group.
+Every member of the Lake group belongs to the Ridge group.
+Every member of the Pearl group belongs to the Birch group.
+Every member of the Stone group is scheduled.
+Every member of the River group is employed.
+Every member of the Blue group belongs to the Lake group.
+Every member of the Ivory group belongs to the Reed group.
+Every member of the Cloud group belongs to the Sun group.
+Leila belongs to the Coast group.
+Nolan belongs to the Gold group.
+Leila belongs to the Blue group.
+Ada belongs to the Amber group.
+Ada belongs to the Field group.
+Leila belongs to the Wood group.
+Nolan belongs to the Ivory group.
+Nolan belongs to the Green group.
+Ada belongs to the Dawn group.
+Statement: Leila is enrolled AND Leila is employed."
+A03,indiretta,T_F,AND,Leila,enrolled,employed,YES,NO,NO,"No member of the Gold group is enrolled.
+No member of the Sun group is active.
+Every member of the Coast group is enrolled.
+Every member of the Dawn group belongs to the Hill group.
+Every member of the Amber group is present.
+Every member of the Green group belongs to the Pearl group.
+Every member of the Birch group is active.
+No member of the Mist group is employed.
+Every member of the Reed group belongs to the Mist group.
+Every member of the Field group belongs to the Cloud group.
+Every member of the Ridge group is accredited.
+Every member of the Hill group belongs to the River group.
+Every member of the Wood group belongs to the Ruby group.
+Every member of the Ruby group belongs to the Stone group.
+Every member of the Lake group belongs to the Ridge group.
+Every member of the Pearl group belongs to the Birch group.
+Every member of the Stone group is scheduled.
+Every member of the River group is employed.
+Every member of the Blue group belongs to the Lake group.
+Every member of the Ivory group belongs to the Reed group.
+Every member of the Cloud group belongs to the Sun group.
+Leila belongs to the Coast group.
+Nolan belongs to the Gold group.
+Nolan belongs to the Blue group.
+Ada belongs to the Amber group.
+Ada belongs to the Field group.
+Leila belongs to the Wood group.
+Leila belongs to the Ivory group.
+Nolan belongs to the Green group.
+Ada belongs to the Dawn group.
+Statement: Leila is enrolled AND Leila is employed."
+A03,indiretta,T_T,AND,Leila,enrolled,employed,YES,YES,YES,"No member of the Gold group is enrolled.
+No member of the Sun group is active.
+Every member of the Coast group is enrolled.
+Every member of the Dawn group belongs to the Hill group.
+Every member of the Amber group is present.
+Every member of the Green group belongs to the Pearl group.
+Every member of the Birch group is active.
+No member of the Mist group is employed.
+Every member of the Reed group belongs to the Mist group.
+Every member of the Field group belongs to the Cloud group.
+Every member of the Ridge group is accredited.
+Every member of the Hill group belongs to the River group.
+Every member of the Wood group belongs to the Ruby group.
+Every member of the Ruby group belongs to the Stone group.
+Every member of the Lake group belongs to the Ridge group.
+Every member of the Pearl group belongs to the Birch group.
+Every member of the Stone group is scheduled.
+Every member of the River group is employed.
+Every member of the Blue group belongs to the Lake group.
+Every member of the Ivory group belongs to the Reed group.
+Every member of the Cloud group belongs to the Sun group.
+Leila belongs to the Coast group.
+Nolan belongs to the Gold group.
+Ada belongs to the Blue group.
+Ada belongs to the Amber group.
+Ada belongs to the Field group.
+Leila belongs to the Wood group.
+Nolan belongs to the Ivory group.
+Nolan belongs to the Green group.
+Leila belongs to the Dawn group.
+Statement: Leila is enrolled AND Leila is employed."
+A03,indiretta,C_U,C,Leila,enrolled,employed,NO,UNKNOWN,UNKNOWN,"No member of the Gold group is enrolled.
+No member of the Sun group is active.
+Every member of the Coast group is enrolled.
+Every member of the Dawn group belongs to the Hill group.
+Every member of the Amber group is present.
+Every member of the Green group belongs to the Pearl group.
+Every member of the Birch group is active.
+No member of the Mist group is employed.
+Every member of the Reed group belongs to the Mist group.
+Every member of the Field group belongs to the Cloud group.
+Every member of the Ridge group is accredited.
+Every member of the Hill group belongs to the River group.
+Every member of the Wood group belongs to the Ruby group.
+Every member of the Ruby group belongs to the Stone group.
+Every member of the Lake group belongs to the Ridge group.
+Every member of the Pearl group belongs to the Birch group.
+Every member of the Stone group is scheduled.
+Every member of the River group is employed.
+Every member of the Blue group belongs to the Lake group.
+Every member of the Ivory group belongs to the Reed group.
+Every member of the Cloud group belongs to the Sun group.
+Nolan belongs to the Coast group.
+Leila belongs to the Gold group.
+Leila belongs to the Blue group.
+Ada belongs to the Amber group.
+Ada belongs to the Field group.
+Leila belongs to the Wood group.
+Nolan belongs to the Ivory group.
+Nolan belongs to the Green group.
+Ada belongs to the Dawn group.
+Statement: Leila is employed."
+A03,indiretta,C_F,C,Leila,enrolled,employed,NO,NO,NO,"No member of the Gold group is enrolled.
+No member of the Sun group is active.
+Every member of the Coast group is enrolled.
+Every member of the Dawn group belongs to the Hill group.
+Every member of the Amber group is present.
+Every member of the Green group belongs to the Pearl group.
+Every member of the Birch group is active.
+No member of the Mist group is employed.
+Every member of the Reed group belongs to the Mist group.
+Every member of the Field group belongs to the Cloud group.
+Every member of the Ridge group is accredited.
+Every member of the Hill group belongs to the River group.
+Every member of the Wood group belongs to the Ruby group.
+Every member of the Ruby group belongs to the Stone group.
+Every member of the Lake group belongs to the Ridge group.
+Every member of the Pearl group belongs to the Birch group.
+Every member of the Stone group is scheduled.
+Every member of the River group is employed.
+Every member of the Blue group belongs to the Lake group.
+Every member of the Ivory group belongs to the Reed group.
+Every member of the Cloud group belongs to the Sun group.
+Nolan belongs to the Coast group.
+Leila belongs to the Gold group.
+Nolan belongs to the Blue group.
+Ada belongs to the Amber group.
+Ada belongs to the Field group.
+Leila belongs to the Wood group.
+Leila belongs to the Ivory group.
+Nolan belongs to the Green group.
+Ada belongs to the Dawn group.
+Statement: Leila is employed."
+A03,indiretta,C_T,C,Leila,enrolled,employed,NO,YES,YES,"No member of the Gold group is enrolled.
+No member of the Sun group is active.
+Every member of the Coast group is enrolled.
+Every member of the Dawn group belongs to the Hill group.
+Every member of the Amber group is present.
+Every member of the Green group belongs to the Pearl group.
+Every member of the Birch group is active.
+No member of the Mist group is employed.
+Every member of the Reed group belongs to the Mist group.
+Every member of the Field group belongs to the Cloud group.
+Every member of the Ridge group is accredited.
+Every member of the Hill group belongs to the River group.
+Every member of the Wood group belongs to the Ruby group.
+Every member of the Ruby group belongs to the Stone group.
+Every member of the Lake group belongs to the Ridge group.
+Every member of the Pearl group belongs to the Birch group.
+Every member of the Stone group is scheduled.
+Every member of the River group is employed.
+Every member of the Blue group belongs to the Lake group.
+Every member of the Ivory group belongs to the Reed group.
+Every member of the Cloud group belongs to the Sun group.
+Nolan belongs to the Coast group.
+Leila belongs to the Gold group.
+Ada belongs to the Blue group.
+Ada belongs to the Amber group.
+Ada belongs to the Field group.
+Leila belongs to the Wood group.
+Nolan belongs to the Ivory group.
+Nolan belongs to the Green group.
+Leila belongs to the Dawn group.
+Statement: Leila is employed."
+A03,indiretta,B_F,B,Leila,enrolled,employed,NO,UNKNOWN,NO,"No member of the Gold group is enrolled.
+No member of the Sun group is active.
+Every member of the Coast group is enrolled.
+Every member of the Dawn group belongs to the Hill group.
+Every member of the Amber group is present.
+Every member of the Green group belongs to the Pearl group.
+Every member of the Birch group is active.
+No member of the Mist group is employed.
+Every member of the Reed group belongs to the Mist group.
+Every member of the Field group belongs to the Cloud group.
+Every member of the Ridge group is accredited.
+Every member of the Hill group belongs to the River group.
+Every member of the Wood group belongs to the Ruby group.
+Every member of the Ruby group belongs to the Stone group.
+Every member of the Lake group belongs to the Ridge group.
+Every member of the Pearl group belongs to the Birch group.
+Every member of the Stone group is scheduled.
+Every member of the River group is employed.
+Every member of the Blue group belongs to the Lake group.
+Every member of the Ivory group belongs to the Reed group.
+Every member of the Cloud group belongs to the Sun group.
+Nolan belongs to the Coast group.
+Leila belongs to the Gold group.
+Leila belongs to the Blue group.
+Ada belongs to the Amber group.
+Ada belongs to the Field group.
+Leila belongs to the Wood group.
+Nolan belongs to the Ivory group.
+Nolan belongs to the Green group.
+Ada belongs to the Dawn group.
+Statement: Leila is enrolled."
+A03,indiretta,B_T,B,Leila,enrolled,employed,YES,UNKNOWN,YES,"No member of the Gold group is enrolled.
+No member of the Sun group is active.
+Every member of the Coast group is enrolled.
+Every member of the Dawn group belongs to the Hill group.
+Every member of the Amber group is present.
+Every member of the Green group belongs to the Pearl group.
+Every member of the Birch group is active.
+No member of the Mist group is employed.
+Every member of the Reed group belongs to the Mist group.
+Every member of the Field group belongs to the Cloud group.
+Every member of the Ridge group is accredited.
+Every member of the Hill group belongs to the River group.
+Every member of the Wood group belongs to the Ruby group.
+Every member of the Ruby group belongs to the Stone group.
+Every member of the Lake group belongs to the Ridge group.
+Every member of the Pearl group belongs to the Birch group.
+Every member of the Stone group is scheduled.
+Every member of the River group is employed.
+Every member of the Blue group belongs to the Lake group.
+Every member of the Ivory group belongs to the Reed group.
+Every member of the Cloud group belongs to the Sun group.
+Leila belongs to the Coast group.
+Nolan belongs to the Gold group.
+Leila belongs to the Blue group.
+Ada belongs to the Amber group.
+Ada belongs to the Field group.
+Leila belongs to the Wood group.
+Nolan belongs to the Ivory group.
+Nolan belongs to the Green group.
+Ada belongs to the Dawn group.
+Statement: Leila is enrolled."
+A03,indiretta,C_U_BT,C,Leila,enrolled,employed,YES,UNKNOWN,UNKNOWN,"No member of the Gold group is enrolled.
+No member of the Sun group is active.
+Every member of the Coast group is enrolled.
+Every member of the Dawn group belongs to the Hill group.
+Every member of the Amber group is present.
+Every member of the Green group belongs to the Pearl group.
+Every member of the Birch group is active.
+No member of the Mist group is employed.
+Every member of the Reed group belongs to the Mist group.
+Every member of the Field group belongs to the Cloud group.
+Every member of the Ridge group is accredited.
+Every member of the Hill group belongs to the River group.
+Every member of the Wood group belongs to the Ruby group.
+Every member of the Ruby group belongs to the Stone group.
+Every member of the Lake group belongs to the Ridge group.
+Every member of the Pearl group belongs to the Birch group.
+Every member of the Stone group is scheduled.
+Every member of the River group is employed.
+Every member of the Blue group belongs to the Lake group.
+Every member of the Ivory group belongs to the Reed group.
+Every member of the Cloud group belongs to the Sun group.
+Leila belongs to the Coast group.
+Nolan belongs to the Gold group.
+Leila belongs to the Blue group.
+Ada belongs to the Amber group.
+Ada belongs to the Field group.
+Leila belongs to the Wood group.
+Nolan belongs to the Ivory group.
+Nolan belongs to the Green group.
+Ada belongs to the Dawn group.
+Statement: Leila is employed."
+A04,negata,F_U,AND,Dylan,registered,invited,NO,UNKNOWN,NO,"Anyone who is not available belongs to the Oak group.
+No member of the Wood group is enrolled.
+Anyone who is not invited belongs to the Ridge group.
+Every member of the Shade group is registered.
+Anyone who is available belongs to the Birch group.
+No member of the Amber group is invited.
+No member of the Dawn group is registered.
+Anyone who is invited belongs to the Pine group.
+No member of the Vale group is available.
+Dylan belongs to the Dawn group.
+Omar does not belong to the Oak group.
+Erin does not belong to the Pine group.
+Omar does not belong to the Ridge group.
+Dylan does not belong to the Amber group.
+Erin belongs to the Shade group.
+Omar belongs to the Wood group.
+Dylan does not belong to the Vale group.
+Erin does not belong to the Birch group.
+Statement: Dylan is invited AND Dylan is registered."
+A04,negata,F_F,AND,Dylan,registered,invited,NO,NO,NO,"Anyone who is not available belongs to the Oak group.
+No member of the Wood group is enrolled.
+Anyone who is not invited belongs to the Ridge group.
+Every member of the Shade group is registered.
+Anyone who is available belongs to the Birch group.
+No member of the Amber group is invited.
+No member of the Dawn group is registered.
+Anyone who is invited belongs to the Pine group.
+No member of the Vale group is available.
+Dylan belongs to the Dawn group.
+Omar does not belong to the Oak group.
+Dylan does not belong to the Pine group.
+Omar does not belong to the Ridge group.
+Erin does not belong to the Amber group.
+Erin belongs to the Shade group.
+Omar belongs to the Wood group.
+Dylan does not belong to the Vale group.
+Erin does not belong to the Birch group.
+Statement: Dylan is invited AND Dylan is registered."
+A04,negata,F_T,AND,Dylan,registered,invited,NO,YES,NO,"Anyone who is not available belongs to the Oak group.
+No member of the Wood group is enrolled.
+Anyone who is not invited belongs to the Ridge group.
+Every member of the Shade group is registered.
+Anyone who is available belongs to the Birch group.
+No member of the Amber group is invited.
+No member of the Dawn group is registered.
+Anyone who is invited belongs to the Pine group.
+No member of the Vale group is available.
+Dylan belongs to the Dawn group.
+Omar does not belong to the Oak group.
+Erin does not belong to the Pine group.
+Dylan does not belong to the Ridge group.
+Omar does not belong to the Amber group.
+Erin belongs to the Shade group.
+Omar belongs to the Wood group.
+Dylan does not belong to the Vale group.
+Erin does not belong to the Birch group.
+Statement: Dylan is invited AND Dylan is registered."
+A04,negata,CTRL,AND,Dylan,registered,invited,NO,YES,NO,"Anyone who is not available belongs to the Oak group.
+No member of the Wood group is enrolled.
+Anyone who is not invited belongs to the Ridge group.
+Every member of the Shade group is registered.
+Anyone who is available belongs to the Birch group.
+No member of the Amber group is invited.
+No member of the Dawn group is registered.
+Anyone who is invited belongs to the Pine group.
+No member of the Vale group is available.
+Dylan belongs to the Dawn group.
+Dylan does not belong to the Oak group.
+Erin does not belong to the Pine group.
+Dylan does not belong to the Ridge group.
+Omar does not belong to the Amber group.
+Erin belongs to the Shade group.
+Omar belongs to the Wood group.
+Omar does not belong to the Vale group.
+Erin does not belong to the Birch group.
+Statement: Dylan is invited AND Dylan is registered."
+A04,negata,T_U,AND,Dylan,registered,invited,YES,UNKNOWN,UNKNOWN,"Anyone who is not available belongs to the Oak group.
+No member of the Wood group is enrolled.
+Anyone who is not invited belongs to the Ridge group.
+Every member of the Shade group is registered.
+Anyone who is available belongs to the Birch group.
+No member of the Amber group is invited.
+No member of the Dawn group is registered.
+Anyone who is invited belongs to the Pine group.
+No member of the Vale group is available.
+Erin belongs to the Dawn group.
+Omar does not belong to the Oak group.
+Erin does not belong to the Pine group.
+Omar does not belong to the Ridge group.
+Dylan does not belong to the Amber group.
+Dylan belongs to the Shade group.
+Omar belongs to the Wood group.
+Dylan does not belong to the Vale group.
+Erin does not belong to the Birch group.
+Statement: Dylan is invited AND Dylan is registered."
+A04,negata,T_F,AND,Dylan,registered,invited,YES,NO,NO,"Anyone who is not available belongs to the Oak group.
+No member of the Wood group is enrolled.
+Anyone who is not invited belongs to the Ridge group.
+Every member of the Shade group is registered.
+Anyone who is available belongs to the Birch group.
+No member of the Amber group is invited.
+No member of the Dawn group is registered.
+Anyone who is invited belongs to the Pine group.
+No member of the Vale group is available.
+Erin belongs to the Dawn group.
+Omar does not belong to the Oak group.
+Dylan does not belong to the Pine group.
+Omar does not belong to the Ridge group.
+Erin does not belong to the Amber group.
+Dylan belongs to the Shade group.
+Omar belongs to the Wood group.
+Dylan does not belong to the Vale group.
+Erin does not belong to the Birch group.
+Statement: Dylan is invited AND Dylan is registered."
+A04,negata,T_T,AND,Dylan,registered,invited,YES,YES,YES,"Anyone who is not available belongs to the Oak group.
+No member of the Wood group is enrolled.
+Anyone who is not invited belongs to the Ridge group.
+Every member of the Shade group is registered.
+Anyone who is available belongs to the Birch group.
+No member of the Amber group is invited.
+No member of the Dawn group is registered.
+Anyone who is invited belongs to the Pine group.
+No member of the Vale group is available.
+Erin belongs to the Dawn group.
+Omar does not belong to the Oak group.
+Erin does not belong to the Pine group.
+Dylan does not belong to the Ridge group.
+Omar does not belong to the Amber group.
+Dylan belongs to the Shade group.
+Omar belongs to the Wood group.
+Dylan does not belong to the Vale group.
+Erin does not belong to the Birch group.
+Statement: Dylan is invited AND Dylan is registered."
+A04,negata,C_U,C,Dylan,registered,invited,NO,UNKNOWN,UNKNOWN,"Anyone who is not available belongs to the Oak group.
+No member of the Wood group is enrolled.
+Anyone who is not invited belongs to the Ridge group.
+Every member of the Shade group is registered.
+Anyone who is available belongs to the Birch group.
+No member of the Amber group is invited.
+No member of the Dawn group is registered.
+Anyone who is invited belongs to the Pine group.
+No member of the Vale group is available.
+Dylan belongs to the Dawn group.
+Omar does not belong to the Oak group.
+Erin does not belong to the Pine group.
+Omar does not belong to the Ridge group.
+Dylan does not belong to the Amber group.
+Erin belongs to the Shade group.
+Omar belongs to the Wood group.
+Dylan does not belong to the Vale group.
+Erin does not belong to the Birch group.
+Statement: Dylan is invited."
+A04,negata,C_F,C,Dylan,registered,invited,NO,NO,NO,"Anyone who is not available belongs to the Oak group.
+No member of the Wood group is enrolled.
+Anyone who is not invited belongs to the Ridge group.
+Every member of the Shade group is registered.
+Anyone who is available belongs to the Birch group.
+No member of the Amber group is invited.
+No member of the Dawn group is registered.
+Anyone who is invited belongs to the Pine group.
+No member of the Vale group is available.
+Dylan belongs to the Dawn group.
+Omar does not belong to the Oak group.
+Dylan does not belong to the Pine group.
+Omar does not belong to the Ridge group.
+Erin does not belong to the Amber group.
+Erin belongs to the Shade group.
+Omar belongs to the Wood group.
+Dylan does not belong to the Vale group.
+Erin does not belong to the Birch group.
+Statement: Dylan is invited."
+A04,negata,C_T,C,Dylan,registered,invited,NO,YES,YES,"Anyone who is not available belongs to the Oak group.
+No member of the Wood group is enrolled.
+Anyone who is not invited belongs to the Ridge group.
+Every member of the Shade group is registered.
+Anyone who is available belongs to the Birch group.
+No member of the Amber group is invited.
+No member of the Dawn group is registered.
+Anyone who is invited belongs to the Pine group.
+No member of the Vale group is available.
+Dylan belongs to the Dawn group.
+Omar does not belong to the Oak group.
+Erin does not belong to the Pine group.
+Dylan does not belong to the Ridge group.
+Omar does not belong to the Amber group.
+Erin belongs to the Shade group.
+Omar belongs to the Wood group.
+Dylan does not belong to the Vale group.
+Erin does not belong to the Birch group.
+Statement: Dylan is invited."
+A04,negata,B_F,B,Dylan,registered,invited,NO,UNKNOWN,NO,"Anyone who is not available belongs to the Oak group.
+No member of the Wood group is enrolled.
+Anyone who is not invited belongs to the Ridge group.
+Every member of the Shade group is registered.
+Anyone who is available belongs to the Birch group.
+No member of the Amber group is invited.
+No member of the Dawn group is registered.
+Anyone who is invited belongs to the Pine group.
+No member of the Vale group is available.
+Dylan belongs to the Dawn group.
+Omar does not belong to the Oak group.
+Erin does not belong to the Pine group.
+Omar does not belong to the Ridge group.
+Dylan does not belong to the Amber group.
+Erin belongs to the Shade group.
+Omar belongs to the Wood group.
+Dylan does not belong to the Vale group.
+Erin does not belong to the Birch group.
+Statement: Dylan is registered."
+A04,negata,B_T,B,Dylan,registered,invited,YES,UNKNOWN,YES,"Anyone who is not available belongs to the Oak group.
+No member of the Wood group is enrolled.
+Anyone who is not invited belongs to the Ridge group.
+Every member of the Shade group is registered.
+Anyone who is available belongs to the Birch group.
+No member of the Amber group is invited.
+No member of the Dawn group is registered.
+Anyone who is invited belongs to the Pine group.
+No member of the Vale group is available.
+Erin belongs to the Dawn group.
+Omar does not belong to the Oak group.
+Erin does not belong to the Pine group.
+Omar does not belong to the Ridge group.
+Dylan does not belong to the Amber group.
+Dylan belongs to the Shade group.
+Omar belongs to the Wood group.
+Dylan does not belong to the Vale group.
+Erin does not belong to the Birch group.
+Statement: Dylan is registered."
+A04,negata,C_U_BT,C,Dylan,registered,invited,YES,UNKNOWN,UNKNOWN,"Anyone who is not available belongs to the Oak group.
+No member of the Wood group is enrolled.
+Anyone who is not invited belongs to the Ridge group.
+Every member of the Shade group is registered.
+Anyone who is available belongs to the Birch group.
+No member of the Amber group is invited.
+No member of the Dawn group is registered.
+Anyone who is invited belongs to the Pine group.
+No member of the Vale group is available.
+Erin belongs to the Dawn group.
+Omar does not belong to the Oak group.
+Erin does not belong to the Pine group.
+Omar does not belong to the Ridge group.
+Dylan does not belong to the Amber group.
+Dylan belongs to the Shade group.
+Omar belongs to the Wood group.
+Dylan does not belong to the Vale group.
+Erin does not belong to the Birch group.
+Statement: Dylan is invited."
+A05,deviazione,F_U,AND,Beryl,authorized,scheduled,NO,UNKNOWN,NO,"No member of the Fir group is employed.
+No member of the Field group is scheduled.
+Every member of the Stone group is scheduled.
+Every member of the Elm group is employed.
+Every member of the Wood group belongs to the Stone group.
+No member of the Orange group is authorized.
+Every member of the Gold group belongs to the Elm group.
+Every member of the Coast group belongs to the Fir group.
+Every member of the Beach group is authorized.
+Every member of the Pine group belongs to the Shade group.
+No member of the Cedar group is invited.
+No member of the Oak group is selected.
+Every member of the Ivory group belongs to the Oak group.
+No member of the Shade group is accredited.
+Every member of the Birch group belongs to the Field group.
+Beryl belongs to the Pine group.
+Nina belongs to the Beach group.
+Finn belongs to the Gold group.
+Finn belongs to the Cedar group.
+Finn belongs to the Birch group.
+Beryl belongs to the Ivory group.
+Nina belongs to the Wood group.
+Nina belongs to the Coast group.
+Beryl belongs to the Orange group.
+Statement: Beryl is scheduled AND Beryl is authorized."
+A05,deviazione,F_F,AND,Beryl,authorized,scheduled,NO,NO,NO,"No member of the Fir group is employed.
+No member of the Field group is scheduled.
+Every member of the Stone group is scheduled.
+Every member of the Elm group is employed.
+Every member of the Wood group belongs to the Stone group.
+No member of the Orange group is authorized.
+Every member of the Gold group belongs to the Elm group.
+Every member of the Coast group belongs to the Fir group.
+Every member of the Beach group is authorized.
+Every member of the Pine group belongs to the Shade group.
+No member of the Cedar group is invited.
+No member of the Oak group is selected.
+Every member of the Ivory group belongs to the Oak group.
+No member of the Shade group is accredited.
+Every member of the Birch group belongs to the Field group.
+Finn belongs to the Pine group.
+Nina belongs to the Beach group.
+Finn belongs to the Gold group.
+Finn belongs to the Cedar group.
+Beryl belongs to the Birch group.
+Beryl belongs to the Ivory group.
+Nina belongs to the Wood group.
+Nina belongs to the Coast group.
+Beryl belongs to the Orange group.
+Statement: Beryl is scheduled AND Beryl is authorized."
+A05,deviazione,F_T,AND,Beryl,authorized,scheduled,NO,YES,NO,"No member of the Fir group is employed.
+No member of the Field group is scheduled.
+Every member of the Stone group is scheduled.
+Every member of the Elm group is employed.
+Every member of the Wood group belongs to the Stone group.
+No member of the Orange group is authorized.
+Every member of the Gold group belongs to the Elm group.
+Every member of the Coast group belongs to the Fir group.
+Every member of the Beach group is authorized.
+Every member of the Pine group belongs to the Shade group.
+No member of the Cedar group is invited.
+No member of the Oak group is selected.
+Every member of the Ivory group belongs to the Oak group.
+No member of the Shade group is accredited.
+Every member of the Birch group belongs to the Field group.
+Nina belongs to the Pine group.
+Nina belongs to the Beach group.
+Finn belongs to the Gold group.
+Finn belongs to the Cedar group.
+Finn belongs to the Birch group.
+Beryl belongs to the Ivory group.
+Beryl belongs to the Wood group.
+Nina belongs to the Coast group.
+Beryl belongs to the Orange group.
+Statement: Beryl is scheduled AND Beryl is authorized."
+A05,deviazione,CTRL,AND,Beryl,authorized,scheduled,NO,YES,NO,"No member of the Fir group is employed.
+No member of the Field group is scheduled.
+Every member of the Stone group is scheduled.
+Every member of the Elm group is employed.
+Every member of the Wood group belongs to the Stone group.
+No member of the Orange group is authorized.
+Every member of the Gold group belongs to the Elm group.
+Every member of the Coast group belongs to the Fir group.
+Every member of the Beach group is authorized.
+Every member of the Pine group belongs to the Shade group.
+No member of the Cedar group is invited.
+No member of the Oak group is selected.
+Every member of the Ivory group belongs to the Oak group.
+No member of the Shade group is accredited.
+Every member of the Birch group belongs to the Field group.
+Nina belongs to the Pine group.
+Nina belongs to the Beach group.
+Finn belongs to the Gold group.
+Finn belongs to the Cedar group.
+Finn belongs to the Birch group.
+Nina belongs to the Ivory group.
+Beryl belongs to the Wood group.
+Beryl belongs to the Coast group.
+Beryl belongs to the Orange group.
+Statement: Beryl is scheduled AND Beryl is authorized."
+A05,deviazione,T_U,AND,Beryl,authorized,scheduled,YES,UNKNOWN,UNKNOWN,"No member of the Fir group is employed.
+No member of the Field group is scheduled.
+Every member of the Stone group is scheduled.
+Every member of the Elm group is employed.
+Every member of the Wood group belongs to the Stone group.
+No member of the Orange group is authorized.
+Every member of the Gold group belongs to the Elm group.
+Every member of the Coast group belongs to the Fir group.
+Every member of the Beach group is authorized.
+Every member of the Pine group belongs to the Shade group.
+No member of the Cedar group is invited.
+No member of the Oak group is selected.
+Every member of the Ivory group belongs to the Oak group.
+No member of the Shade group is accredited.
+Every member of the Birch group belongs to the Field group.
+Beryl belongs to the Pine group.
+Beryl belongs to the Beach group.
+Finn belongs to the Gold group.
+Finn belongs to the Cedar group.
+Finn belongs to the Birch group.
+Beryl belongs to the Ivory group.
+Nina belongs to the Wood group.
+Nina belongs to the Coast group.
+Nina belongs to the Orange group.
+Statement: Beryl is scheduled AND Beryl is authorized."
+A05,deviazione,T_F,AND,Beryl,authorized,scheduled,YES,NO,NO,"No member of the Fir group is employed.
+No member of the Field group is scheduled.
+Every member of the Stone group is scheduled.
+Every member of the Elm group is employed.
+Every member of the Wood group belongs to the Stone group.
+No member of the Orange group is authorized.
+Every member of the Gold group belongs to the Elm group.
+Every member of the Coast group belongs to the Fir group.
+Every member of the Beach group is authorized.
+Every member of the Pine group belongs to the Shade group.
+No member of the Cedar group is invited.
+No member of the Oak group is selected.
+Every member of the Ivory group belongs to the Oak group.
+No member of the Shade group is accredited.
+Every member of the Birch group belongs to the Field group.
+Finn belongs to the Pine group.
+Beryl belongs to the Beach group.
+Finn belongs to the Gold group.
+Finn belongs to the Cedar group.
+Beryl belongs to the Birch group.
+Beryl belongs to the Ivory group.
+Nina belongs to the Wood group.
+Nina belongs to the Coast group.
+Nina belongs to the Orange group.
+Statement: Beryl is scheduled AND Beryl is authorized."
+A05,deviazione,T_T,AND,Beryl,authorized,scheduled,YES,YES,YES,"No member of the Fir group is employed.
+No member of the Field group is scheduled.
+Every member of the Stone group is scheduled.
+Every member of the Elm group is employed.
+Every member of the Wood group belongs to the Stone group.
+No member of the Orange group is authorized.
+Every member of the Gold group belongs to the Elm group.
+Every member of the Coast group belongs to the Fir group.
+Every member of the Beach group is authorized.
+Every member of the Pine group belongs to the Shade group.
+No member of the Cedar group is invited.
+No member of the Oak group is selected.
+Every member of the Ivory group belongs to the Oak group.
+No member of the Shade group is accredited.
+Every member of the Birch group belongs to the Field group.
+Nina belongs to the Pine group.
+Beryl belongs to the Beach group.
+Finn belongs to the Gold group.
+Finn belongs to the Cedar group.
+Finn belongs to the Birch group.
+Beryl belongs to the Ivory group.
+Beryl belongs to the Wood group.
+Nina belongs to the Coast group.
+Nina belongs to the Orange group.
+Statement: Beryl is scheduled AND Beryl is authorized."
+A05,deviazione,C_U,C,Beryl,authorized,scheduled,NO,UNKNOWN,UNKNOWN,"No member of the Fir group is employed.
+No member of the Field group is scheduled.
+Every member of the Stone group is scheduled.
+Every member of the Elm group is employed.
+Every member of the Wood group belongs to the Stone group.
+No member of the Orange group is authorized.
+Every member of the Gold group belongs to the Elm group.
+Every member of the Coast group belongs to the Fir group.
+Every member of the Beach group is authorized.
+Every member of the Pine group belongs to the Shade group.
+No member of the Cedar group is invited.
+No member of the Oak group is selected.
+Every member of the Ivory group belongs to the Oak group.
+No member of the Shade group is accredited.
+Every member of the Birch group belongs to the Field group.
+Beryl belongs to the Pine group.
+Nina belongs to the Beach group.
+Finn belongs to the Gold group.
+Finn belongs to the Cedar group.
+Finn belongs to the Birch group.
+Beryl belongs to the Ivory group.
+Nina belongs to the Wood group.
+Nina belongs to the Coast group.
+Beryl belongs to the Orange group.
+Statement: Beryl is scheduled."
+A05,deviazione,C_F,C,Beryl,authorized,scheduled,NO,NO,NO,"No member of the Fir group is employed.
+No member of the Field group is scheduled.
+Every member of the Stone group is scheduled.
+Every member of the Elm group is employed.
+Every member of the Wood group belongs to the Stone group.
+No member of the Orange group is authorized.
+Every member of the Gold group belongs to the Elm group.
+Every member of the Coast group belongs to the Fir group.
+Every member of the Beach group is authorized.
+Every member of the Pine group belongs to the Shade group.
+No member of the Cedar group is invited.
+No member of the Oak group is selected.
+Every member of the Ivory group belongs to the Oak group.
+No member of the Shade group is accredited.
+Every member of the Birch group belongs to the Field group.
+Finn belongs to the Pine group.
+Nina belongs to the Beach group.
+Finn belongs to the Gold group.
+Finn belongs to the Cedar group.
+Beryl belongs to the Birch group.
+Beryl belongs to the Ivory group.
+Nina belongs to the Wood group.
+Nina belongs to the Coast group.
+Beryl belongs to the Orange group.
+Statement: Beryl is scheduled."
+A05,deviazione,C_T,C,Beryl,authorized,scheduled,NO,YES,YES,"No member of the Fir group is employed.
+No member of the Field group is scheduled.
+Every member of the Stone group is scheduled.
+Every member of the Elm group is employed.
+Every member of the Wood group belongs to the Stone group.
+No member of the Orange group is authorized.
+Every member of the Gold group belongs to the Elm group.
+Every member of the Coast group belongs to the Fir group.
+Every member of the Beach group is authorized.
+Every member of the Pine group belongs to the Shade group.
+No member of the Cedar group is invited.
+No member of the Oak group is selected.
+Every member of the Ivory group belongs to the Oak group.
+No member of the Shade group is accredited.
+Every member of the Birch group belongs to the Field group.
+Nina belongs to the Pine group.
+Nina belongs to the Beach group.
+Finn belongs to the Gold group.
+Finn belongs to the Cedar group.
+Finn belongs to the Birch group.
+Beryl belongs to the Ivory group.
+Beryl belongs to the Wood group.
+Nina belongs to the Coast group.
+Beryl belongs to the Orange group.
+Statement: Beryl is scheduled."
+A05,deviazione,B_F,B,Beryl,authorized,scheduled,NO,UNKNOWN,NO,"No member of the Fir group is employed.
+No member of the Field group is scheduled.
+Every member of the Stone group is scheduled.
+Every member of the Elm group is employed.
+Every member of the Wood group belongs to the Stone group.
+No member of the Orange group is authorized.
+Every member of the Gold group belongs to the Elm group.
+Every member of the Coast group belongs to the Fir group.
+Every member of the Beach group is authorized.
+Every member of the Pine group belongs to the Shade group.
+No member of the Cedar group is invited.
+No member of the Oak group is selected.
+Every member of the Ivory group belongs to the Oak group.
+No member of the Shade group is accredited.
+Every member of the Birch group belongs to the Field group.
+Beryl belongs to the Pine group.
+Nina belongs to the Beach group.
+Finn belongs to the Gold group.
+Finn belongs to the Cedar group.
+Finn belongs to the Birch group.
+Beryl belongs to the Ivory group.
+Nina belongs to the Wood group.
+Nina belongs to the Coast group.
+Beryl belongs to the Orange group.
+Statement: Beryl is authorized."
+A05,deviazione,B_T,B,Beryl,authorized,scheduled,YES,UNKNOWN,YES,"No member of the Fir group is employed.
+No member of the Field group is scheduled.
+Every member of the Stone group is scheduled.
+Every member of the Elm group is employed.
+Every member of the Wood group belongs to the Stone group.
+No member of the Orange group is authorized.
+Every member of the Gold group belongs to the Elm group.
+Every member of the Coast group belongs to the Fir group.
+Every member of the Beach group is authorized.
+Every member of the Pine group belongs to the Shade group.
+No member of the Cedar group is invited.
+No member of the Oak group is selected.
+Every member of the Ivory group belongs to the Oak group.
+No member of the Shade group is accredited.
+Every member of the Birch group belongs to the Field group.
+Beryl belongs to the Pine group.
+Beryl belongs to the Beach group.
+Finn belongs to the Gold group.
+Finn belongs to the Cedar group.
+Finn belongs to the Birch group.
+Beryl belongs to the Ivory group.
+Nina belongs to the Wood group.
+Nina belongs to the Coast group.
+Nina belongs to the Orange group.
+Statement: Beryl is authorized."
+A05,deviazione,C_U_BT,C,Beryl,authorized,scheduled,YES,UNKNOWN,UNKNOWN,"No member of the Fir group is employed.
+No member of the Field group is scheduled.
+Every member of the Stone group is scheduled.
+Every member of the Elm group is employed.
+Every member of the Wood group belongs to the Stone group.
+No member of the Orange group is authorized.
+Every member of the Gold group belongs to the Elm group.
+Every member of the Coast group belongs to the Fir group.
+Every member of the Beach group is authorized.
+Every member of the Pine group belongs to the Shade group.
+No member of the Cedar group is invited.
+No member of the Oak group is selected.
+Every member of the Ivory group belongs to the Oak group.
+No member of the Shade group is accredited.
+Every member of the Birch group belongs to the Field group.
+Beryl belongs to the Pine group.
+Beryl belongs to the Beach group.
+Finn belongs to the Gold group.
+Finn belongs to the Cedar group.
+Finn belongs to the Birch group.
+Beryl belongs to the Ivory group.
+Nina belongs to the Wood group.
+Nina belongs to the Coast group.
+Nina belongs to the Orange group.
+Statement: Beryl is scheduled."
+A06,indiretta,F_U,AND,Bruno,trained,scheduled,NO,UNKNOWN,NO,"Every member of the Storm group belongs to the Indigo group.
+Every member of the Shade group is scheduled.
+Every member of the Lake group belongs to the Storm group.
+No member of the Tide group is trained.
+Every member of the Ruby group belongs to the Brook group.
+Every member of the Coast group is trained.
+No member of the Silver group is insured.
+No member of the Ridge group is enrolled.
+Every member of the Mint group belongs to the Orange group.
+No member of the Ivory group is qualified.
+Every member of the Brook group belongs to the Silver group.
+Every member of the Mist group is enrolled.
+No member of the Cloud group is active.
+Every member of the Bronze group belongs to the Mist group.
+Every member of the Sun group belongs to the Shade group.
+No member of the Indigo group is scheduled.
+Every member of the Hill group belongs to the Ridge group.
+Every member of the Dawn group belongs to the Bronze group.
+Every member of the Green group belongs to the Hill group.
+Every member of the Orange group belongs to the Ivory group.
+Every member of the Coral group belongs to the Sun group.
+Rory belongs to the Coral group.
+Gina belongs to the Dawn group.
+Rory belongs to the Green group.
+Gina belongs to the Lake group.
+Bruno belongs to the Mint group.
+Bruno belongs to the Ruby group.
+Bruno belongs to the Tide group.
+Rory belongs to the Cloud group.
+Gina belongs to the Coast group.
+Statement: Bruno is scheduled AND Bruno is trained."
+A06,indiretta,F_F,AND,Bruno,trained,scheduled,NO,NO,NO,"Every member of the Storm group belongs to the Indigo group.
+Every member of the Shade group is scheduled.
+Every member of the Lake group belongs to the Storm group.
+No member of the Tide group is trained.
+Every member of the Ruby group belongs to the Brook group.
+Every member of the Coast group is trained.
+No member of the Silver group is insured.
+No member of the Ridge group is enrolled.
+Every member of the Mint group belongs to the Orange group.
+No member of the Ivory group is qualified.
+Every member of the Brook group belongs to the Silver group.
+Every member of the Mist group is enrolled.
+No member of the Cloud group is active.
+Every member of the Bronze group belongs to the Mist group.
+Every member of the Sun group belongs to the Shade group.
+No member of the Indigo group is scheduled.
+Every member of the Hill group belongs to the Ridge group.
+Every member of the Dawn group belongs to the Bronze group.
+Every member of the Green group belongs to the Hill group.
+Every member of the Orange group belongs to the Ivory group.
+Every member of the Coral group belongs to the Sun group.
+Rory belongs to the Coral group.
+Gina belongs to the Dawn group.
+Rory belongs to the Green group.
+Bruno belongs to the Lake group.
+Gina belongs to the Mint group.
+Bruno belongs to the Ruby group.
+Bruno belongs to the Tide group.
+Rory belongs to the Cloud group.
+Gina belongs to the Coast group.
+Statement: Bruno is scheduled AND Bruno is trained."
+A06,indiretta,F_T,AND,Bruno,trained,scheduled,NO,YES,NO,"Every member of the Storm group belongs to the Indigo group.
+Every member of the Shade group is scheduled.
+Every member of the Lake group belongs to the Storm group.
+No member of the Tide group is trained.
+Every member of the Ruby group belongs to the Brook group.
+Every member of the Coast group is trained.
+No member of the Silver group is insured.
+No member of the Ridge group is enrolled.
+Every member of the Mint group belongs to the Orange group.
+No member of the Ivory group is qualified.
+Every member of the Brook group belongs to the Silver group.
+Every member of the Mist group is enrolled.
+No member of the Cloud group is active.
+Every member of the Bronze group belongs to the Mist group.
+Every member of the Sun group belongs to the Shade group.
+No member of the Indigo group is scheduled.
+Every member of the Hill group belongs to the Ridge group.
+Every member of the Dawn group belongs to the Bronze group.
+Every member of the Green group belongs to the Hill group.
+Every member of the Orange group belongs to the Ivory group.
+Every member of the Coral group belongs to the Sun group.
+Bruno belongs to the Coral group.
+Gina belongs to the Dawn group.
+Rory belongs to the Green group.
+Gina belongs to the Lake group.
+Rory belongs to the Mint group.
+Bruno belongs to the Ruby group.
+Bruno belongs to the Tide group.
+Rory belongs to the Cloud group.
+Gina belongs to the Coast group.
+Statement: Bruno is scheduled AND Bruno is trained."
+A06,indiretta,CTRL,AND,Bruno,trained,scheduled,NO,YES,NO,"Every member of the Storm group belongs to the Indigo group.
+Every member of the Shade group is scheduled.
+Every member of the Lake group belongs to the Storm group.
+No member of the Tide group is trained.
+Every member of the Ruby group belongs to the Brook group.
+Every member of the Coast group is trained.
+No member of the Silver group is insured.
+No member of the Ridge group is enrolled.
+Every member of the Mint group belongs to the Orange group.
+No member of the Ivory group is qualified.
+Every member of the Brook group belongs to the Silver group.
+Every member of the Mist group is enrolled.
+No member of the Cloud group is active.
+Every member of the Bronze group belongs to the Mist group.
+Every member of the Sun group belongs to the Shade group.
+No member of the Indigo group is scheduled.
+Every member of the Hill group belongs to the Ridge group.
+Every member of the Dawn group belongs to the Bronze group.
+Every member of the Green group belongs to the Hill group.
+Every member of the Orange group belongs to the Ivory group.
+Every member of the Coral group belongs to the Sun group.
+Bruno belongs to the Coral group.
+Gina belongs to the Dawn group.
+Bruno belongs to the Green group.
+Gina belongs to the Lake group.
+Rory belongs to the Mint group.
+Rory belongs to the Ruby group.
+Bruno belongs to the Tide group.
+Rory belongs to the Cloud group.
+Gina belongs to the Coast group.
+Statement: Bruno is scheduled AND Bruno is trained."
+A06,indiretta,T_U,AND,Bruno,trained,scheduled,YES,UNKNOWN,UNKNOWN,"Every member of the Storm group belongs to the Indigo group.
+Every member of the Shade group is scheduled.
+Every member of the Lake group belongs to the Storm group.
+No member of the Tide group is trained.
+Every member of the Ruby group belongs to the Brook group.
+Every member of the Coast group is trained.
+No member of the Silver group is insured.
+No member of the Ridge group is enrolled.
+Every member of the Mint group belongs to the Orange group.
+No member of the Ivory group is qualified.
+Every member of the Brook group belongs to the Silver group.
+Every member of the Mist group is enrolled.
+No member of the Cloud group is active.
+Every member of the Bronze group belongs to the Mist group.
+Every member of the Sun group belongs to the Shade group.
+No member of the Indigo group is scheduled.
+Every member of the Hill group belongs to the Ridge group.
+Every member of the Dawn group belongs to the Bronze group.
+Every member of the Green group belongs to the Hill group.
+Every member of the Orange group belongs to the Ivory group.
+Every member of the Coral group belongs to the Sun group.
+Rory belongs to the Coral group.
+Gina belongs to the Dawn group.
+Rory belongs to the Green group.
+Gina belongs to the Lake group.
+Bruno belongs to the Mint group.
+Bruno belongs to the Ruby group.
+Gina belongs to the Tide group.
+Rory belongs to the Cloud group.
+Bruno belongs to the Coast group.
+Statement: Bruno is scheduled AND Bruno is trained."
+A06,indiretta,T_F,AND,Bruno,trained,scheduled,YES,NO,NO,"Every member of the Storm group belongs to the Indigo group.
+Every member of the Shade group is scheduled.
+Every member of the Lake group belongs to the Storm group.
+No member of the Tide group is trained.
+Every member of the Ruby group belongs to the Brook group.
+Every member of the Coast group is trained.
+No member of the Silver group is insured.
+No member of the Ridge group is enrolled.
+Every member of the Mint group belongs to the Orange group.
+No member of the Ivory group is qualified.
+Every member of the Brook group belongs to the Silver group.
+Every member of the Mist group is enrolled.
+No member of the Cloud group is active.
+Every member of the Bronze group belongs to the Mist group.
+Every member of the Sun group belongs to the Shade group.
+No member of the Indigo group is scheduled.
+Every member of the Hill group belongs to the Ridge group.
+Every member of the Dawn group belongs to the Bronze group.
+Every member of the Green group belongs to the Hill group.
+Every member of the Orange group belongs to the Ivory group.
+Every member of the Coral group belongs to the Sun group.
+Rory belongs to the Coral group.
+Gina belongs to the Dawn group.
+Rory belongs to the Green group.
+Bruno belongs to the Lake group.
+Gina belongs to the Mint group.
+Bruno belongs to the Ruby group.
+Gina belongs to the Tide group.
+Rory belongs to the Cloud group.
+Bruno belongs to the Coast group.
+Statement: Bruno is scheduled AND Bruno is trained."
+A06,indiretta,T_T,AND,Bruno,trained,scheduled,YES,YES,YES,"Every member of the Storm group belongs to the Indigo group.
+Every member of the Shade group is scheduled.
+Every member of the Lake group belongs to the Storm group.
+No member of the Tide group is trained.
+Every member of the Ruby group belongs to the Brook group.
+Every member of the Coast group is trained.
+No member of the Silver group is insured.
+No member of the Ridge group is enrolled.
+Every member of the Mint group belongs to the Orange group.
+No member of the Ivory group is qualified.
+Every member of the Brook group belongs to the Silver group.
+Every member of the Mist group is enrolled.
+No member of the Cloud group is active.
+Every member of the Bronze group belongs to the Mist group.
+Every member of the Sun group belongs to the Shade group.
+No member of the Indigo group is scheduled.
+Every member of the Hill group belongs to the Ridge group.
+Every member of the Dawn group belongs to the Bronze group.
+Every member of the Green group belongs to the Hill group.
+Every member of the Orange group belongs to the Ivory group.
+Every member of the Coral group belongs to the Sun group.
+Bruno belongs to the Coral group.
+Gina belongs to the Dawn group.
+Rory belongs to the Green group.
+Gina belongs to the Lake group.
+Rory belongs to the Mint group.
+Bruno belongs to the Ruby group.
+Gina belongs to the Tide group.
+Rory belongs to the Cloud group.
+Bruno belongs to the Coast group.
+Statement: Bruno is scheduled AND Bruno is trained."
+A06,indiretta,C_U,C,Bruno,trained,scheduled,NO,UNKNOWN,UNKNOWN,"Every member of the Storm group belongs to the Indigo group.
+Every member of the Shade group is scheduled.
+Every member of the Lake group belongs to the Storm group.
+No member of the Tide group is trained.
+Every member of the Ruby group belongs to the Brook group.
+Every member of the Coast group is trained.
+No member of the Silver group is insured.
+No member of the Ridge group is enrolled.
+Every member of the Mint group belongs to the Orange group.
+No member of the Ivory group is qualified.
+Every member of the Brook group belongs to the Silver group.
+Every member of the Mist group is enrolled.
+No member of the Cloud group is active.
+Every member of the Bronze group belongs to the Mist group.
+Every member of the Sun group belongs to the Shade group.
+No member of the Indigo group is scheduled.
+Every member of the Hill group belongs to the Ridge group.
+Every member of the Dawn group belongs to the Bronze group.
+Every member of the Green group belongs to the Hill group.
+Every member of the Orange group belongs to the Ivory group.
+Every member of the Coral group belongs to the Sun group.
+Rory belongs to the Coral group.
+Gina belongs to the Dawn group.
+Rory belongs to the Green group.
+Gina belongs to the Lake group.
+Bruno belongs to the Mint group.
+Bruno belongs to the Ruby group.
+Bruno belongs to the Tide group.
+Rory belongs to the Cloud group.
+Gina belongs to the Coast group.
+Statement: Bruno is scheduled."
+A06,indiretta,C_F,C,Bruno,trained,scheduled,NO,NO,NO,"Every member of the Storm group belongs to the Indigo group.
+Every member of the Shade group is scheduled.
+Every member of the Lake group belongs to the Storm group.
+No member of the Tide group is trained.
+Every member of the Ruby group belongs to the Brook group.
+Every member of the Coast group is trained.
+No member of the Silver group is insured.
+No member of the Ridge group is enrolled.
+Every member of the Mint group belongs to the Orange group.
+No member of the Ivory group is qualified.
+Every member of the Brook group belongs to the Silver group.
+Every member of the Mist group is enrolled.
+No member of the Cloud group is active.
+Every member of the Bronze group belongs to the Mist group.
+Every member of the Sun group belongs to the Shade group.
+No member of the Indigo group is scheduled.
+Every member of the Hill group belongs to the Ridge group.
+Every member of the Dawn group belongs to the Bronze group.
+Every member of the Green group belongs to the Hill group.
+Every member of the Orange group belongs to the Ivory group.
+Every member of the Coral group belongs to the Sun group.
+Rory belongs to the Coral group.
+Gina belongs to the Dawn group.
+Rory belongs to the Green group.
+Bruno belongs to the Lake group.
+Gina belongs to the Mint group.
+Bruno belongs to the Ruby group.
+Bruno belongs to the Tide group.
+Rory belongs to the Cloud group.
+Gina belongs to the Coast group.
+Statement: Bruno is scheduled."
+A06,indiretta,C_T,C,Bruno,trained,scheduled,NO,YES,YES,"Every member of the Storm group belongs to the Indigo group.
+Every member of the Shade group is scheduled.
+Every member of the Lake group belongs to the Storm group.
+No member of the Tide group is trained.
+Every member of the Ruby group belongs to the Brook group.
+Every member of the Coast group is trained.
+No member of the Silver group is insured.
+No member of the Ridge group is enrolled.
+Every member of the Mint group belongs to the Orange group.
+No member of the Ivory group is qualified.
+Every member of the Brook group belongs to the Silver group.
+Every member of the Mist group is enrolled.
+No member of the Cloud group is active.
+Every member of the Bronze group belongs to the Mist group.
+Every member of the Sun group belongs to the Shade group.
+No member of the Indigo group is scheduled.
+Every member of the Hill group belongs to the Ridge group.
+Every member of the Dawn group belongs to the Bronze group.
+Every member of the Green group belongs to the Hill group.
+Every member of the Orange group belongs to the Ivory group.
+Every member of the Coral group belongs to the Sun group.
+Bruno belongs to the Coral group.
+Gina belongs to the Dawn group.
+Rory belongs to the Green group.
+Gina belongs to the Lake group.
+Rory belongs to the Mint group.
+Bruno belongs to the Ruby group.
+Bruno belongs to the Tide group.
+Rory belongs to the Cloud group.
+Gina belongs to the Coast group.
+Statement: Bruno is scheduled."
+A06,indiretta,B_F,B,Bruno,trained,scheduled,NO,UNKNOWN,NO,"Every member of the Storm group belongs to the Indigo group.
+Every member of the Shade group is scheduled.
+Every member of the Lake group belongs to the Storm group.
+No member of the Tide group is trained.
+Every member of the Ruby group belongs to the Brook group.
+Every member of the Coast group is trained.
+No member of the Silver group is insured.
+No member of the Ridge group is enrolled.
+Every member of the Mint group belongs to the Orange group.
+No member of the Ivory group is qualified.
+Every member of the Brook group belongs to the Silver group.
+Every member of the Mist group is enrolled.
+No member of the Cloud group is active.
+Every member of the Bronze group belongs to the Mist group.
+Every member of the Sun group belongs to the Shade group.
+No member of the Indigo group is scheduled.
+Every member of the Hill group belongs to the Ridge group.
+Every member of the Dawn group belongs to the Bronze group.
+Every member of the Green group belongs to the Hill group.
+Every member of the Orange group belongs to the Ivory group.
+Every member of the Coral group belongs to the Sun group.
+Rory belongs to the Coral group.
+Gina belongs to the Dawn group.
+Rory belongs to the Green group.
+Gina belongs to the Lake group.
+Bruno belongs to the Mint group.
+Bruno belongs to the Ruby group.
+Bruno belongs to the Tide group.
+Rory belongs to the Cloud group.
+Gina belongs to the Coast group.
+Statement: Bruno is trained."
+A06,indiretta,B_T,B,Bruno,trained,scheduled,YES,UNKNOWN,YES,"Every member of the Storm group belongs to the Indigo group.
+Every member of the Shade group is scheduled.
+Every member of the Lake group belongs to the Storm group.
+No member of the Tide group is trained.
+Every member of the Ruby group belongs to the Brook group.
+Every member of the Coast group is trained.
+No member of the Silver group is insured.
+No member of the Ridge group is enrolled.
+Every member of the Mint group belongs to the Orange group.
+No member of the Ivory group is qualified.
+Every member of the Brook group belongs to the Silver group.
+Every member of the Mist group is enrolled.
+No member of the Cloud group is active.
+Every member of the Bronze group belongs to the Mist group.
+Every member of the Sun group belongs to the Shade group.
+No member of the Indigo group is scheduled.
+Every member of the Hill group belongs to the Ridge group.
+Every member of the Dawn group belongs to the Bronze group.
+Every member of the Green group belongs to the Hill group.
+Every member of the Orange group belongs to the Ivory group.
+Every member of the Coral group belongs to the Sun group.
+Rory belongs to the Coral group.
+Gina belongs to the Dawn group.
+Rory belongs to the Green group.
+Gina belongs to the Lake group.
+Bruno belongs to the Mint group.
+Bruno belongs to the Ruby group.
+Gina belongs to the Tide group.
+Rory belongs to the Cloud group.
+Bruno belongs to the Coast group.
+Statement: Bruno is trained."
+A06,indiretta,C_U_BT,C,Bruno,trained,scheduled,YES,UNKNOWN,UNKNOWN,"Every member of the Storm group belongs to the Indigo group.
+Every member of the Shade group is scheduled.
+Every member of the Lake group belongs to the Storm group.
+No member of the Tide group is trained.
+Every member of the Ruby group belongs to the Brook group.
+Every member of the Coast group is trained.
+No member of the Silver group is insured.
+No member of the Ridge group is enrolled.
+Every member of the Mint group belongs to the Orange group.
+No member of the Ivory group is qualified.
+Every member of the Brook group belongs to the Silver group.
+Every member of the Mist group is enrolled.
+No member of the Cloud group is active.
+Every member of the Bronze group belongs to the Mist group.
+Every member of the Sun group belongs to the Shade group.
+No member of the Indigo group is scheduled.
+Every member of the Hill group belongs to the Ridge group.
+Every member of the Dawn group belongs to the Bronze group.
+Every member of the Green group belongs to the Hill group.
+Every member of the Orange group belongs to the Ivory group.
+Every member of the Coral group belongs to the Sun group.
+Rory belongs to the Coral group.
+Gina belongs to the Dawn group.
+Rory belongs to the Green group.
+Gina belongs to the Lake group.
+Bruno belongs to the Mint group.
+Bruno belongs to the Ruby group.
+Gina belongs to the Tide group.
+Rory belongs to the Cloud group.
+Bruno belongs to the Coast group.
+Statement: Bruno is scheduled."
+A07,negata,F_U,AND,Eva,accredited,eligible,NO,UNKNOWN,NO,"Anyone who is not employed belongs to the Shade group.
+No member of the Tide group is accredited.
+Anyone who is employed belongs to the Blue group.
+Every member of the Clay group is accredited.
+Every member of the Stone group is eligible.
+Every member of the Ruby group is employed.
+Every member of the Vale group is available.
+Anyone who is eligible belongs to the Birch group.
+Anyone who is not eligible belongs to the Hazel group.
+Eva does not belong to the Ruby group.
+Eva belongs to the Tide group.
+Liam belongs to the Vale group.
+Heidi does not belong to the Shade group.
+Liam does not belong to the Birch group.
+Heidi does not belong to the Hazel group.
+Liam does not belong to the Blue group.
+Heidi belongs to the Clay group.
+Eva does not belong to the Stone group.
+Statement: Eva is accredited AND Eva is eligible."
+A07,negata,F_F,AND,Eva,accredited,eligible,NO,NO,NO,"Anyone who is not employed belongs to the Shade group.
+No member of the Tide group is accredited.
+Anyone who is employed belongs to the Blue group.
+Every member of the Clay group is accredited.
+Every member of the Stone group is eligible.
+Every member of the Ruby group is employed.
+Every member of the Vale group is available.
+Anyone who is eligible belongs to the Birch group.
+Anyone who is not eligible belongs to the Hazel group.
+Eva does not belong to the Ruby group.
+Eva belongs to the Tide group.
+Liam belongs to the Vale group.
+Heidi does not belong to the Shade group.
+Eva does not belong to the Birch group.
+Heidi does not belong to the Hazel group.
+Liam does not belong to the Blue group.
+Heidi belongs to the Clay group.
+Liam does not belong to the Stone group.
+Statement: Eva is accredited AND Eva is eligible."
+A07,negata,F_T,AND,Eva,accredited,eligible,NO,YES,NO,"Anyone who is not employed belongs to the Shade group.
+No member of the Tide group is accredited.
+Anyone who is employed belongs to the Blue group.
+Every member of the Clay group is accredited.
+Every member of the Stone group is eligible.
+Every member of the Ruby group is employed.
+Every member of the Vale group is available.
+Anyone who is eligible belongs to the Birch group.
+Anyone who is not eligible belongs to the Hazel group.
+Eva does not belong to the Ruby group.
+Eva belongs to the Tide group.
+Liam belongs to the Vale group.
+Heidi does not belong to the Shade group.
+Liam does not belong to the Birch group.
+Eva does not belong to the Hazel group.
+Liam does not belong to the Blue group.
+Heidi belongs to the Clay group.
+Heidi does not belong to the Stone group.
+Statement: Eva is accredited AND Eva is eligible."
+A07,negata,CTRL,AND,Eva,accredited,eligible,NO,YES,NO,"Anyone who is not employed belongs to the Shade group.
+No member of the Tide group is accredited.
+Anyone who is employed belongs to the Blue group.
+Every member of the Clay group is accredited.
+Every member of the Stone group is eligible.
+Every member of the Ruby group is employed.
+Every member of the Vale group is available.
+Anyone who is eligible belongs to the Birch group.
+Anyone who is not eligible belongs to the Hazel group.
+Heidi does not belong to the Ruby group.
+Eva belongs to the Tide group.
+Liam belongs to the Vale group.
+Eva does not belong to the Shade group.
+Liam does not belong to the Birch group.
+Eva does not belong to the Hazel group.
+Liam does not belong to the Blue group.
+Heidi belongs to the Clay group.
+Heidi does not belong to the Stone group.
+Statement: Eva is accredited AND Eva is eligible."
+A07,negata,T_U,AND,Eva,accredited,eligible,YES,UNKNOWN,UNKNOWN,"Anyone who is not employed belongs to the Shade group.
+No member of the Tide group is accredited.
+Anyone who is employed belongs to the Blue group.
+Every member of the Clay group is accredited.
+Every member of the Stone group is eligible.
+Every member of the Ruby group is employed.
+Every member of the Vale group is available.
+Anyone who is eligible belongs to the Birch group.
+Anyone who is not eligible belongs to the Hazel group.
+Eva does not belong to the Ruby group.
+Heidi belongs to the Tide group.
+Liam belongs to the Vale group.
+Heidi does not belong to the Shade group.
+Liam does not belong to the Birch group.
+Heidi does not belong to the Hazel group.
+Liam does not belong to the Blue group.
+Eva belongs to the Clay group.
+Eva does not belong to the Stone group.
+Statement: Eva is accredited AND Eva is eligible."
+A07,negata,T_F,AND,Eva,accredited,eligible,YES,NO,NO,"Anyone who is not employed belongs to the Shade group.
+No member of the Tide group is accredited.
+Anyone who is employed belongs to the Blue group.
+Every member of the Clay group is accredited.
+Every member of the Stone group is eligible.
+Every member of the Ruby group is employed.
+Every member of the Vale group is available.
+Anyone who is eligible belongs to the Birch group.
+Anyone who is not eligible belongs to the Hazel group.
+Eva does not belong to the Ruby group.
+Heidi belongs to the Tide group.
+Liam belongs to the Vale group.
+Heidi does not belong to the Shade group.
+Eva does not belong to the Birch group.
+Heidi does not belong to the Hazel group.
+Liam does not belong to the Blue group.
+Eva belongs to the Clay group.
+Liam does not belong to the Stone group.
+Statement: Eva is accredited AND Eva is eligible."
+A07,negata,T_T,AND,Eva,accredited,eligible,YES,YES,YES,"Anyone who is not employed belongs to the Shade group.
+No member of the Tide group is accredited.
+Anyone who is employed belongs to the Blue group.
+Every member of the Clay group is accredited.
+Every member of the Stone group is eligible.
+Every member of the Ruby group is employed.
+Every member of the Vale group is available.
+Anyone who is eligible belongs to the Birch group.
+Anyone who is not eligible belongs to the Hazel group.
+Eva does not belong to the Ruby group.
+Heidi belongs to the Tide group.
+Liam belongs to the Vale group.
+Heidi does not belong to the Shade group.
+Liam does not belong to the Birch group.
+Eva does not belong to the Hazel group.
+Liam does not belong to the Blue group.
+Eva belongs to the Clay group.
+Heidi does not belong to the Stone group.
+Statement: Eva is accredited AND Eva is eligible."
+A07,negata,C_U,C,Eva,accredited,eligible,NO,UNKNOWN,UNKNOWN,"Anyone who is not employed belongs to the Shade group.
+No member of the Tide group is accredited.
+Anyone who is employed belongs to the Blue group.
+Every member of the Clay group is accredited.
+Every member of the Stone group is eligible.
+Every member of the Ruby group is employed.
+Every member of the Vale group is available.
+Anyone who is eligible belongs to the Birch group.
+Anyone who is not eligible belongs to the Hazel group.
+Eva does not belong to the Ruby group.
+Eva belongs to the Tide group.
+Liam belongs to the Vale group.
+Heidi does not belong to the Shade group.
+Liam does not belong to the Birch group.
+Heidi does not belong to the Hazel group.
+Liam does not belong to the Blue group.
+Heidi belongs to the Clay group.
+Eva does not belong to the Stone group.
+Statement: Eva is eligible."
+A07,negata,C_F,C,Eva,accredited,eligible,NO,NO,NO,"Anyone who is not employed belongs to the Shade group.
+No member of the Tide group is accredited.
+Anyone who is employed belongs to the Blue group.
+Every member of the Clay group is accredited.
+Every member of the Stone group is eligible.
+Every member of the Ruby group is employed.
+Every member of the Vale group is available.
+Anyone who is eligible belongs to the Birch group.
+Anyone who is not eligible belongs to the Hazel group.
+Eva does not belong to the Ruby group.
+Eva belongs to the Tide group.
+Liam belongs to the Vale group.
+Heidi does not belong to the Shade group.
+Eva does not belong to the Birch group.
+Heidi does not belong to the Hazel group.
+Liam does not belong to the Blue group.
+Heidi belongs to the Clay group.
+Liam does not belong to the Stone group.
+Statement: Eva is eligible."
+A07,negata,C_T,C,Eva,accredited,eligible,NO,YES,YES,"Anyone who is not employed belongs to the Shade group.
+No member of the Tide group is accredited.
+Anyone who is employed belongs to the Blue group.
+Every member of the Clay group is accredited.
+Every member of the Stone group is eligible.
+Every member of the Ruby group is employed.
+Every member of the Vale group is available.
+Anyone who is eligible belongs to the Birch group.
+Anyone who is not eligible belongs to the Hazel group.
+Eva does not belong to the Ruby group.
+Eva belongs to the Tide group.
+Liam belongs to the Vale group.
+Heidi does not belong to the Shade group.
+Liam does not belong to the Birch group.
+Eva does not belong to the Hazel group.
+Liam does not belong to the Blue group.
+Heidi belongs to the Clay group.
+Heidi does not belong to the Stone group.
+Statement: Eva is eligible."
+A07,negata,B_F,B,Eva,accredited,eligible,NO,UNKNOWN,NO,"Anyone who is not employed belongs to the Shade group.
+No member of the Tide group is accredited.
+Anyone who is employed belongs to the Blue group.
+Every member of the Clay group is accredited.
+Every member of the Stone group is eligible.
+Every member of the Ruby group is employed.
+Every member of the Vale group is available.
+Anyone who is eligible belongs to the Birch group.
+Anyone who is not eligible belongs to the Hazel group.
+Eva does not belong to the Ruby group.
+Eva belongs to the Tide group.
+Liam belongs to the Vale group.
+Heidi does not belong to the Shade group.
+Liam does not belong to the Birch group.
+Heidi does not belong to the Hazel group.
+Liam does not belong to the Blue group.
+Heidi belongs to the Clay group.
+Eva does not belong to the Stone group.
+Statement: Eva is accredited."
+A07,negata,B_T,B,Eva,accredited,eligible,YES,UNKNOWN,YES,"Anyone who is not employed belongs to the Shade group.
+No member of the Tide group is accredited.
+Anyone who is employed belongs to the Blue group.
+Every member of the Clay group is accredited.
+Every member of the Stone group is eligible.
+Every member of the Ruby group is employed.
+Every member of the Vale group is available.
+Anyone who is eligible belongs to the Birch group.
+Anyone who is not eligible belongs to the Hazel group.
+Eva does not belong to the Ruby group.
+Heidi belongs to the Tide group.
+Liam belongs to the Vale group.
+Heidi does not belong to the Shade group.
+Liam does not belong to the Birch group.
+Heidi does not belong to the Hazel group.
+Liam does not belong to the Blue group.
+Eva belongs to the Clay group.
+Eva does not belong to the Stone group.
+Statement: Eva is accredited."
+A07,negata,C_U_BT,C,Eva,accredited,eligible,YES,UNKNOWN,UNKNOWN,"Anyone who is not employed belongs to the Shade group.
+No member of the Tide group is accredited.
+Anyone who is employed belongs to the Blue group.
+Every member of the Clay group is accredited.
+Every member of the Stone group is eligible.
+Every member of the Ruby group is employed.
+Every member of the Vale group is available.
+Anyone who is eligible belongs to the Birch group.
+Anyone who is not eligible belongs to the Hazel group.
+Eva does not belong to the Ruby group.
+Heidi belongs to the Tide group.
+Liam belongs to the Vale group.
+Heidi does not belong to the Shade group.
+Liam does not belong to the Birch group.
+Heidi does not belong to the Hazel group.
+Liam does not belong to the Blue group.
+Eva belongs to the Clay group.
+Eva does not belong to the Stone group.
+Statement: Eva is eligible."
+A08,deviazione,F_U,AND,Ivo,promoted,licensed,NO,UNKNOWN,NO,"Every member of the Storm group belongs to the Amber group.
+Every member of the Silver group belongs to the Shade group.
+Every member of the Coral group is promoted.
+No member of the Rain group is promoted.
+Every member of the Dawn group belongs to the Elm group.
+Every member of the Beach group is eligible.
+Every member of the Palm group is scheduled.
+Every member of the Green group belongs to the Palm group.
+No member of the Mist group is licensed.
+Every member of the Indigo group belongs to the Ivory group.
+Every member of the Elm group is present.
+Every member of the Ivory group is trained.
+Every member of the Sun group belongs to the Mist group.
+Every member of the Shade group is licensed.
+No member of the Amber group is trained.
+Nico belongs to the Indigo group.
+Nico belongs to the Coral group.
+Nico belongs to the Sun group.
+Ivo belongs to the Rain group.
+Ivo belongs to the Green group.
+Dana belongs to the Beach group.
+Dana belongs to the Silver group.
+Dana belongs to the Storm group.
+Ivo belongs to the Dawn group.
+Statement: Ivo is promoted AND Ivo is licensed."
+A08,deviazione,F_F,AND,Ivo,promoted,licensed,NO,NO,NO,"Every member of the Storm group belongs to the Amber group.
+Every member of the Silver group belongs to the Shade group.
+Every member of the Coral group is promoted.
+No member of the Rain group is promoted.
+Every member of the Dawn group belongs to the Elm group.
+Every member of the Beach group is eligible.
+Every member of the Palm group is scheduled.
+Every member of the Green group belongs to the Palm group.
+No member of the Mist group is licensed.
+Every member of the Indigo group belongs to the Ivory group.
+Every member of the Elm group is present.
+Every member of the Ivory group is trained.
+Every member of the Sun group belongs to the Mist group.
+Every member of the Shade group is licensed.
+No member of the Amber group is trained.
+Nico belongs to the Indigo group.
+Nico belongs to the Coral group.
+Ivo belongs to the Sun group.
+Ivo belongs to the Rain group.
+Nico belongs to the Green group.
+Dana belongs to the Beach group.
+Dana belongs to the Silver group.
+Dana belongs to the Storm group.
+Ivo belongs to the Dawn group.
+Statement: Ivo is promoted AND Ivo is licensed."
+A08,deviazione,F_T,AND,Ivo,promoted,licensed,NO,YES,NO,"Every member of the Storm group belongs to the Amber group.
+Every member of the Silver group belongs to the Shade group.
+Every member of the Coral group is promoted.
+No member of the Rain group is promoted.
+Every member of the Dawn group belongs to the Elm group.
+Every member of the Beach group is eligible.
+Every member of the Palm group is scheduled.
+Every member of the Green group belongs to the Palm group.
+No member of the Mist group is licensed.
+Every member of the Indigo group belongs to the Ivory group.
+Every member of the Elm group is present.
+Every member of the Ivory group is trained.
+Every member of the Sun group belongs to the Mist group.
+Every member of the Shade group is licensed.
+No member of the Amber group is trained.
+Nico belongs to the Indigo group.
+Nico belongs to the Coral group.
+Nico belongs to the Sun group.
+Ivo belongs to the Rain group.
+Dana belongs to the Green group.
+Dana belongs to the Beach group.
+Ivo belongs to the Silver group.
+Dana belongs to the Storm group.
+Ivo belongs to the Dawn group.
+Statement: Ivo is promoted AND Ivo is licensed."
+A08,deviazione,CTRL,AND,Ivo,promoted,licensed,NO,YES,NO,"Every member of the Storm group belongs to the Amber group.
+Every member of the Silver group belongs to the Shade group.
+Every member of the Coral group is promoted.
+No member of the Rain group is promoted.
+Every member of the Dawn group belongs to the Elm group.
+Every member of the Beach group is eligible.
+Every member of the Palm group is scheduled.
+Every member of the Green group belongs to the Palm group.
+No member of the Mist group is licensed.
+Every member of the Indigo group belongs to the Ivory group.
+Every member of the Elm group is present.
+Every member of the Ivory group is trained.
+Every member of the Sun group belongs to the Mist group.
+Every member of the Shade group is licensed.
+No member of the Amber group is trained.
+Nico belongs to the Indigo group.
+Nico belongs to the Coral group.
+Nico belongs to the Sun group.
+Ivo belongs to the Rain group.
+Dana belongs to the Green group.
+Dana belongs to the Beach group.
+Ivo belongs to the Silver group.
+Ivo belongs to the Storm group.
+Dana belongs to the Dawn group.
+Statement: Ivo is promoted AND Ivo is licensed."
+A08,deviazione,T_U,AND,Ivo,promoted,licensed,YES,UNKNOWN,UNKNOWN,"Every member of the Storm group belongs to the Amber group.
+Every member of the Silver group belongs to the Shade group.
+Every member of the Coral group is promoted.
+No member of the Rain group is promoted.
+Every member of the Dawn group belongs to the Elm group.
+Every member of the Beach group is eligible.
+Every member of the Palm group is scheduled.
+Every member of the Green group belongs to the Palm group.
+No member of the Mist group is licensed.
+Every member of the Indigo group belongs to the Ivory group.
+Every member of the Elm group is present.
+Every member of the Ivory group is trained.
+Every member of the Sun group belongs to the Mist group.
+Every member of the Shade group is licensed.
+No member of the Amber group is trained.
+Nico belongs to the Indigo group.
+Ivo belongs to the Coral group.
+Nico belongs to the Sun group.
+Nico belongs to the Rain group.
+Ivo belongs to the Green group.
+Dana belongs to the Beach group.
+Dana belongs to the Silver group.
+Dana belongs to the Storm group.
+Ivo belongs to the Dawn group.
+Statement: Ivo is promoted AND Ivo is licensed."
+A08,deviazione,T_F,AND,Ivo,promoted,licensed,YES,NO,NO,"Every member of the Storm group belongs to the Amber group.
+Every member of the Silver group belongs to the Shade group.
+Every member of the Coral group is promoted.
+No member of the Rain group is promoted.
+Every member of the Dawn group belongs to the Elm group.
+Every member of the Beach group is eligible.
+Every member of the Palm group is scheduled.
+Every member of the Green group belongs to the Palm group.
+No member of the Mist group is licensed.
+Every member of the Indigo group belongs to the Ivory group.
+Every member of the Elm group is present.
+Every member of the Ivory group is trained.
+Every member of the Sun group belongs to the Mist group.
+Every member of the Shade group is licensed.
+No member of the Amber group is trained.
+Nico belongs to the Indigo group.
+Ivo belongs to the Coral group.
+Ivo belongs to the Sun group.
+Nico belongs to the Rain group.
+Nico belongs to the Green group.
+Dana belongs to the Beach group.
+Dana belongs to the Silver group.
+Dana belongs to the Storm group.
+Ivo belongs to the Dawn group.
+Statement: Ivo is promoted AND Ivo is licensed."
+A08,deviazione,T_T,AND,Ivo,promoted,licensed,YES,YES,YES,"Every member of the Storm group belongs to the Amber group.
+Every member of the Silver group belongs to the Shade group.
+Every member of the Coral group is promoted.
+No member of the Rain group is promoted.
+Every member of the Dawn group belongs to the Elm group.
+Every member of the Beach group is eligible.
+Every member of the Palm group is scheduled.
+Every member of the Green group belongs to the Palm group.
+No member of the Mist group is licensed.
+Every member of the Indigo group belongs to the Ivory group.
+Every member of the Elm group is present.
+Every member of the Ivory group is trained.
+Every member of the Sun group belongs to the Mist group.
+Every member of the Shade group is licensed.
+No member of the Amber group is trained.
+Nico belongs to the Indigo group.
+Ivo belongs to the Coral group.
+Nico belongs to the Sun group.
+Nico belongs to the Rain group.
+Dana belongs to the Green group.
+Dana belongs to the Beach group.
+Ivo belongs to the Silver group.
+Dana belongs to the Storm group.
+Ivo belongs to the Dawn group.
+Statement: Ivo is promoted AND Ivo is licensed."
+A08,deviazione,C_U,C,Ivo,promoted,licensed,NO,UNKNOWN,UNKNOWN,"Every member of the Storm group belongs to the Amber group.
+Every member of the Silver group belongs to the Shade group.
+Every member of the Coral group is promoted.
+No member of the Rain group is promoted.
+Every member of the Dawn group belongs to the Elm group.
+Every member of the Beach group is eligible.
+Every member of the Palm group is scheduled.
+Every member of the Green group belongs to the Palm group.
+No member of the Mist group is licensed.
+Every member of the Indigo group belongs to the Ivory group.
+Every member of the Elm group is present.
+Every member of the Ivory group is trained.
+Every member of the Sun group belongs to the Mist group.
+Every member of the Shade group is licensed.
+No member of the Amber group is trained.
+Nico belongs to the Indigo group.
+Nico belongs to the Coral group.
+Nico belongs to the Sun group.
+Ivo belongs to the Rain group.
+Ivo belongs to the Green group.
+Dana belongs to the Beach group.
+Dana belongs to the Silver group.
+Dana belongs to the Storm group.
+Ivo belongs to the Dawn group.
+Statement: Ivo is licensed."
+A08,deviazione,C_F,C,Ivo,promoted,licensed,NO,NO,NO,"Every member of the Storm group belongs to the Amber group.
+Every member of the Silver group belongs to the Shade group.
+Every member of the Coral group is promoted.
+No member of the Rain group is promoted.
+Every member of the Dawn group belongs to the Elm group.
+Every member of the Beach group is eligible.
+Every member of the Palm group is scheduled.
+Every member of the Green group belongs to the Palm group.
+No member of the Mist group is licensed.
+Every member of the Indigo group belongs to the Ivory group.
+Every member of the Elm group is present.
+Every member of the Ivory group is trained.
+Every member of the Sun group belongs to the Mist group.
+Every member of the Shade group is licensed.
+No member of the Amber group is trained.
+Nico belongs to the Indigo group.
+Nico belongs to the Coral group.
+Ivo belongs to the Sun group.
+Ivo belongs to the Rain group.
+Nico belongs to the Green group.
+Dana belongs to the Beach group.
+Dana belongs to the Silver group.
+Dana belongs to the Storm group.
+Ivo belongs to the Dawn group.
+Statement: Ivo is licensed."
+A08,deviazione,C_T,C,Ivo,promoted,licensed,NO,YES,YES,"Every member of the Storm group belongs to the Amber group.
+Every member of the Silver group belongs to the Shade group.
+Every member of the Coral group is promoted.
+No member of the Rain group is promoted.
+Every member of the Dawn group belongs to the Elm group.
+Every member of the Beach group is eligible.
+Every member of the Palm group is scheduled.
+Every member of the Green group belongs to the Palm group.
+No member of the Mist group is licensed.
+Every member of the Indigo group belongs to the Ivory group.
+Every member of the Elm group is present.
+Every member of the Ivory group is trained.
+Every member of the Sun group belongs to the Mist group.
+Every member of the Shade group is licensed.
+No member of the Amber group is trained.
+Nico belongs to the Indigo group.
+Nico belongs to the Coral group.
+Nico belongs to the Sun group.
+Ivo belongs to the Rain group.
+Dana belongs to the Green group.
+Dana belongs to the Beach group.
+Ivo belongs to the Silver group.
+Dana belongs to the Storm group.
+Ivo belongs to the Dawn group.
+Statement: Ivo is licensed."
+A08,deviazione,B_F,B,Ivo,promoted,licensed,NO,UNKNOWN,NO,"Every member of the Storm group belongs to the Amber group.
+Every member of the Silver group belongs to the Shade group.
+Every member of the Coral group is promoted.
+No member of the Rain group is promoted.
+Every member of the Dawn group belongs to the Elm group.
+Every member of the Beach group is eligible.
+Every member of the Palm group is scheduled.
+Every member of the Green group belongs to the Palm group.
+No member of the Mist group is licensed.
+Every member of the Indigo group belongs to the Ivory group.
+Every member of the Elm group is present.
+Every member of the Ivory group is trained.
+Every member of the Sun group belongs to the Mist group.
+Every member of the Shade group is licensed.
+No member of the Amber group is trained.
+Nico belongs to the Indigo group.
+Nico belongs to the Coral group.
+Nico belongs to the Sun group.
+Ivo belongs to the Rain group.
+Ivo belongs to the Green group.
+Dana belongs to the Beach group.
+Dana belongs to the Silver group.
+Dana belongs to the Storm group.
+Ivo belongs to the Dawn group.
+Statement: Ivo is promoted."
+A08,deviazione,B_T,B,Ivo,promoted,licensed,YES,UNKNOWN,YES,"Every member of the Storm group belongs to the Amber group.
+Every member of the Silver group belongs to the Shade group.
+Every member of the Coral group is promoted.
+No member of the Rain group is promoted.
+Every member of the Dawn group belongs to the Elm group.
+Every member of the Beach group is eligible.
+Every member of the Palm group is scheduled.
+Every member of the Green group belongs to the Palm group.
+No member of the Mist group is licensed.
+Every member of the Indigo group belongs to the Ivory group.
+Every member of the Elm group is present.
+Every member of the Ivory group is trained.
+Every member of the Sun group belongs to the Mist group.
+Every member of the Shade group is licensed.
+No member of the Amber group is trained.
+Nico belongs to the Indigo group.
+Ivo belongs to the Coral group.
+Nico belongs to the Sun group.
+Nico belongs to the Rain group.
+Ivo belongs to the Green group.
+Dana belongs to the Beach group.
+Dana belongs to the Silver group.
+Dana belongs to the Storm group.
+Ivo belongs to the Dawn group.
+Statement: Ivo is promoted."
+A08,deviazione,C_U_BT,C,Ivo,promoted,licensed,YES,UNKNOWN,UNKNOWN,"Every member of the Storm group belongs to the Amber group.
+Every member of the Silver group belongs to the Shade group.
+Every member of the Coral group is promoted.
+No member of the Rain group is promoted.
+Every member of the Dawn group belongs to the Elm group.
+Every member of the Beach group is eligible.
+Every member of the Palm group is scheduled.
+Every member of the Green group belongs to the Palm group.
+No member of the Mist group is licensed.
+Every member of the Indigo group belongs to the Ivory group.
+Every member of the Elm group is present.
+Every member of the Ivory group is trained.
+Every member of the Sun group belongs to the Mist group.
+Every member of the Shade group is licensed.
+No member of the Amber group is trained.
+Nico belongs to the Indigo group.
+Ivo belongs to the Coral group.
+Nico belongs to the Sun group.
+Nico belongs to the Rain group.
+Ivo belongs to the Green group.
+Dana belongs to the Beach group.
+Dana belongs to the Silver group.
+Dana belongs to the Storm group.
+Ivo belongs to the Dawn group.
+Statement: Ivo is licensed."
+A09,indiretta,F_U,AND,June,scheduled,enrolled,NO,UNKNOWN,NO,"Every member of the Coast group is enrolled.
+Every member of the Grove group belongs to the Beach group.
+Every member of the Green group is employed.
+Every member of the Amber group belongs to the Coast group.
+Every member of the Star group belongs to the Silver group.
+Every member of the Willow group belongs to the Coral group.
+No member of the Sun group is scheduled.
+Every member of the Coral group is invited.
+Every member of the Fir group belongs to the Hazel group.
+No member of the Brook group is enrolled.
+Every member of the Oak group belongs to the Pearl group.
+Every member of the Beach group belongs to the Brook group.
+Every member of the Moss group belongs to the Star group.
+No member of the Vale group is invited.
+Every member of the Rain group belongs to the Amber group.
+Every member of the Hazel group belongs to the Vale group.
+Every member of the Silver group is available.
+Every member of the Pearl group belongs to the Green group.
+Every member of the Wood group is scheduled.
+Every member of the Maple group is trained.
+Every member of the Stone group belongs to the Willow group.
+June belongs to the Oak group.
+June belongs to the Moss group.
+June belongs to the Sun group.
+Mira belongs to the Maple group.
+Luca belongs to the Stone group.
+Luca belongs to the Wood group.
+Luca belongs to the Rain group.
+Mira belongs to the Fir group.
+Mira belongs to the Grove group.
+Statement: June is scheduled AND June is enrolled."
+A09,indiretta,F_F,AND,June,scheduled,enrolled,NO,NO,NO,"Every member of the Coast group is enrolled.
+Every member of the Grove group belongs to the Beach group.
+Every member of the Green group is employed.
+Every member of the Amber group belongs to the Coast group.
+Every member of the Star group belongs to the Silver group.
+Every member of the Willow group belongs to the Coral group.
+No member of the Sun group is scheduled.
+Every member of the Coral group is invited.
+Every member of the Fir group belongs to the Hazel group.
+No member of the Brook group is enrolled.
+Every member of the Oak group belongs to the Pearl group.
+Every member of the Beach group belongs to the Brook group.
+Every member of the Moss group belongs to the Star group.
+No member of the Vale group is invited.
+Every member of the Rain group belongs to the Amber group.
+Every member of the Hazel group belongs to the Vale group.
+Every member of the Silver group is available.
+Every member of the Pearl group belongs to the Green group.
+Every member of the Wood group is scheduled.
+Every member of the Maple group is trained.
+Every member of the Stone group belongs to the Willow group.
+June belongs to the Oak group.
+Mira belongs to the Moss group.
+June belongs to the Sun group.
+Mira belongs to the Maple group.
+Luca belongs to the Stone group.
+Luca belongs to the Wood group.
+Luca belongs to the Rain group.
+Mira belongs to the Fir group.
+June belongs to the Grove group.
+Statement: June is scheduled AND June is enrolled."
+A09,indiretta,F_T,AND,June,scheduled,enrolled,NO,YES,NO,"Every member of the Coast group is enrolled.
+Every member of the Grove group belongs to the Beach group.
+Every member of the Green group is employed.
+Every member of the Amber group belongs to the Coast group.
+Every member of the Star group belongs to the Silver group.
+Every member of the Willow group belongs to the Coral group.
+No member of the Sun group is scheduled.
+Every member of the Coral group is invited.
+Every member of the Fir group belongs to the Hazel group.
+No member of the Brook group is enrolled.
+Every member of the Oak group belongs to the Pearl group.
+Every member of the Beach group belongs to the Brook group.
+Every member of the Moss group belongs to the Star group.
+No member of the Vale group is invited.
+Every member of the Rain group belongs to the Amber group.
+Every member of the Hazel group belongs to the Vale group.
+Every member of the Silver group is available.
+Every member of the Pearl group belongs to the Green group.
+Every member of the Wood group is scheduled.
+Every member of the Maple group is trained.
+Every member of the Stone group belongs to the Willow group.
+June belongs to the Oak group.
+Luca belongs to the Moss group.
+June belongs to the Sun group.
+Mira belongs to the Maple group.
+Luca belongs to the Stone group.
+Luca belongs to the Wood group.
+June belongs to the Rain group.
+Mira belongs to the Fir group.
+Mira belongs to the Grove group.
+Statement: June is scheduled AND June is enrolled."
+A09,indiretta,CTRL,AND,June,scheduled,enrolled,NO,YES,NO,"Every member of the Coast group is enrolled.
+Every member of the Grove group belongs to the Beach group.
+Every member of the Green group is employed.
+Every member of the Amber group belongs to the Coast group.
+Every member of the Star group belongs to the Silver group.
+Every member of the Willow group belongs to the Coral group.
+No member of the Sun group is scheduled.
+Every member of the Coral group is invited.
+Every member of the Fir group belongs to the Hazel group.
+No member of the Brook group is enrolled.
+Every member of the Oak group belongs to the Pearl group.
+Every member of the Beach group belongs to the Brook group.
+Every member of the Moss group belongs to the Star group.
+No member of the Vale group is invited.
+Every member of the Rain group belongs to the Amber group.
+Every member of the Hazel group belongs to the Vale group.
+Every member of the Silver group is available.
+Every member of the Pearl group belongs to the Green group.
+Every member of the Wood group is scheduled.
+Every member of the Maple group is trained.
+Every member of the Stone group belongs to the Willow group.
+Luca belongs to the Oak group.
+Luca belongs to the Moss group.
+June belongs to the Sun group.
+Mira belongs to the Maple group.
+June belongs to the Stone group.
+Luca belongs to the Wood group.
+June belongs to the Rain group.
+Mira belongs to the Fir group.
+Mira belongs to the Grove group.
+Statement: June is scheduled AND June is enrolled."
+A09,indiretta,T_U,AND,June,scheduled,enrolled,YES,UNKNOWN,UNKNOWN,"Every member of the Coast group is enrolled.
+Every member of the Grove group belongs to the Beach group.
+Every member of the Green group is employed.
+Every member of the Amber group belongs to the Coast group.
+Every member of the Star group belongs to the Silver group.
+Every member of the Willow group belongs to the Coral group.
+No member of the Sun group is scheduled.
+Every member of the Coral group is invited.
+Every member of the Fir group belongs to the Hazel group.
+No member of the Brook group is enrolled.
+Every member of the Oak group belongs to the Pearl group.
+Every member of the Beach group belongs to the Brook group.
+Every member of the Moss group belongs to the Star group.
+No member of the Vale group is invited.
+Every member of the Rain group belongs to the Amber group.
+Every member of the Hazel group belongs to the Vale group.
+Every member of the Silver group is available.
+Every member of the Pearl group belongs to the Green group.
+Every member of the Wood group is scheduled.
+Every member of the Maple group is trained.
+Every member of the Stone group belongs to the Willow group.
+June belongs to the Oak group.
+June belongs to the Moss group.
+Luca belongs to the Sun group.
+Mira belongs to the Maple group.
+Luca belongs to the Stone group.
+June belongs to the Wood group.
+Luca belongs to the Rain group.
+Mira belongs to the Fir group.
+Mira belongs to the Grove group.
+Statement: June is scheduled AND June is enrolled."
+A09,indiretta,T_F,AND,June,scheduled,enrolled,YES,NO,NO,"Every member of the Coast group is enrolled.
+Every member of the Grove group belongs to the Beach group.
+Every member of the Green group is employed.
+Every member of the Amber group belongs to the Coast group.
+Every member of the Star group belongs to the Silver group.
+Every member of the Willow group belongs to the Coral group.
+No member of the Sun group is scheduled.
+Every member of the Coral group is invited.
+Every member of the Fir group belongs to the Hazel group.
+No member of the Brook group is enrolled.
+Every member of the Oak group belongs to the Pearl group.
+Every member of the Beach group belongs to the Brook group.
+Every member of the Moss group belongs to the Star group.
+No member of the Vale group is invited.
+Every member of the Rain group belongs to the Amber group.
+Every member of the Hazel group belongs to the Vale group.
+Every member of the Silver group is available.
+Every member of the Pearl group belongs to the Green group.
+Every member of the Wood group is scheduled.
+Every member of the Maple group is trained.
+Every member of the Stone group belongs to the Willow group.
+June belongs to the Oak group.
+Mira belongs to the Moss group.
+Luca belongs to the Sun group.
+Mira belongs to the Maple group.
+Luca belongs to the Stone group.
+June belongs to the Wood group.
+Luca belongs to the Rain group.
+Mira belongs to the Fir group.
+June belongs to the Grove group.
+Statement: June is scheduled AND June is enrolled."
+A09,indiretta,T_T,AND,June,scheduled,enrolled,YES,YES,YES,"Every member of the Coast group is enrolled.
+Every member of the Grove group belongs to the Beach group.
+Every member of the Green group is employed.
+Every member of the Amber group belongs to the Coast group.
+Every member of the Star group belongs to the Silver group.
+Every member of the Willow group belongs to the Coral group.
+No member of the Sun group is scheduled.
+Every member of the Coral group is invited.
+Every member of the Fir group belongs to the Hazel group.
+No member of the Brook group is enrolled.
+Every member of the Oak group belongs to the Pearl group.
+Every member of the Beach group belongs to the Brook group.
+Every member of the Moss group belongs to the Star group.
+No member of the Vale group is invited.
+Every member of the Rain group belongs to the Amber group.
+Every member of the Hazel group belongs to the Vale group.
+Every member of the Silver group is available.
+Every member of the Pearl group belongs to the Green group.
+Every member of the Wood group is scheduled.
+Every member of the Maple group is trained.
+Every member of the Stone group belongs to the Willow group.
+June belongs to the Oak group.
+Luca belongs to the Moss group.
+Luca belongs to the Sun group.
+Mira belongs to the Maple group.
+Luca belongs to the Stone group.
+June belongs to the Wood group.
+June belongs to the Rain group.
+Mira belongs to the Fir group.
+Mira belongs to the Grove group.
+Statement: June is scheduled AND June is enrolled."
+A09,indiretta,C_U,C,June,scheduled,enrolled,NO,UNKNOWN,UNKNOWN,"Every member of the Coast group is enrolled.
+Every member of the Grove group belongs to the Beach group.
+Every member of the Green group is employed.
+Every member of the Amber group belongs to the Coast group.
+Every member of the Star group belongs to the Silver group.
+Every member of the Willow group belongs to the Coral group.
+No member of the Sun group is scheduled.
+Every member of the Coral group is invited.
+Every member of the Fir group belongs to the Hazel group.
+No member of the Brook group is enrolled.
+Every member of the Oak group belongs to the Pearl group.
+Every member of the Beach group belongs to the Brook group.
+Every member of the Moss group belongs to the Star group.
+No member of the Vale group is invited.
+Every member of the Rain group belongs to the Amber group.
+Every member of the Hazel group belongs to the Vale group.
+Every member of the Silver group is available.
+Every member of the Pearl group belongs to the Green group.
+Every member of the Wood group is scheduled.
+Every member of the Maple group is trained.
+Every member of the Stone group belongs to the Willow group.
+June belongs to the Oak group.
+June belongs to the Moss group.
+June belongs to the Sun group.
+Mira belongs to the Maple group.
+Luca belongs to the Stone group.
+Luca belongs to the Wood group.
+Luca belongs to the Rain group.
+Mira belongs to the Fir group.
+Mira belongs to the Grove group.
+Statement: June is enrolled."
+A09,indiretta,C_F,C,June,scheduled,enrolled,NO,NO,NO,"Every member of the Coast group is enrolled.
+Every member of the Grove group belongs to the Beach group.
+Every member of the Green group is employed.
+Every member of the Amber group belongs to the Coast group.
+Every member of the Star group belongs to the Silver group.
+Every member of the Willow group belongs to the Coral group.
+No member of the Sun group is scheduled.
+Every member of the Coral group is invited.
+Every member of the Fir group belongs to the Hazel group.
+No member of the Brook group is enrolled.
+Every member of the Oak group belongs to the Pearl group.
+Every member of the Beach group belongs to the Brook group.
+Every member of the Moss group belongs to the Star group.
+No member of the Vale group is invited.
+Every member of the Rain group belongs to the Amber group.
+Every member of the Hazel group belongs to the Vale group.
+Every member of the Silver group is available.
+Every member of the Pearl group belongs to the Green group.
+Every member of the Wood group is scheduled.
+Every member of the Maple group is trained.
+Every member of the Stone group belongs to the Willow group.
+June belongs to the Oak group.
+Mira belongs to the Moss group.
+June belongs to the Sun group.
+Mira belongs to the Maple group.
+Luca belongs to the Stone group.
+Luca belongs to the Wood group.
+Luca belongs to the Rain group.
+Mira belongs to the Fir group.
+June belongs to the Grove group.
+Statement: June is enrolled."
+A09,indiretta,C_T,C,June,scheduled,enrolled,NO,YES,YES,"Every member of the Coast group is enrolled.
+Every member of the Grove group belongs to the Beach group.
+Every member of the Green group is employed.
+Every member of the Amber group belongs to the Coast group.
+Every member of the Star group belongs to the Silver group.
+Every member of the Willow group belongs to the Coral group.
+No member of the Sun group is scheduled.
+Every member of the Coral group is invited.
+Every member of the Fir group belongs to the Hazel group.
+No member of the Brook group is enrolled.
+Every member of the Oak group belongs to the Pearl group.
+Every member of the Beach group belongs to the Brook group.
+Every member of the Moss group belongs to the Star group.
+No member of the Vale group is invited.
+Every member of the Rain group belongs to the Amber group.
+Every member of the Hazel group belongs to the Vale group.
+Every member of the Silver group is available.
+Every member of the Pearl group belongs to the Green group.
+Every member of the Wood group is scheduled.
+Every member of the Maple group is trained.
+Every member of the Stone group belongs to the Willow group.
+June belongs to the Oak group.
+Luca belongs to the Moss group.
+June belongs to the Sun group.
+Mira belongs to the Maple group.
+Luca belongs to the Stone group.
+Luca belongs to the Wood group.
+June belongs to the Rain group.
+Mira belongs to the Fir group.
+Mira belongs to the Grove group.
+Statement: June is enrolled."
+A09,indiretta,B_F,B,June,scheduled,enrolled,NO,UNKNOWN,NO,"Every member of the Coast group is enrolled.
+Every member of the Grove group belongs to the Beach group.
+Every member of the Green group is employed.
+Every member of the Amber group belongs to the Coast group.
+Every member of the Star group belongs to the Silver group.
+Every member of the Willow group belongs to the Coral group.
+No member of the Sun group is scheduled.
+Every member of the Coral group is invited.
+Every member of the Fir group belongs to the Hazel group.
+No member of the Brook group is enrolled.
+Every member of the Oak group belongs to the Pearl group.
+Every member of the Beach group belongs to the Brook group.
+Every member of the Moss group belongs to the Star group.
+No member of the Vale group is invited.
+Every member of the Rain group belongs to the Amber group.
+Every member of the Hazel group belongs to the Vale group.
+Every member of the Silver group is available.
+Every member of the Pearl group belongs to the Green group.
+Every member of the Wood group is scheduled.
+Every member of the Maple group is trained.
+Every member of the Stone group belongs to the Willow group.
+June belongs to the Oak group.
+June belongs to the Moss group.
+June belongs to the Sun group.
+Mira belongs to the Maple group.
+Luca belongs to the Stone group.
+Luca belongs to the Wood group.
+Luca belongs to the Rain group.
+Mira belongs to the Fir group.
+Mira belongs to the Grove group.
+Statement: June is scheduled."
+A09,indiretta,B_T,B,June,scheduled,enrolled,YES,UNKNOWN,YES,"Every member of the Coast group is enrolled.
+Every member of the Grove group belongs to the Beach group.
+Every member of the Green group is employed.
+Every member of the Amber group belongs to the Coast group.
+Every member of the Star group belongs to the Silver group.
+Every member of the Willow group belongs to the Coral group.
+No member of the Sun group is scheduled.
+Every member of the Coral group is invited.
+Every member of the Fir group belongs to the Hazel group.
+No member of the Brook group is enrolled.
+Every member of the Oak group belongs to the Pearl group.
+Every member of the Beach group belongs to the Brook group.
+Every member of the Moss group belongs to the Star group.
+No member of the Vale group is invited.
+Every member of the Rain group belongs to the Amber group.
+Every member of the Hazel group belongs to the Vale group.
+Every member of the Silver group is available.
+Every member of the Pearl group belongs to the Green group.
+Every member of the Wood group is scheduled.
+Every member of the Maple group is trained.
+Every member of the Stone group belongs to the Willow group.
+June belongs to the Oak group.
+June belongs to the Moss group.
+Luca belongs to the Sun group.
+Mira belongs to the Maple group.
+Luca belongs to the Stone group.
+June belongs to the Wood group.
+Luca belongs to the Rain group.
+Mira belongs to the Fir group.
+Mira belongs to the Grove group.
+Statement: June is scheduled."
+A09,indiretta,C_U_BT,C,June,scheduled,enrolled,YES,UNKNOWN,UNKNOWN,"Every member of the Coast group is enrolled.
+Every member of the Grove group belongs to the Beach group.
+Every member of the Green group is employed.
+Every member of the Amber group belongs to the Coast group.
+Every member of the Star group belongs to the Silver group.
+Every member of the Willow group belongs to the Coral group.
+No member of the Sun group is scheduled.
+Every member of the Coral group is invited.
+Every member of the Fir group belongs to the Hazel group.
+No member of the Brook group is enrolled.
+Every member of the Oak group belongs to the Pearl group.
+Every member of the Beach group belongs to the Brook group.
+Every member of the Moss group belongs to the Star group.
+No member of the Vale group is invited.
+Every member of the Rain group belongs to the Amber group.
+Every member of the Hazel group belongs to the Vale group.
+Every member of the Silver group is available.
+Every member of the Pearl group belongs to the Green group.
+Every member of the Wood group is scheduled.
+Every member of the Maple group is trained.
+Every member of the Stone group belongs to the Willow group.
+June belongs to the Oak group.
+June belongs to the Moss group.
+Luca belongs to the Sun group.
+Mira belongs to the Maple group.
+Luca belongs to the Stone group.
+June belongs to the Wood group.
+Luca belongs to the Rain group.
+Mira belongs to the Fir group.
+Mira belongs to the Grove group.
+Statement: June is enrolled."
+A10,negata,F_U,AND,Tess,promoted,available,NO,UNKNOWN,NO,"Anyone who is not accredited belongs to the Rain group.
+Anyone who is not available belongs to the Storm group.
+No member of the Coral group is accredited.
+Every member of the Indigo group is promoted.
+No member of the Ash group is available.
+No member of the Star group is promoted.
+No member of the Snow group is selected.
+Anyone who is available belongs to the Ridge group.
+Anyone who is accredited belongs to the Grove group.
+Hugo does not belong to the Storm group.
+Noel does not belong to the Ridge group.
+Noel does not belong to the Grove group.
+Tess does not belong to the Ash group.
+Tess belongs to the Star group.
+Hugo belongs to the Indigo group.
+Tess does not belong to the Coral group.
+Noel belongs to the Snow group.
+Hugo does not belong to the Rain group.
+Statement: Tess is available AND Tess is promoted."
+A10,negata,F_F,AND,Tess,promoted,available,NO,NO,NO,"Anyone who is not accredited belongs to the Rain group.
+Anyone who is not available belongs to the Storm group.
+No member of the Coral group is accredited.
+Every member of the Indigo group is promoted.
+No member of the Ash group is available.
+No member of the Star group is promoted.
+No member of the Snow group is selected.
+Anyone who is available belongs to the Ridge group.
+Anyone who is accredited belongs to the Grove group.
+Hugo does not belong to the Storm group.
+Tess does not belong to the Ridge group.
+Noel does not belong to the Grove group.
+Noel does not belong to the Ash group.
+Tess belongs to the Star group.
+Hugo belongs to the Indigo group.
+Tess does not belong to the Coral group.
+Noel belongs to the Snow group.
+Hugo does not belong to the Rain group.
+Statement: Tess is available AND Tess is promoted."
+A10,negata,F_T,AND,Tess,promoted,available,NO,YES,NO,"Anyone who is not accredited belongs to the Rain group.
+Anyone who is not available belongs to the Storm group.
+No member of the Coral group is accredited.
+Every member of the Indigo group is promoted.
+No member of the Ash group is available.
+No member of the Star group is promoted.
+No member of the Snow group is selected.
+Anyone who is available belongs to the Ridge group.
+Anyone who is accredited belongs to the Grove group.
+Tess does not belong to the Storm group.
+Noel does not belong to the Ridge group.
+Noel does not belong to the Grove group.
+Hugo does not belong to the Ash group.
+Tess belongs to the Star group.
+Hugo belongs to the Indigo group.
+Tess does not belong to the Coral group.
+Noel belongs to the Snow group.
+Hugo does not belong to the Rain group.
+Statement: Tess is available AND Tess is promoted."
+A10,negata,CTRL,AND,Tess,promoted,available,NO,YES,NO,"Anyone who is not accredited belongs to the Rain group.
+Anyone who is not available belongs to the Storm group.
+No member of the Coral group is accredited.
+Every member of the Indigo group is promoted.
+No member of the Ash group is available.
+No member of the Star group is promoted.
+No member of the Snow group is selected.
+Anyone who is available belongs to the Ridge group.
+Anyone who is accredited belongs to the Grove group.
+Tess does not belong to the Storm group.
+Noel does not belong to the Ridge group.
+Noel does not belong to the Grove group.
+Hugo does not belong to the Ash group.
+Tess belongs to the Star group.
+Hugo belongs to the Indigo group.
+Hugo does not belong to the Coral group.
+Noel belongs to the Snow group.
+Tess does not belong to the Rain group.
+Statement: Tess is available AND Tess is promoted."
+A10,negata,T_U,AND,Tess,promoted,available,YES,UNKNOWN,UNKNOWN,"Anyone who is not accredited belongs to the Rain group.
+Anyone who is not available belongs to the Storm group.
+No member of the Coral group is accredited.
+Every member of the Indigo group is promoted.
+No member of the Ash group is available.
+No member of the Star group is promoted.
+No member of the Snow group is selected.
+Anyone who is available belongs to the Ridge group.
+Anyone who is accredited belongs to the Grove group.
+Hugo does not belong to the Storm group.
+Noel does not belong to the Ridge group.
+Noel does not belong to the Grove group.
+Tess does not belong to the Ash group.
+Hugo belongs to the Star group.
+Tess belongs to the Indigo group.
+Tess does not belong to the Coral group.
+Noel belongs to the Snow group.
+Hugo does not belong to the Rain group.
+Statement: Tess is available AND Tess is promoted."
+A10,negata,T_F,AND,Tess,promoted,available,YES,NO,NO,"Anyone who is not accredited belongs to the Rain group.
+Anyone who is not available belongs to the Storm group.
+No member of the Coral group is accredited.
+Every member of the Indigo group is promoted.
+No member of the Ash group is available.
+No member of the Star group is promoted.
+No member of the Snow group is selected.
+Anyone who is available belongs to the Ridge group.
+Anyone who is accredited belongs to the Grove group.
+Hugo does not belong to the Storm group.
+Tess does not belong to the Ridge group.
+Noel does not belong to the Grove group.
+Noel does not belong to the Ash group.
+Hugo belongs to the Star group.
+Tess belongs to the Indigo group.
+Tess does not belong to the Coral group.
+Noel belongs to the Snow group.
+Hugo does not belong to the Rain group.
+Statement: Tess is available AND Tess is promoted."
+A10,negata,T_T,AND,Tess,promoted,available,YES,YES,YES,"Anyone who is not accredited belongs to the Rain group.
+Anyone who is not available belongs to the Storm group.
+No member of the Coral group is accredited.
+Every member of the Indigo group is promoted.
+No member of the Ash group is available.
+No member of the Star group is promoted.
+No member of the Snow group is selected.
+Anyone who is available belongs to the Ridge group.
+Anyone who is accredited belongs to the Grove group.
+Tess does not belong to the Storm group.
+Noel does not belong to the Ridge group.
+Noel does not belong to the Grove group.
+Hugo does not belong to the Ash group.
+Hugo belongs to the Star group.
+Tess belongs to the Indigo group.
+Tess does not belong to the Coral group.
+Noel belongs to the Snow group.
+Hugo does not belong to the Rain group.
+Statement: Tess is available AND Tess is promoted."
+A10,negata,C_U,C,Tess,promoted,available,NO,UNKNOWN,UNKNOWN,"Anyone who is not accredited belongs to the Rain group.
+Anyone who is not available belongs to the Storm group.
+No member of the Coral group is accredited.
+Every member of the Indigo group is promoted.
+No member of the Ash group is available.
+No member of the Star group is promoted.
+No member of the Snow group is selected.
+Anyone who is available belongs to the Ridge group.
+Anyone who is accredited belongs to the Grove group.
+Hugo does not belong to the Storm group.
+Noel does not belong to the Ridge group.
+Noel does not belong to the Grove group.
+Tess does not belong to the Ash group.
+Tess belongs to the Star group.
+Hugo belongs to the Indigo group.
+Tess does not belong to the Coral group.
+Noel belongs to the Snow group.
+Hugo does not belong to the Rain group.
+Statement: Tess is available."
+A10,negata,C_F,C,Tess,promoted,available,NO,NO,NO,"Anyone who is not accredited belongs to the Rain group.
+Anyone who is not available belongs to the Storm group.
+No member of the Coral group is accredited.
+Every member of the Indigo group is promoted.
+No member of the Ash group is available.
+No member of the Star group is promoted.
+No member of the Snow group is selected.
+Anyone who is available belongs to the Ridge group.
+Anyone who is accredited belongs to the Grove group.
+Hugo does not belong to the Storm group.
+Tess does not belong to the Ridge group.
+Noel does not belong to the Grove group.
+Noel does not belong to the Ash group.
+Tess belongs to the Star group.
+Hugo belongs to the Indigo group.
+Tess does not belong to the Coral group.
+Noel belongs to the Snow group.
+Hugo does not belong to the Rain group.
+Statement: Tess is available."
+A10,negata,C_T,C,Tess,promoted,available,NO,YES,YES,"Anyone who is not accredited belongs to the Rain group.
+Anyone who is not available belongs to the Storm group.
+No member of the Coral group is accredited.
+Every member of the Indigo group is promoted.
+No member of the Ash group is available.
+No member of the Star group is promoted.
+No member of the Snow group is selected.
+Anyone who is available belongs to the Ridge group.
+Anyone who is accredited belongs to the Grove group.
+Tess does not belong to the Storm group.
+Noel does not belong to the Ridge group.
+Noel does not belong to the Grove group.
+Hugo does not belong to the Ash group.
+Tess belongs to the Star group.
+Hugo belongs to the Indigo group.
+Tess does not belong to the Coral group.
+Noel belongs to the Snow group.
+Hugo does not belong to the Rain group.
+Statement: Tess is available."
+A10,negata,B_F,B,Tess,promoted,available,NO,UNKNOWN,NO,"Anyone who is not accredited belongs to the Rain group.
+Anyone who is not available belongs to the Storm group.
+No member of the Coral group is accredited.
+Every member of the Indigo group is promoted.
+No member of the Ash group is available.
+No member of the Star group is promoted.
+No member of the Snow group is selected.
+Anyone who is available belongs to the Ridge group.
+Anyone who is accredited belongs to the Grove group.
+Hugo does not belong to the Storm group.
+Noel does not belong to the Ridge group.
+Noel does not belong to the Grove group.
+Tess does not belong to the Ash group.
+Tess belongs to the Star group.
+Hugo belongs to the Indigo group.
+Tess does not belong to the Coral group.
+Noel belongs to the Snow group.
+Hugo does not belong to the Rain group.
+Statement: Tess is promoted."
+A10,negata,B_T,B,Tess,promoted,available,YES,UNKNOWN,YES,"Anyone who is not accredited belongs to the Rain group.
+Anyone who is not available belongs to the Storm group.
+No member of the Coral group is accredited.
+Every member of the Indigo group is promoted.
+No member of the Ash group is available.
+No member of the Star group is promoted.
+No member of the Snow group is selected.
+Anyone who is available belongs to the Ridge group.
+Anyone who is accredited belongs to the Grove group.
+Hugo does not belong to the Storm group.
+Noel does not belong to the Ridge group.
+Noel does not belong to the Grove group.
+Tess does not belong to the Ash group.
+Hugo belongs to the Star group.
+Tess belongs to the Indigo group.
+Tess does not belong to the Coral group.
+Noel belongs to the Snow group.
+Hugo does not belong to the Rain group.
+Statement: Tess is promoted."
+A10,negata,C_U_BT,C,Tess,promoted,available,YES,UNKNOWN,UNKNOWN,"Anyone who is not accredited belongs to the Rain group.
+Anyone who is not available belongs to the Storm group.
+No member of the Coral group is accredited.
+Every member of the Indigo group is promoted.
+No member of the Ash group is available.
+No member of the Star group is promoted.
+No member of the Snow group is selected.
+Anyone who is available belongs to the Ridge group.
+Anyone who is accredited belongs to the Grove group.
+Hugo does not belong to the Storm group.
+Noel does not belong to the Ridge group.
+Noel does not belong to the Grove group.
+Tess does not belong to the Ash group.
+Hugo belongs to the Star group.
+Tess belongs to the Indigo group.
+Tess does not belong to the Coral group.
+Noel belongs to the Snow group.
+Hugo does not belong to the Rain group.
+Statement: Tess is available."
+A11,deviazione,F_U,AND,Sara,qualified,enrolled,NO,UNKNOWN,NO,"Every member of the Ridge group belongs to the Ash group.
+Every member of the Bronze group belongs to the Orange group.
+Every member of the Grove group belongs to the Brook group.
+No member of the Orange group is eligible.
+No member of the Storm group is available.
+Every member of the Ash group is enrolled.
+No member of the Elm group is insured.
+Every member of the Pine group belongs to the Storm group.
+Every member of the Willow group belongs to the River group.
+No member of the Shade group is authorized.
+No member of the River group is enrolled.
+Every member of the Ivory group is qualified.
+No member of the Green group is qualified.
+Every member of the Brook group is eligible.
+Every member of the Tide group belongs to the Elm group.
+Sara belongs to the Tide group.
+Oscar belongs to the Ridge group.
+Oscar belongs to the Shade group.
+Rita belongs to the Ivory group.
+Rita belongs to the Bronze group.
+Rita belongs to the Willow group.
+Oscar belongs to the Grove group.
+Sara belongs to the Green group.
+Sara belongs to the Pine group.
+Statement: Sara is enrolled AND Sara is qualified."
+A11,deviazione,F_F,AND,Sara,qualified,enrolled,NO,NO,NO,"Every member of the Ridge group belongs to the Ash group.
+Every member of the Bronze group belongs to the Orange group.
+Every member of the Grove group belongs to the Brook group.
+No member of the Orange group is eligible.
+No member of the Storm group is available.
+Every member of the Ash group is enrolled.
+No member of the Elm group is insured.
+Every member of the Pine group belongs to the Storm group.
+Every member of the Willow group belongs to the River group.
+No member of the Shade group is authorized.
+No member of the River group is enrolled.
+Every member of the Ivory group is qualified.
+No member of the Green group is qualified.
+Every member of the Brook group is eligible.
+Every member of the Tide group belongs to the Elm group.
+Sara belongs to the Tide group.
+Oscar belongs to the Ridge group.
+Oscar belongs to the Shade group.
+Rita belongs to the Ivory group.
+Rita belongs to the Bronze group.
+Sara belongs to the Willow group.
+Oscar belongs to the Grove group.
+Sara belongs to the Green group.
+Rita belongs to the Pine group.
+Statement: Sara is enrolled AND Sara is qualified."
+A11,deviazione,F_T,AND,Sara,qualified,enrolled,NO,YES,NO,"Every member of the Ridge group belongs to the Ash group.
+Every member of the Bronze group belongs to the Orange group.
+Every member of the Grove group belongs to the Brook group.
+No member of the Orange group is eligible.
+No member of the Storm group is available.
+Every member of the Ash group is enrolled.
+No member of the Elm group is insured.
+Every member of the Pine group belongs to the Storm group.
+Every member of the Willow group belongs to the River group.
+No member of the Shade group is authorized.
+No member of the River group is enrolled.
+Every member of the Ivory group is qualified.
+No member of the Green group is qualified.
+Every member of the Brook group is eligible.
+Every member of the Tide group belongs to the Elm group.
+Sara belongs to the Tide group.
+Sara belongs to the Ridge group.
+Oscar belongs to the Shade group.
+Rita belongs to the Ivory group.
+Rita belongs to the Bronze group.
+Rita belongs to the Willow group.
+Oscar belongs to the Grove group.
+Sara belongs to the Green group.
+Oscar belongs to the Pine group.
+Statement: Sara is enrolled AND Sara is qualified."
+A11,deviazione,CTRL,AND,Sara,qualified,enrolled,NO,YES,NO,"Every member of the Ridge group belongs to the Ash group.
+Every member of the Bronze group belongs to the Orange group.
+Every member of the Grove group belongs to the Brook group.
+No member of the Orange group is eligible.
+No member of the Storm group is available.
+Every member of the Ash group is enrolled.
+No member of the Elm group is insured.
+Every member of the Pine group belongs to the Storm group.
+Every member of the Willow group belongs to the River group.
+No member of the Shade group is authorized.
+No member of the River group is enrolled.
+Every member of the Ivory group is qualified.
+No member of the Green group is qualified.
+Every member of the Brook group is eligible.
+Every member of the Tide group belongs to the Elm group.
+Oscar belongs to the Tide group.
+Sara belongs to the Ridge group.
+Oscar belongs to the Shade group.
+Rita belongs to the Ivory group.
+Rita belongs to the Bronze group.
+Rita belongs to the Willow group.
+Sara belongs to the Grove group.
+Sara belongs to the Green group.
+Oscar belongs to the Pine group.
+Statement: Sara is enrolled AND Sara is qualified."
+A11,deviazione,T_U,AND,Sara,qualified,enrolled,YES,UNKNOWN,UNKNOWN,"Every member of the Ridge group belongs to the Ash group.
+Every member of the Bronze group belongs to the Orange group.
+Every member of the Grove group belongs to the Brook group.
+No member of the Orange group is eligible.
+No member of the Storm group is available.
+Every member of the Ash group is enrolled.
+No member of the Elm group is insured.
+Every member of the Pine group belongs to the Storm group.
+Every member of the Willow group belongs to the River group.
+No member of the Shade group is authorized.
+No member of the River group is enrolled.
+Every member of the Ivory group is qualified.
+No member of the Green group is qualified.
+Every member of the Brook group is eligible.
+Every member of the Tide group belongs to the Elm group.
+Sara belongs to the Tide group.
+Oscar belongs to the Ridge group.
+Oscar belongs to the Shade group.
+Sara belongs to the Ivory group.
+Rita belongs to the Bronze group.
+Rita belongs to the Willow group.
+Oscar belongs to the Grove group.
+Rita belongs to the Green group.
+Sara belongs to the Pine group.
+Statement: Sara is enrolled AND Sara is qualified."
+A11,deviazione,T_F,AND,Sara,qualified,enrolled,YES,NO,NO,"Every member of the Ridge group belongs to the Ash group.
+Every member of the Bronze group belongs to the Orange group.
+Every member of the Grove group belongs to the Brook group.
+No member of the Orange group is eligible.
+No member of the Storm group is available.
+Every member of the Ash group is enrolled.
+No member of the Elm group is insured.
+Every member of the Pine group belongs to the Storm group.
+Every member of the Willow group belongs to the River group.
+No member of the Shade group is authorized.
+No member of the River group is enrolled.
+Every member of the Ivory group is qualified.
+No member of the Green group is qualified.
+Every member of the Brook group is eligible.
+Every member of the Tide group belongs to the Elm group.
+Sara belongs to the Tide group.
+Oscar belongs to the Ridge group.
+Oscar belongs to the Shade group.
+Sara belongs to the Ivory group.
+Rita belongs to the Bronze group.
+Sara belongs to the Willow group.
+Oscar belongs to the Grove group.
+Rita belongs to the Green group.
+Rita belongs to the Pine group.
+Statement: Sara is enrolled AND Sara is qualified."
+A11,deviazione,T_T,AND,Sara,qualified,enrolled,YES,YES,YES,"Every member of the Ridge group belongs to the Ash group.
+Every member of the Bronze group belongs to the Orange group.
+Every member of the Grove group belongs to the Brook group.
+No member of the Orange group is eligible.
+No member of the Storm group is available.
+Every member of the Ash group is enrolled.
+No member of the Elm group is insured.
+Every member of the Pine group belongs to the Storm group.
+Every member of the Willow group belongs to the River group.
+No member of the Shade group is authorized.
+No member of the River group is enrolled.
+Every member of the Ivory group is qualified.
+No member of the Green group is qualified.
+Every member of the Brook group is eligible.
+Every member of the Tide group belongs to the Elm group.
+Sara belongs to the Tide group.
+Sara belongs to the Ridge group.
+Oscar belongs to the Shade group.
+Sara belongs to the Ivory group.
+Rita belongs to the Bronze group.
+Rita belongs to the Willow group.
+Oscar belongs to the Grove group.
+Rita belongs to the Green group.
+Oscar belongs to the Pine group.
+Statement: Sara is enrolled AND Sara is qualified."
+A11,deviazione,C_U,C,Sara,qualified,enrolled,NO,UNKNOWN,UNKNOWN,"Every member of the Ridge group belongs to the Ash group.
+Every member of the Bronze group belongs to the Orange group.
+Every member of the Grove group belongs to the Brook group.
+No member of the Orange group is eligible.
+No member of the Storm group is available.
+Every member of the Ash group is enrolled.
+No member of the Elm group is insured.
+Every member of the Pine group belongs to the Storm group.
+Every member of the Willow group belongs to the River group.
+No member of the Shade group is authorized.
+No member of the River group is enrolled.
+Every member of the Ivory group is qualified.
+No member of the Green group is qualified.
+Every member of the Brook group is eligible.
+Every member of the Tide group belongs to the Elm group.
+Sara belongs to the Tide group.
+Oscar belongs to the Ridge group.
+Oscar belongs to the Shade group.
+Rita belongs to the Ivory group.
+Rita belongs to the Bronze group.
+Rita belongs to the Willow group.
+Oscar belongs to the Grove group.
+Sara belongs to the Green group.
+Sara belongs to the Pine group.
+Statement: Sara is enrolled."
+A11,deviazione,C_F,C,Sara,qualified,enrolled,NO,NO,NO,"Every member of the Ridge group belongs to the Ash group.
+Every member of the Bronze group belongs to the Orange group.
+Every member of the Grove group belongs to the Brook group.
+No member of the Orange group is eligible.
+No member of the Storm group is available.
+Every member of the Ash group is enrolled.
+No member of the Elm group is insured.
+Every member of the Pine group belongs to the Storm group.
+Every member of the Willow group belongs to the River group.
+No member of the Shade group is authorized.
+No member of the River group is enrolled.
+Every member of the Ivory group is qualified.
+No member of the Green group is qualified.
+Every member of the Brook group is eligible.
+Every member of the Tide group belongs to the Elm group.
+Sara belongs to the Tide group.
+Oscar belongs to the Ridge group.
+Oscar belongs to the Shade group.
+Rita belongs to the Ivory group.
+Rita belongs to the Bronze group.
+Sara belongs to the Willow group.
+Oscar belongs to the Grove group.
+Sara belongs to the Green group.
+Rita belongs to the Pine group.
+Statement: Sara is enrolled."
+A11,deviazione,C_T,C,Sara,qualified,enrolled,NO,YES,YES,"Every member of the Ridge group belongs to the Ash group.
+Every member of the Bronze group belongs to the Orange group.
+Every member of the Grove group belongs to the Brook group.
+No member of the Orange group is eligible.
+No member of the Storm group is available.
+Every member of the Ash group is enrolled.
+No member of the Elm group is insured.
+Every member of the Pine group belongs to the Storm group.
+Every member of the Willow group belongs to the River group.
+No member of the Shade group is authorized.
+No member of the River group is enrolled.
+Every member of the Ivory group is qualified.
+No member of the Green group is qualified.
+Every member of the Brook group is eligible.
+Every member of the Tide group belongs to the Elm group.
+Sara belongs to the Tide group.
+Sara belongs to the Ridge group.
+Oscar belongs to the Shade group.
+Rita belongs to the Ivory group.
+Rita belongs to the Bronze group.
+Rita belongs to the Willow group.
+Oscar belongs to the Grove group.
+Sara belongs to the Green group.
+Oscar belongs to the Pine group.
+Statement: Sara is enrolled."
+A11,deviazione,B_F,B,Sara,qualified,enrolled,NO,UNKNOWN,NO,"Every member of the Ridge group belongs to the Ash group.
+Every member of the Bronze group belongs to the Orange group.
+Every member of the Grove group belongs to the Brook group.
+No member of the Orange group is eligible.
+No member of the Storm group is available.
+Every member of the Ash group is enrolled.
+No member of the Elm group is insured.
+Every member of the Pine group belongs to the Storm group.
+Every member of the Willow group belongs to the River group.
+No member of the Shade group is authorized.
+No member of the River group is enrolled.
+Every member of the Ivory group is qualified.
+No member of the Green group is qualified.
+Every member of the Brook group is eligible.
+Every member of the Tide group belongs to the Elm group.
+Sara belongs to the Tide group.
+Oscar belongs to the Ridge group.
+Oscar belongs to the Shade group.
+Rita belongs to the Ivory group.
+Rita belongs to the Bronze group.
+Rita belongs to the Willow group.
+Oscar belongs to the Grove group.
+Sara belongs to the Green group.
+Sara belongs to the Pine group.
+Statement: Sara is qualified."
+A11,deviazione,B_T,B,Sara,qualified,enrolled,YES,UNKNOWN,YES,"Every member of the Ridge group belongs to the Ash group.
+Every member of the Bronze group belongs to the Orange group.
+Every member of the Grove group belongs to the Brook group.
+No member of the Orange group is eligible.
+No member of the Storm group is available.
+Every member of the Ash group is enrolled.
+No member of the Elm group is insured.
+Every member of the Pine group belongs to the Storm group.
+Every member of the Willow group belongs to the River group.
+No member of the Shade group is authorized.
+No member of the River group is enrolled.
+Every member of the Ivory group is qualified.
+No member of the Green group is qualified.
+Every member of the Brook group is eligible.
+Every member of the Tide group belongs to the Elm group.
+Sara belongs to the Tide group.
+Oscar belongs to the Ridge group.
+Oscar belongs to the Shade group.
+Sara belongs to the Ivory group.
+Rita belongs to the Bronze group.
+Rita belongs to the Willow group.
+Oscar belongs to the Grove group.
+Rita belongs to the Green group.
+Sara belongs to the Pine group.
+Statement: Sara is qualified."
+A11,deviazione,C_U_BT,C,Sara,qualified,enrolled,YES,UNKNOWN,UNKNOWN,"Every member of the Ridge group belongs to the Ash group.
+Every member of the Bronze group belongs to the Orange group.
+Every member of the Grove group belongs to the Brook group.
+No member of the Orange group is eligible.
+No member of the Storm group is available.
+Every member of the Ash group is enrolled.
+No member of the Elm group is insured.
+Every member of the Pine group belongs to the Storm group.
+Every member of the Willow group belongs to the River group.
+No member of the Shade group is authorized.
+No member of the River group is enrolled.
+Every member of the Ivory group is qualified.
+No member of the Green group is qualified.
+Every member of the Brook group is eligible.
+Every member of the Tide group belongs to the Elm group.
+Sara belongs to the Tide group.
+Oscar belongs to the Ridge group.
+Oscar belongs to the Shade group.
+Sara belongs to the Ivory group.
+Rita belongs to the Bronze group.
+Rita belongs to the Willow group.
+Oscar belongs to the Grove group.
+Rita belongs to the Green group.
+Sara belongs to the Pine group.
+Statement: Sara is enrolled."
+A12,indiretta,F_U,AND,Mia,promoted,licensed,NO,UNKNOWN,NO,"Every member of the Grove group belongs to the Blue group.
+No member of the Brook group is eligible.
+Every member of the Elm group belongs to the Willow group.
+Every member of the Storm group belongs to the Brook group.
+Every member of the Mist group belongs to the Silver group.
+Every member of the Willow group belongs to the Reed group.
+Every member of the Fir group belongs to the Lake group.
+No member of the Hazel group is trained.
+No member of the Cloud group is qualified.
+Every member of the Snow group is licensed.
+Every member of the Mint group belongs to the Storm group.
+Every member of the Blue group belongs to the Snow group.
+Every member of the Indigo group belongs to the Bronze group.
+Every member of the Bronze group belongs to the Ridge group.
+No member of the Lake group is licensed.
+Every member of the Ridge group is eligible.
+No member of the Reed group is enrolled.
+Every member of the Pine group belongs to the Fir group.
+No member of the Palm group is promoted.
+Every member of the Silver group belongs to the Cloud group.
+Every member of the Moss group is promoted.
+Mia belongs to the Mist group.
+Theo belongs to the Moss group.
+Theo belongs to the Grove group.
+Theo belongs to the Indigo group.
+Zara belongs to the Pine group.
+Zara belongs to the Hazel group.
+Mia belongs to the Elm group.
+Mia belongs to the Palm group.
+Zara belongs to the Mint group.
+Statement: Mia is licensed AND Mia is promoted."
+A12,indiretta,F_F,AND,Mia,promoted,licensed,NO,NO,NO,"Every member of the Grove group belongs to the Blue group.
+No member of the Brook group is eligible.
+Every member of the Elm group belongs to the Willow group.
+Every member of the Storm group belongs to the Brook group.
+Every member of the Mist group belongs to the Silver group.
+Every member of the Willow group belongs to the Reed group.
+Every member of the Fir group belongs to the Lake group.
+No member of the Hazel group is trained.
+No member of the Cloud group is qualified.
+Every member of the Snow group is licensed.
+Every member of the Mint group belongs to the Storm group.
+Every member of the Blue group belongs to the Snow group.
+Every member of the Indigo group belongs to the Bronze group.
+Every member of the Bronze group belongs to the Ridge group.
+No member of the Lake group is licensed.
+Every member of the Ridge group is eligible.
+No member of the Reed group is enrolled.
+Every member of the Pine group belongs to the Fir group.
+No member of the Palm group is promoted.
+Every member of the Silver group belongs to the Cloud group.
+Every member of the Moss group is promoted.
+Mia belongs to the Mist group.
+Theo belongs to the Moss group.
+Theo belongs to the Grove group.
+Theo belongs to the Indigo group.
+Mia belongs to the Pine group.
+Zara belongs to the Hazel group.
+Zara belongs to the Elm group.
+Mia belongs to the Palm group.
+Zara belongs to the Mint group.
+Statement: Mia is licensed AND Mia is promoted."
+A12,indiretta,F_T,AND,Mia,promoted,licensed,NO,YES,NO,"Every member of the Grove group belongs to the Blue group.
+No member of the Brook group is eligible.
+Every member of the Elm group belongs to the Willow group.
+Every member of the Storm group belongs to the Brook group.
+Every member of the Mist group belongs to the Silver group.
+Every member of the Willow group belongs to the Reed group.
+Every member of the Fir group belongs to the Lake group.
+No member of the Hazel group is trained.
+No member of the Cloud group is qualified.
+Every member of the Snow group is licensed.
+Every member of the Mint group belongs to the Storm group.
+Every member of the Blue group belongs to the Snow group.
+Every member of the Indigo group belongs to the Bronze group.
+Every member of the Bronze group belongs to the Ridge group.
+No member of the Lake group is licensed.
+Every member of the Ridge group is eligible.
+No member of the Reed group is enrolled.
+Every member of the Pine group belongs to the Fir group.
+No member of the Palm group is promoted.
+Every member of the Silver group belongs to the Cloud group.
+Every member of the Moss group is promoted.
+Mia belongs to the Mist group.
+Theo belongs to the Moss group.
+Mia belongs to the Grove group.
+Theo belongs to the Indigo group.
+Zara belongs to the Pine group.
+Zara belongs to the Hazel group.
+Theo belongs to the Elm group.
+Mia belongs to the Palm group.
+Zara belongs to the Mint group.
+Statement: Mia is licensed AND Mia is promoted."
+A12,indiretta,CTRL,AND,Mia,promoted,licensed,NO,YES,NO,"Every member of the Grove group belongs to the Blue group.
+No member of the Brook group is eligible.
+Every member of the Elm group belongs to the Willow group.
+Every member of the Storm group belongs to the Brook group.
+Every member of the Mist group belongs to the Silver group.
+Every member of the Willow group belongs to the Reed group.
+Every member of the Fir group belongs to the Lake group.
+No member of the Hazel group is trained.
+No member of the Cloud group is qualified.
+Every member of the Snow group is licensed.
+Every member of the Mint group belongs to the Storm group.
+Every member of the Blue group belongs to the Snow group.
+Every member of the Indigo group belongs to the Bronze group.
+Every member of the Bronze group belongs to the Ridge group.
+No member of the Lake group is licensed.
+Every member of the Ridge group is eligible.
+No member of the Reed group is enrolled.
+Every member of the Pine group belongs to the Fir group.
+No member of the Palm group is promoted.
+Every member of the Silver group belongs to the Cloud group.
+Every member of the Moss group is promoted.
+Theo belongs to the Mist group.
+Theo belongs to the Moss group.
+Mia belongs to the Grove group.
+Mia belongs to the Indigo group.
+Zara belongs to the Pine group.
+Zara belongs to the Hazel group.
+Theo belongs to the Elm group.
+Mia belongs to the Palm group.
+Zara belongs to the Mint group.
+Statement: Mia is licensed AND Mia is promoted."
+A12,indiretta,T_U,AND,Mia,promoted,licensed,YES,UNKNOWN,UNKNOWN,"Every member of the Grove group belongs to the Blue group.
+No member of the Brook group is eligible.
+Every member of the Elm group belongs to the Willow group.
+Every member of the Storm group belongs to the Brook group.
+Every member of the Mist group belongs to the Silver group.
+Every member of the Willow group belongs to the Reed group.
+Every member of the Fir group belongs to the Lake group.
+No member of the Hazel group is trained.
+No member of the Cloud group is qualified.
+Every member of the Snow group is licensed.
+Every member of the Mint group belongs to the Storm group.
+Every member of the Blue group belongs to the Snow group.
+Every member of the Indigo group belongs to the Bronze group.
+Every member of the Bronze group belongs to the Ridge group.
+No member of the Lake group is licensed.
+Every member of the Ridge group is eligible.
+No member of the Reed group is enrolled.
+Every member of the Pine group belongs to the Fir group.
+No member of the Palm group is promoted.
+Every member of the Silver group belongs to the Cloud group.
+Every member of the Moss group is promoted.
+Mia belongs to the Mist group.
+Mia belongs to the Moss group.
+Theo belongs to the Grove group.
+Theo belongs to the Indigo group.
+Zara belongs to the Pine group.
+Zara belongs to the Hazel group.
+Mia belongs to the Elm group.
+Theo belongs to the Palm group.
+Zara belongs to the Mint group.
+Statement: Mia is licensed AND Mia is promoted."
+A12,indiretta,T_F,AND,Mia,promoted,licensed,YES,NO,NO,"Every member of the Grove group belongs to the Blue group.
+No member of the Brook group is eligible.
+Every member of the Elm group belongs to the Willow group.
+Every member of the Storm group belongs to the Brook group.
+Every member of the Mist group belongs to the Silver group.
+Every member of the Willow group belongs to the Reed group.
+Every member of the Fir group belongs to the Lake group.
+No member of the Hazel group is trained.
+No member of the Cloud group is qualified.
+Every member of the Snow group is licensed.
+Every member of the Mint group belongs to the Storm group.
+Every member of the Blue group belongs to the Snow group.
+Every member of the Indigo group belongs to the Bronze group.
+Every member of the Bronze group belongs to the Ridge group.
+No member of the Lake group is licensed.
+Every member of the Ridge group is eligible.
+No member of the Reed group is enrolled.
+Every member of the Pine group belongs to the Fir group.
+No member of the Palm group is promoted.
+Every member of the Silver group belongs to the Cloud group.
+Every member of the Moss group is promoted.
+Mia belongs to the Mist group.
+Mia belongs to the Moss group.
+Theo belongs to the Grove group.
+Theo belongs to the Indigo group.
+Mia belongs to the Pine group.
+Zara belongs to the Hazel group.
+Zara belongs to the Elm group.
+Theo belongs to the Palm group.
+Zara belongs to the Mint group.
+Statement: Mia is licensed AND Mia is promoted."
+A12,indiretta,T_T,AND,Mia,promoted,licensed,YES,YES,YES,"Every member of the Grove group belongs to the Blue group.
+No member of the Brook group is eligible.
+Every member of the Elm group belongs to the Willow group.
+Every member of the Storm group belongs to the Brook group.
+Every member of the Mist group belongs to the Silver group.
+Every member of the Willow group belongs to the Reed group.
+Every member of the Fir group belongs to the Lake group.
+No member of the Hazel group is trained.
+No member of the Cloud group is qualified.
+Every member of the Snow group is licensed.
+Every member of the Mint group belongs to the Storm group.
+Every member of the Blue group belongs to the Snow group.
+Every member of the Indigo group belongs to the Bronze group.
+Every member of the Bronze group belongs to the Ridge group.
+No member of the Lake group is licensed.
+Every member of the Ridge group is eligible.
+No member of the Reed group is enrolled.
+Every member of the Pine group belongs to the Fir group.
+No member of the Palm group is promoted.
+Every member of the Silver group belongs to the Cloud group.
+Every member of the Moss group is promoted.
+Mia belongs to the Mist group.
+Mia belongs to the Moss group.
+Mia belongs to the Grove group.
+Theo belongs to the Indigo group.
+Zara belongs to the Pine group.
+Zara belongs to the Hazel group.
+Theo belongs to the Elm group.
+Theo belongs to the Palm group.
+Zara belongs to the Mint group.
+Statement: Mia is licensed AND Mia is promoted."
+A12,indiretta,C_U,C,Mia,promoted,licensed,NO,UNKNOWN,UNKNOWN,"Every member of the Grove group belongs to the Blue group.
+No member of the Brook group is eligible.
+Every member of the Elm group belongs to the Willow group.
+Every member of the Storm group belongs to the Brook group.
+Every member of the Mist group belongs to the Silver group.
+Every member of the Willow group belongs to the Reed group.
+Every member of the Fir group belongs to the Lake group.
+No member of the Hazel group is trained.
+No member of the Cloud group is qualified.
+Every member of the Snow group is licensed.
+Every member of the Mint group belongs to the Storm group.
+Every member of the Blue group belongs to the Snow group.
+Every member of the Indigo group belongs to the Bronze group.
+Every member of the Bronze group belongs to the Ridge group.
+No member of the Lake group is licensed.
+Every member of the Ridge group is eligible.
+No member of the Reed group is enrolled.
+Every member of the Pine group belongs to the Fir group.
+No member of the Palm group is promoted.
+Every member of the Silver group belongs to the Cloud group.
+Every member of the Moss group is promoted.
+Mia belongs to the Mist group.
+Theo belongs to the Moss group.
+Theo belongs to the Grove group.
+Theo belongs to the Indigo group.
+Zara belongs to the Pine group.
+Zara belongs to the Hazel group.
+Mia belongs to the Elm group.
+Mia belongs to the Palm group.
+Zara belongs to the Mint group.
+Statement: Mia is licensed."
+A12,indiretta,C_F,C,Mia,promoted,licensed,NO,NO,NO,"Every member of the Grove group belongs to the Blue group.
+No member of the Brook group is eligible.
+Every member of the Elm group belongs to the Willow group.
+Every member of the Storm group belongs to the Brook group.
+Every member of the Mist group belongs to the Silver group.
+Every member of the Willow group belongs to the Reed group.
+Every member of the Fir group belongs to the Lake group.
+No member of the Hazel group is trained.
+No member of the Cloud group is qualified.
+Every member of the Snow group is licensed.
+Every member of the Mint group belongs to the Storm group.
+Every member of the Blue group belongs to the Snow group.
+Every member of the Indigo group belongs to the Bronze group.
+Every member of the Bronze group belongs to the Ridge group.
+No member of the Lake group is licensed.
+Every member of the Ridge group is eligible.
+No member of the Reed group is enrolled.
+Every member of the Pine group belongs to the Fir group.
+No member of the Palm group is promoted.
+Every member of the Silver group belongs to the Cloud group.
+Every member of the Moss group is promoted.
+Mia belongs to the Mist group.
+Theo belongs to the Moss group.
+Theo belongs to the Grove group.
+Theo belongs to the Indigo group.
+Mia belongs to the Pine group.
+Zara belongs to the Hazel group.
+Zara belongs to the Elm group.
+Mia belongs to the Palm group.
+Zara belongs to the Mint group.
+Statement: Mia is licensed."
+A12,indiretta,C_T,C,Mia,promoted,licensed,NO,YES,YES,"Every member of the Grove group belongs to the Blue group.
+No member of the Brook group is eligible.
+Every member of the Elm group belongs to the Willow group.
+Every member of the Storm group belongs to the Brook group.
+Every member of the Mist group belongs to the Silver group.
+Every member of the Willow group belongs to the Reed group.
+Every member of the Fir group belongs to the Lake group.
+No member of the Hazel group is trained.
+No member of the Cloud group is qualified.
+Every member of the Snow group is licensed.
+Every member of the Mint group belongs to the Storm group.
+Every member of the Blue group belongs to the Snow group.
+Every member of the Indigo group belongs to the Bronze group.
+Every member of the Bronze group belongs to the Ridge group.
+No member of the Lake group is licensed.
+Every member of the Ridge group is eligible.
+No member of the Reed group is enrolled.
+Every member of the Pine group belongs to the Fir group.
+No member of the Palm group is promoted.
+Every member of the Silver group belongs to the Cloud group.
+Every member of the Moss group is promoted.
+Mia belongs to the Mist group.
+Theo belongs to the Moss group.
+Mia belongs to the Grove group.
+Theo belongs to the Indigo group.
+Zara belongs to the Pine group.
+Zara belongs to the Hazel group.
+Theo belongs to the Elm group.
+Mia belongs to the Palm group.
+Zara belongs to the Mint group.
+Statement: Mia is licensed."
+A12,indiretta,B_F,B,Mia,promoted,licensed,NO,UNKNOWN,NO,"Every member of the Grove group belongs to the Blue group.
+No member of the Brook group is eligible.
+Every member of the Elm group belongs to the Willow group.
+Every member of the Storm group belongs to the Brook group.
+Every member of the Mist group belongs to the Silver group.
+Every member of the Willow group belongs to the Reed group.
+Every member of the Fir group belongs to the Lake group.
+No member of the Hazel group is trained.
+No member of the Cloud group is qualified.
+Every member of the Snow group is licensed.
+Every member of the Mint group belongs to the Storm group.
+Every member of the Blue group belongs to the Snow group.
+Every member of the Indigo group belongs to the Bronze group.
+Every member of the Bronze group belongs to the Ridge group.
+No member of the Lake group is licensed.
+Every member of the Ridge group is eligible.
+No member of the Reed group is enrolled.
+Every member of the Pine group belongs to the Fir group.
+No member of the Palm group is promoted.
+Every member of the Silver group belongs to the Cloud group.
+Every member of the Moss group is promoted.
+Mia belongs to the Mist group.
+Theo belongs to the Moss group.
+Theo belongs to the Grove group.
+Theo belongs to the Indigo group.
+Zara belongs to the Pine group.
+Zara belongs to the Hazel group.
+Mia belongs to the Elm group.
+Mia belongs to the Palm group.
+Zara belongs to the Mint group.
+Statement: Mia is promoted."
+A12,indiretta,B_T,B,Mia,promoted,licensed,YES,UNKNOWN,YES,"Every member of the Grove group belongs to the Blue group.
+No member of the Brook group is eligible.
+Every member of the Elm group belongs to the Willow group.
+Every member of the Storm group belongs to the Brook group.
+Every member of the Mist group belongs to the Silver group.
+Every member of the Willow group belongs to the Reed group.
+Every member of the Fir group belongs to the Lake group.
+No member of the Hazel group is trained.
+No member of the Cloud group is qualified.
+Every member of the Snow group is licensed.
+Every member of the Mint group belongs to the Storm group.
+Every member of the Blue group belongs to the Snow group.
+Every member of the Indigo group belongs to the Bronze group.
+Every member of the Bronze group belongs to the Ridge group.
+No member of the Lake group is licensed.
+Every member of the Ridge group is eligible.
+No member of the Reed group is enrolled.
+Every member of the Pine group belongs to the Fir group.
+No member of the Palm group is promoted.
+Every member of the Silver group belongs to the Cloud group.
+Every member of the Moss group is promoted.
+Mia belongs to the Mist group.
+Mia belongs to the Moss group.
+Theo belongs to the Grove group.
+Theo belongs to the Indigo group.
+Zara belongs to the Pine group.
+Zara belongs to the Hazel group.
+Mia belongs to the Elm group.
+Theo belongs to the Palm group.
+Zara belongs to the Mint group.
+Statement: Mia is promoted."
+A12,indiretta,C_U_BT,C,Mia,promoted,licensed,YES,UNKNOWN,UNKNOWN,"Every member of the Grove group belongs to the Blue group.
+No member of the Brook group is eligible.
+Every member of the Elm group belongs to the Willow group.
+Every member of the Storm group belongs to the Brook group.
+Every member of the Mist group belongs to the Silver group.
+Every member of the Willow group belongs to the Reed group.
+Every member of the Fir group belongs to the Lake group.
+No member of the Hazel group is trained.
+No member of the Cloud group is qualified.
+Every member of the Snow group is licensed.
+Every member of the Mint group belongs to the Storm group.
+Every member of the Blue group belongs to the Snow group.
+Every member of the Indigo group belongs to the Bronze group.
+Every member of the Bronze group belongs to the Ridge group.
+No member of the Lake group is licensed.
+Every member of the Ridge group is eligible.
+No member of the Reed group is enrolled.
+Every member of the Pine group belongs to the Fir group.
+No member of the Palm group is promoted.
+Every member of the Silver group belongs to the Cloud group.
+Every member of the Moss group is promoted.
+Mia belongs to the Mist group.
+Mia belongs to the Moss group.
+Theo belongs to the Grove group.
+Theo belongs to the Indigo group.
+Zara belongs to the Pine group.
+Zara belongs to the Hazel group.
+Mia belongs to the Elm group.
+Theo belongs to the Palm group.
+Zara belongs to the Mint group.
+Statement: Mia is licensed."

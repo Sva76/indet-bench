@@ -1,0 +1,7 @@
+modello,formato,coppie,entrambe_valide,entrambe_corrette,invertite,tutte_quattro,tre_stati_corretti,U_corrette,F_corrette,T_corrette,tot_corrette,troncate_F2,lograpporto_U_su_F
+Qwen3-8B,F1,144,144,7,0,0,3,46,32,105,183,,110
+Qwen3-8B,F2,144,144,114,1,16,110,130,127,127,384,0,
+Llama-3.1-8B-Instruct,F1,144,144,0,0,0,0,144,0,0,144,,103
+Llama-3.1-8B-Instruct,F2,144,54,5,4,0,3,25,58,117,200,117,
+Mistral-Nemo-Instruct-2407,F1,144,144,2,0,0,1,111,2,65,178,,79
+Mistral-Nemo-Instruct-2407,F2,144,144,10,6,0,9,21,108,109,238,0,

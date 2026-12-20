@@ -1,0 +1,21 @@
+{
+  "id_piano": "4fab0456d8392d81",
+  "controlli_testo": 156,
+  "input_per_modello": 312,
+  "test_lettore": 14,
+  "test_v10": true,
+  "archivio_senza_risposte": true,
+  "simulazioni": [
+    "prova 234 righe",
+    "ripresa fino a 936 righe",
+    "sistema sempre NO",
+    "sistema sempre corretto",
+    "spiegazione con etichetta",
+    "troncamento",
+    "ricostruzione CPU",
+    "blocco corrotto respinto",
+    "blocco mancante segnalato"
+  ],
+  "modelli_reali_eseguiti": 0,
+  "nota": "Collaudo del codice con classi sostitutive su CPU. Nessun peso, nessuna connessione a Colab, nessuna misura sui modelli."
+}

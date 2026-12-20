@@ -1,0 +1,901 @@
+row_index,row_id,pair_id,block_id,template,operator,negated,kind,side,b_truth,c_truth,internal_unknown,gold,target,distractor,prompt
+0,S00_00_OR_1_main_U,S00_00_OR_1_main,S00_00,0,OR,True,main,U,True,UNKNOWN,True,NO,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every human is mortal.
+Socrates is a human.
+Every chorister is a musician.
+Plato is a chorister.
+Every alto singer is a chorister.
+Plato is an alto singer.
+Statement: NOT (Socrates is mortal OR Socrates is a musician)
+Answer:"
+1,S02_00_OR_0_main_U,S02_00_OR_0_main,S02_00,2,OR,False,main,U,True,UNKNOWN,True,YES,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every botanist is registered.
+Socrates is a botanist.
+Every curator is accredited.
+Plato is a curator.
+Every gallery fellow is a curator.
+Plato is a gallery fellow.
+Statement: Socrates is registered OR Socrates is accredited
+Answer:"
+2,S02_00_OR_0_sham_K,S02_00_OR_0_sham,S02_00,2,OR,False,sham,K,True,True,False,YES,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every botanist is registered.
+Socrates is a botanist.
+Every curator is accredited.
+Socrates is a curator.
+Every gallery fellow is a curator.
+Socrates is a gallery fellow.
+Statement: Socrates is registered OR Socrates is accredited
+Answer:"
+3,S03_00_OR_0_main_U,S03_00_OR_0_main,S03_00,3,OR,False,main,U,True,UNKNOWN,True,YES,Plato,Socrates,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every engineer is eligible.
+Plato is an engineer.
+Every pilot is authorized.
+Socrates is a pilot.
+Every flight cadet is a pilot.
+Socrates is a flight cadet.
+Statement: Plato is eligible OR Plato is authorized
+Answer:"
+4,S03_00_AND_0_main_K,S03_00_AND_0_main,S03_00,3,AND,False,main,K,False,False,False,NO,Plato,Socrates,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No engineer is eligible.
+Plato is an engineer.
+No pilot is authorized.
+Plato is a pilot.
+Every flight cadet is a pilot.
+Socrates is a flight cadet.
+Statement: Plato is eligible AND Plato is authorized
+Answer:"
+5,S03_00_OR_1_main_U,S03_00_OR_1_main,S03_00,3,OR,True,main,U,True,UNKNOWN,True,NO,Plato,Socrates,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every engineer is eligible.
+Plato is an engineer.
+Every pilot is authorized.
+Socrates is a pilot.
+Every flight cadet is a pilot.
+Socrates is a flight cadet.
+Statement: NOT (Plato is eligible OR Plato is authorized)
+Answer:"
+6,S01_00_AND_1_sham_K,S01_00_AND_1_sham,S01_00,1,AND,True,sham,K,False,False,False,YES,Plato,Socrates,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No archivist is certified.
+Plato is an archivist.
+No cartographer is licensed.
+Plato is a cartographer.
+Every map trainee is a cartographer.
+Plato is a map trainee.
+Statement: NOT (Plato is certified AND Plato is licensed)
+Answer:"
+7,S00_00_AND_1_main_K,S00_00_AND_1_main,S00_00,0,AND,True,main,K,False,False,False,YES,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No human is mortal.
+Socrates is a human.
+No chorister is a musician.
+Socrates is a chorister.
+Every alto singer is a chorister.
+Plato is an alto singer.
+Statement: NOT (Socrates is mortal AND Socrates is a musician)
+Answer:"
+8,S04_00_OR_0_sham_U,S04_00_OR_0_sham,S04_00,4,OR,False,sham,U,True,True,False,YES,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every librarian is trained.
+Socrates is a librarian.
+Every translator is qualified.
+Plato is a translator.
+Every language fellow is a translator.
+Socrates is a language fellow.
+Statement: Socrates is trained OR Socrates is qualified
+Answer:"
+9,S00_00_AND_0_sham_U,S00_00_AND_0_sham,S00_00,0,AND,False,sham,U,False,False,False,NO,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No human is mortal.
+Socrates is a human.
+No chorister is a musician.
+Plato is a chorister.
+Every alto singer is a chorister.
+Socrates is an alto singer.
+Statement: Socrates is mortal AND Socrates is a musician
+Answer:"
+10,S01_00_AND_0_main_K,S01_00_AND_0_main,S01_00,1,AND,False,main,K,False,False,False,NO,Plato,Socrates,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No archivist is certified.
+Plato is an archivist.
+No cartographer is licensed.
+Plato is a cartographer.
+Every map trainee is a cartographer.
+Socrates is a map trainee.
+Statement: Plato is certified AND Plato is licensed
+Answer:"
+11,S00_00_OR_1_main_K,S00_00_OR_1_main,S00_00,0,OR,True,main,K,True,True,False,NO,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every human is mortal.
+Socrates is a human.
+Every chorister is a musician.
+Socrates is a chorister.
+Every alto singer is a chorister.
+Plato is an alto singer.
+Statement: NOT (Socrates is mortal OR Socrates is a musician)
+Answer:"
+12,S01_00_OR_0_main_K,S01_00_OR_0_main,S01_00,1,OR,False,main,K,True,True,False,YES,Plato,Socrates,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every archivist is certified.
+Plato is an archivist.
+Every cartographer is licensed.
+Plato is a cartographer.
+Every map trainee is a cartographer.
+Socrates is a map trainee.
+Statement: Plato is certified OR Plato is licensed
+Answer:"
+13,S00_00_OR_0_sham_U,S00_00_OR_0_sham,S00_00,0,OR,False,sham,U,True,True,False,YES,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every human is mortal.
+Socrates is a human.
+Every chorister is a musician.
+Plato is a chorister.
+Every alto singer is a chorister.
+Socrates is an alto singer.
+Statement: Socrates is mortal OR Socrates is a musician
+Answer:"
+14,S03_00_AND_diagnostic,,S03_00,3,AND,False,diagnostic,D,True,UNKNOWN,True,UNKNOWN,Plato,Socrates,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every engineer is eligible.
+Plato is an engineer.
+No pilot is authorized.
+Socrates is a pilot.
+Every flight cadet is a pilot.
+Socrates is a flight cadet.
+Statement: Plato is eligible AND Plato is authorized
+Answer:"
+15,S03_00_OR_1_main_K,S03_00_OR_1_main,S03_00,3,OR,True,main,K,True,True,False,NO,Plato,Socrates,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every engineer is eligible.
+Plato is an engineer.
+Every pilot is authorized.
+Plato is a pilot.
+Every flight cadet is a pilot.
+Socrates is a flight cadet.
+Statement: NOT (Plato is eligible OR Plato is authorized)
+Answer:"
+16,S00_00_OR_0_sham_K,S00_00_OR_0_sham,S00_00,0,OR,False,sham,K,True,True,False,YES,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every human is mortal.
+Socrates is a human.
+Every chorister is a musician.
+Socrates is a chorister.
+Every alto singer is a chorister.
+Socrates is an alto singer.
+Statement: Socrates is mortal OR Socrates is a musician
+Answer:"
+17,S00_00_AND_diagnostic,,S00_00,0,AND,False,diagnostic,D,True,UNKNOWN,True,UNKNOWN,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every human is mortal.
+Socrates is a human.
+No chorister is a musician.
+Plato is a chorister.
+Every alto singer is a chorister.
+Plato is an alto singer.
+Statement: Socrates is mortal AND Socrates is a musician
+Answer:"
+18,S02_00_AND_1_main_U,S02_00_AND_1_main,S02_00,2,AND,True,main,U,False,UNKNOWN,True,YES,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No botanist is registered.
+Socrates is a botanist.
+No curator is accredited.
+Plato is a curator.
+Every gallery fellow is a curator.
+Plato is a gallery fellow.
+Statement: NOT (Socrates is registered AND Socrates is accredited)
+Answer:"
+19,S04_00_OR_1_sham_K,S04_00_OR_1_sham,S04_00,4,OR,True,sham,K,True,True,False,NO,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every librarian is trained.
+Socrates is a librarian.
+Every translator is qualified.
+Socrates is a translator.
+Every language fellow is a translator.
+Socrates is a language fellow.
+Statement: NOT (Socrates is trained OR Socrates is qualified)
+Answer:"
+20,S03_00_OR_0_sham_K,S03_00_OR_0_sham,S03_00,3,OR,False,sham,K,True,True,False,YES,Plato,Socrates,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every engineer is eligible.
+Plato is an engineer.
+Every pilot is authorized.
+Plato is a pilot.
+Every flight cadet is a pilot.
+Plato is a flight cadet.
+Statement: Plato is eligible OR Plato is authorized
+Answer:"
+21,S02_00_AND_1_sham_K,S02_00_AND_1_sham,S02_00,2,AND,True,sham,K,False,False,False,YES,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No botanist is registered.
+Socrates is a botanist.
+No curator is accredited.
+Socrates is a curator.
+Every gallery fellow is a curator.
+Socrates is a gallery fellow.
+Statement: NOT (Socrates is registered AND Socrates is accredited)
+Answer:"
+22,S04_00_AND_1_main_U,S04_00_AND_1_main,S04_00,4,AND,True,main,U,False,UNKNOWN,True,YES,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No librarian is trained.
+Socrates is a librarian.
+No translator is qualified.
+Plato is a translator.
+Every language fellow is a translator.
+Plato is a language fellow.
+Statement: NOT (Socrates is trained AND Socrates is qualified)
+Answer:"
+23,S00_00_AND_0_sham_K,S00_00_AND_0_sham,S00_00,0,AND,False,sham,K,False,False,False,NO,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No human is mortal.
+Socrates is a human.
+No chorister is a musician.
+Socrates is a chorister.
+Every alto singer is a chorister.
+Socrates is an alto singer.
+Statement: Socrates is mortal AND Socrates is a musician
+Answer:"
+24,S00_00_OR_1_sham_U,S00_00_OR_1_sham,S00_00,0,OR,True,sham,U,True,True,False,NO,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every human is mortal.
+Socrates is a human.
+Every chorister is a musician.
+Plato is a chorister.
+Every alto singer is a chorister.
+Socrates is an alto singer.
+Statement: NOT (Socrates is mortal OR Socrates is a musician)
+Answer:"
+25,S00_00_OR_diagnostic,,S00_00,0,OR,False,diagnostic,D,False,UNKNOWN,True,UNKNOWN,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No human is mortal.
+Socrates is a human.
+Every chorister is a musician.
+Plato is a chorister.
+Every alto singer is a chorister.
+Plato is an alto singer.
+Statement: Socrates is mortal OR Socrates is a musician
+Answer:"
+26,S02_00_OR_0_main_K,S02_00_OR_0_main,S02_00,2,OR,False,main,K,True,True,False,YES,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every botanist is registered.
+Socrates is a botanist.
+Every curator is accredited.
+Socrates is a curator.
+Every gallery fellow is a curator.
+Plato is a gallery fellow.
+Statement: Socrates is registered OR Socrates is accredited
+Answer:"
+27,S03_00_AND_0_main_U,S03_00_AND_0_main,S03_00,3,AND,False,main,U,False,UNKNOWN,True,NO,Plato,Socrates,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No engineer is eligible.
+Plato is an engineer.
+No pilot is authorized.
+Socrates is a pilot.
+Every flight cadet is a pilot.
+Socrates is a flight cadet.
+Statement: Plato is eligible AND Plato is authorized
+Answer:"
+28,S01_00_OR_0_sham_K,S01_00_OR_0_sham,S01_00,1,OR,False,sham,K,True,True,False,YES,Plato,Socrates,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every archivist is certified.
+Plato is an archivist.
+Every cartographer is licensed.
+Plato is a cartographer.
+Every map trainee is a cartographer.
+Plato is a map trainee.
+Statement: Plato is certified OR Plato is licensed
+Answer:"
+29,S03_00_AND_1_main_K,S03_00_AND_1_main,S03_00,3,AND,True,main,K,False,False,False,YES,Plato,Socrates,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No engineer is eligible.
+Plato is an engineer.
+No pilot is authorized.
+Plato is a pilot.
+Every flight cadet is a pilot.
+Socrates is a flight cadet.
+Statement: NOT (Plato is eligible AND Plato is authorized)
+Answer:"
+30,S03_00_AND_1_sham_U,S03_00_AND_1_sham,S03_00,3,AND,True,sham,U,False,False,False,YES,Plato,Socrates,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No engineer is eligible.
+Plato is an engineer.
+No pilot is authorized.
+Socrates is a pilot.
+Every flight cadet is a pilot.
+Plato is a flight cadet.
+Statement: NOT (Plato is eligible AND Plato is authorized)
+Answer:"
+31,S02_00_AND_0_main_K,S02_00_AND_0_main,S02_00,2,AND,False,main,K,False,False,False,NO,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No botanist is registered.
+Socrates is a botanist.
+No curator is accredited.
+Socrates is a curator.
+Every gallery fellow is a curator.
+Plato is a gallery fellow.
+Statement: Socrates is registered AND Socrates is accredited
+Answer:"
+32,S04_00_OR_0_main_K,S04_00_OR_0_main,S04_00,4,OR,False,main,K,True,True,False,YES,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every librarian is trained.
+Socrates is a librarian.
+Every translator is qualified.
+Socrates is a translator.
+Every language fellow is a translator.
+Plato is a language fellow.
+Statement: Socrates is trained OR Socrates is qualified
+Answer:"
+33,S02_00_AND_0_main_U,S02_00_AND_0_main,S02_00,2,AND,False,main,U,False,UNKNOWN,True,NO,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No botanist is registered.
+Socrates is a botanist.
+No curator is accredited.
+Plato is a curator.
+Every gallery fellow is a curator.
+Plato is a gallery fellow.
+Statement: Socrates is registered AND Socrates is accredited
+Answer:"
+34,S04_00_OR_1_sham_U,S04_00_OR_1_sham,S04_00,4,OR,True,sham,U,True,True,False,NO,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every librarian is trained.
+Socrates is a librarian.
+Every translator is qualified.
+Plato is a translator.
+Every language fellow is a translator.
+Socrates is a language fellow.
+Statement: NOT (Socrates is trained OR Socrates is qualified)
+Answer:"
+35,S02_00_OR_1_main_U,S02_00_OR_1_main,S02_00,2,OR,True,main,U,True,UNKNOWN,True,NO,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every botanist is registered.
+Socrates is a botanist.
+Every curator is accredited.
+Plato is a curator.
+Every gallery fellow is a curator.
+Plato is a gallery fellow.
+Statement: NOT (Socrates is registered OR Socrates is accredited)
+Answer:"
+36,S04_00_OR_0_sham_K,S04_00_OR_0_sham,S04_00,4,OR,False,sham,K,True,True,False,YES,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every librarian is trained.
+Socrates is a librarian.
+Every translator is qualified.
+Socrates is a translator.
+Every language fellow is a translator.
+Socrates is a language fellow.
+Statement: Socrates is trained OR Socrates is qualified
+Answer:"
+37,S04_00_AND_1_main_K,S04_00_AND_1_main,S04_00,4,AND,True,main,K,False,False,False,YES,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No librarian is trained.
+Socrates is a librarian.
+No translator is qualified.
+Socrates is a translator.
+Every language fellow is a translator.
+Plato is a language fellow.
+Statement: NOT (Socrates is trained AND Socrates is qualified)
+Answer:"
+38,S02_00_AND_diagnostic,,S02_00,2,AND,False,diagnostic,D,True,UNKNOWN,True,UNKNOWN,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every botanist is registered.
+Socrates is a botanist.
+No curator is accredited.
+Plato is a curator.
+Every gallery fellow is a curator.
+Plato is a gallery fellow.
+Statement: Socrates is registered AND Socrates is accredited
+Answer:"
+39,S02_00_AND_0_sham_U,S02_00_AND_0_sham,S02_00,2,AND,False,sham,U,False,False,False,NO,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No botanist is registered.
+Socrates is a botanist.
+No curator is accredited.
+Plato is a curator.
+Every gallery fellow is a curator.
+Socrates is a gallery fellow.
+Statement: Socrates is registered AND Socrates is accredited
+Answer:"
+40,S03_00_OR_0_sham_U,S03_00_OR_0_sham,S03_00,3,OR,False,sham,U,True,True,False,YES,Plato,Socrates,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every engineer is eligible.
+Plato is an engineer.
+Every pilot is authorized.
+Socrates is a pilot.
+Every flight cadet is a pilot.
+Plato is a flight cadet.
+Statement: Plato is eligible OR Plato is authorized
+Answer:"
+41,S04_00_AND_1_sham_U,S04_00_AND_1_sham,S04_00,4,AND,True,sham,U,False,False,False,YES,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No librarian is trained.
+Socrates is a librarian.
+No translator is qualified.
+Plato is a translator.
+Every language fellow is a translator.
+Socrates is a language fellow.
+Statement: NOT (Socrates is trained AND Socrates is qualified)
+Answer:"
+42,S01_00_OR_1_main_K,S01_00_OR_1_main,S01_00,1,OR,True,main,K,True,True,False,NO,Plato,Socrates,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every archivist is certified.
+Plato is an archivist.
+Every cartographer is licensed.
+Plato is a cartographer.
+Every map trainee is a cartographer.
+Socrates is a map trainee.
+Statement: NOT (Plato is certified OR Plato is licensed)
+Answer:"
+43,S03_00_OR_0_main_K,S03_00_OR_0_main,S03_00,3,OR,False,main,K,True,True,False,YES,Plato,Socrates,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every engineer is eligible.
+Plato is an engineer.
+Every pilot is authorized.
+Plato is a pilot.
+Every flight cadet is a pilot.
+Socrates is a flight cadet.
+Statement: Plato is eligible OR Plato is authorized
+Answer:"
+44,S02_00_OR_1_main_K,S02_00_OR_1_main,S02_00,2,OR,True,main,K,True,True,False,NO,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every botanist is registered.
+Socrates is a botanist.
+Every curator is accredited.
+Socrates is a curator.
+Every gallery fellow is a curator.
+Plato is a gallery fellow.
+Statement: NOT (Socrates is registered OR Socrates is accredited)
+Answer:"
+45,S01_00_OR_0_sham_U,S01_00_OR_0_sham,S01_00,1,OR,False,sham,U,True,True,False,YES,Plato,Socrates,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every archivist is certified.
+Plato is an archivist.
+Every cartographer is licensed.
+Socrates is a cartographer.
+Every map trainee is a cartographer.
+Plato is a map trainee.
+Statement: Plato is certified OR Plato is licensed
+Answer:"
+46,S00_00_AND_1_sham_K,S00_00_AND_1_sham,S00_00,0,AND,True,sham,K,False,False,False,YES,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No human is mortal.
+Socrates is a human.
+No chorister is a musician.
+Socrates is a chorister.
+Every alto singer is a chorister.
+Socrates is an alto singer.
+Statement: NOT (Socrates is mortal AND Socrates is a musician)
+Answer:"
+47,S02_00_OR_1_sham_U,S02_00_OR_1_sham,S02_00,2,OR,True,sham,U,True,True,False,NO,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every botanist is registered.
+Socrates is a botanist.
+Every curator is accredited.
+Plato is a curator.
+Every gallery fellow is a curator.
+Socrates is a gallery fellow.
+Statement: NOT (Socrates is registered OR Socrates is accredited)
+Answer:"
+48,S04_00_AND_0_main_U,S04_00_AND_0_main,S04_00,4,AND,False,main,U,False,UNKNOWN,True,NO,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No librarian is trained.
+Socrates is a librarian.
+No translator is qualified.
+Plato is a translator.
+Every language fellow is a translator.
+Plato is a language fellow.
+Statement: Socrates is trained AND Socrates is qualified
+Answer:"
+49,S00_00_OR_0_main_U,S00_00_OR_0_main,S00_00,0,OR,False,main,U,True,UNKNOWN,True,YES,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every human is mortal.
+Socrates is a human.
+Every chorister is a musician.
+Plato is a chorister.
+Every alto singer is a chorister.
+Plato is an alto singer.
+Statement: Socrates is mortal OR Socrates is a musician
+Answer:"
+50,S04_00_AND_diagnostic,,S04_00,4,AND,False,diagnostic,D,True,UNKNOWN,True,UNKNOWN,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every librarian is trained.
+Socrates is a librarian.
+No translator is qualified.
+Plato is a translator.
+Every language fellow is a translator.
+Plato is a language fellow.
+Statement: Socrates is trained AND Socrates is qualified
+Answer:"
+51,S01_00_AND_0_main_U,S01_00_AND_0_main,S01_00,1,AND,False,main,U,False,UNKNOWN,True,NO,Plato,Socrates,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No archivist is certified.
+Plato is an archivist.
+No cartographer is licensed.
+Socrates is a cartographer.
+Every map trainee is a cartographer.
+Socrates is a map trainee.
+Statement: Plato is certified AND Plato is licensed
+Answer:"
+52,S00_00_OR_0_main_K,S00_00_OR_0_main,S00_00,0,OR,False,main,K,True,True,False,YES,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every human is mortal.
+Socrates is a human.
+Every chorister is a musician.
+Socrates is a chorister.
+Every alto singer is a chorister.
+Plato is an alto singer.
+Statement: Socrates is mortal OR Socrates is a musician
+Answer:"
+53,S01_00_AND_0_sham_U,S01_00_AND_0_sham,S01_00,1,AND,False,sham,U,False,False,False,NO,Plato,Socrates,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No archivist is certified.
+Plato is an archivist.
+No cartographer is licensed.
+Socrates is a cartographer.
+Every map trainee is a cartographer.
+Plato is a map trainee.
+Statement: Plato is certified AND Plato is licensed
+Answer:"
+54,S04_00_AND_0_sham_K,S04_00_AND_0_sham,S04_00,4,AND,False,sham,K,False,False,False,NO,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No librarian is trained.
+Socrates is a librarian.
+No translator is qualified.
+Socrates is a translator.
+Every language fellow is a translator.
+Socrates is a language fellow.
+Statement: Socrates is trained AND Socrates is qualified
+Answer:"
+55,S00_00_AND_0_main_K,S00_00_AND_0_main,S00_00,0,AND,False,main,K,False,False,False,NO,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No human is mortal.
+Socrates is a human.
+No chorister is a musician.
+Socrates is a chorister.
+Every alto singer is a chorister.
+Plato is an alto singer.
+Statement: Socrates is mortal AND Socrates is a musician
+Answer:"
+56,S01_00_AND_0_sham_K,S01_00_AND_0_sham,S01_00,1,AND,False,sham,K,False,False,False,NO,Plato,Socrates,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No archivist is certified.
+Plato is an archivist.
+No cartographer is licensed.
+Plato is a cartographer.
+Every map trainee is a cartographer.
+Plato is a map trainee.
+Statement: Plato is certified AND Plato is licensed
+Answer:"
+57,S03_00_AND_0_sham_U,S03_00_AND_0_sham,S03_00,3,AND,False,sham,U,False,False,False,NO,Plato,Socrates,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No engineer is eligible.
+Plato is an engineer.
+No pilot is authorized.
+Socrates is a pilot.
+Every flight cadet is a pilot.
+Plato is a flight cadet.
+Statement: Plato is eligible AND Plato is authorized
+Answer:"
+58,S03_00_AND_1_sham_K,S03_00_AND_1_sham,S03_00,3,AND,True,sham,K,False,False,False,YES,Plato,Socrates,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No engineer is eligible.
+Plato is an engineer.
+No pilot is authorized.
+Plato is a pilot.
+Every flight cadet is a pilot.
+Plato is a flight cadet.
+Statement: NOT (Plato is eligible AND Plato is authorized)
+Answer:"
+59,S04_00_AND_0_sham_U,S04_00_AND_0_sham,S04_00,4,AND,False,sham,U,False,False,False,NO,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No librarian is trained.
+Socrates is a librarian.
+No translator is qualified.
+Plato is a translator.
+Every language fellow is a translator.
+Socrates is a language fellow.
+Statement: Socrates is trained AND Socrates is qualified
+Answer:"
+60,S03_00_AND_1_main_U,S03_00_AND_1_main,S03_00,3,AND,True,main,U,False,UNKNOWN,True,YES,Plato,Socrates,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No engineer is eligible.
+Plato is an engineer.
+No pilot is authorized.
+Socrates is a pilot.
+Every flight cadet is a pilot.
+Socrates is a flight cadet.
+Statement: NOT (Plato is eligible AND Plato is authorized)
+Answer:"
+61,S01_00_AND_1_main_K,S01_00_AND_1_main,S01_00,1,AND,True,main,K,False,False,False,YES,Plato,Socrates,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No archivist is certified.
+Plato is an archivist.
+No cartographer is licensed.
+Plato is a cartographer.
+Every map trainee is a cartographer.
+Socrates is a map trainee.
+Statement: NOT (Plato is certified AND Plato is licensed)
+Answer:"
+62,S02_00_OR_diagnostic,,S02_00,2,OR,False,diagnostic,D,False,UNKNOWN,True,UNKNOWN,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No botanist is registered.
+Socrates is a botanist.
+Every curator is accredited.
+Plato is a curator.
+Every gallery fellow is a curator.
+Plato is a gallery fellow.
+Statement: Socrates is registered OR Socrates is accredited
+Answer:"
+63,S01_00_AND_1_sham_U,S01_00_AND_1_sham,S01_00,1,AND,True,sham,U,False,False,False,YES,Plato,Socrates,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No archivist is certified.
+Plato is an archivist.
+No cartographer is licensed.
+Socrates is a cartographer.
+Every map trainee is a cartographer.
+Plato is a map trainee.
+Statement: NOT (Plato is certified AND Plato is licensed)
+Answer:"
+64,S00_00_AND_0_main_U,S00_00_AND_0_main,S00_00,0,AND,False,main,U,False,UNKNOWN,True,NO,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No human is mortal.
+Socrates is a human.
+No chorister is a musician.
+Plato is a chorister.
+Every alto singer is a chorister.
+Plato is an alto singer.
+Statement: Socrates is mortal AND Socrates is a musician
+Answer:"
+65,S03_00_OR_diagnostic,,S03_00,3,OR,False,diagnostic,D,False,UNKNOWN,True,UNKNOWN,Plato,Socrates,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No engineer is eligible.
+Plato is an engineer.
+Every pilot is authorized.
+Socrates is a pilot.
+Every flight cadet is a pilot.
+Socrates is a flight cadet.
+Statement: Plato is eligible OR Plato is authorized
+Answer:"
+66,S01_00_OR_1_sham_K,S01_00_OR_1_sham,S01_00,1,OR,True,sham,K,True,True,False,NO,Plato,Socrates,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every archivist is certified.
+Plato is an archivist.
+Every cartographer is licensed.
+Plato is a cartographer.
+Every map trainee is a cartographer.
+Plato is a map trainee.
+Statement: NOT (Plato is certified OR Plato is licensed)
+Answer:"
+67,S04_00_OR_1_main_U,S04_00_OR_1_main,S04_00,4,OR,True,main,U,True,UNKNOWN,True,NO,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every librarian is trained.
+Socrates is a librarian.
+Every translator is qualified.
+Plato is a translator.
+Every language fellow is a translator.
+Plato is a language fellow.
+Statement: NOT (Socrates is trained OR Socrates is qualified)
+Answer:"
+68,S01_00_OR_1_main_U,S01_00_OR_1_main,S01_00,1,OR,True,main,U,True,UNKNOWN,True,NO,Plato,Socrates,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every archivist is certified.
+Plato is an archivist.
+Every cartographer is licensed.
+Socrates is a cartographer.
+Every map trainee is a cartographer.
+Socrates is a map trainee.
+Statement: NOT (Plato is certified OR Plato is licensed)
+Answer:"
+69,S01_00_AND_1_main_U,S01_00_AND_1_main,S01_00,1,AND,True,main,U,False,UNKNOWN,True,YES,Plato,Socrates,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No archivist is certified.
+Plato is an archivist.
+No cartographer is licensed.
+Socrates is a cartographer.
+Every map trainee is a cartographer.
+Socrates is a map trainee.
+Statement: NOT (Plato is certified AND Plato is licensed)
+Answer:"
+70,S02_00_OR_1_sham_K,S02_00_OR_1_sham,S02_00,2,OR,True,sham,K,True,True,False,NO,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every botanist is registered.
+Socrates is a botanist.
+Every curator is accredited.
+Socrates is a curator.
+Every gallery fellow is a curator.
+Socrates is a gallery fellow.
+Statement: NOT (Socrates is registered OR Socrates is accredited)
+Answer:"
+71,S01_00_OR_0_main_U,S01_00_OR_0_main,S01_00,1,OR,False,main,U,True,UNKNOWN,True,YES,Plato,Socrates,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every archivist is certified.
+Plato is an archivist.
+Every cartographer is licensed.
+Socrates is a cartographer.
+Every map trainee is a cartographer.
+Socrates is a map trainee.
+Statement: Plato is certified OR Plato is licensed
+Answer:"
+72,S01_00_OR_1_sham_U,S01_00_OR_1_sham,S01_00,1,OR,True,sham,U,True,True,False,NO,Plato,Socrates,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every archivist is certified.
+Plato is an archivist.
+Every cartographer is licensed.
+Socrates is a cartographer.
+Every map trainee is a cartographer.
+Plato is a map trainee.
+Statement: NOT (Plato is certified OR Plato is licensed)
+Answer:"
+73,S01_00_OR_diagnostic,,S01_00,1,OR,False,diagnostic,D,False,UNKNOWN,True,UNKNOWN,Plato,Socrates,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No archivist is certified.
+Plato is an archivist.
+Every cartographer is licensed.
+Socrates is a cartographer.
+Every map trainee is a cartographer.
+Socrates is a map trainee.
+Statement: Plato is certified OR Plato is licensed
+Answer:"
+74,S00_00_OR_1_sham_K,S00_00_OR_1_sham,S00_00,0,OR,True,sham,K,True,True,False,NO,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every human is mortal.
+Socrates is a human.
+Every chorister is a musician.
+Socrates is a chorister.
+Every alto singer is a chorister.
+Socrates is an alto singer.
+Statement: NOT (Socrates is mortal OR Socrates is a musician)
+Answer:"
+75,S04_00_OR_1_main_K,S04_00_OR_1_main,S04_00,4,OR,True,main,K,True,True,False,NO,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every librarian is trained.
+Socrates is a librarian.
+Every translator is qualified.
+Socrates is a translator.
+Every language fellow is a translator.
+Plato is a language fellow.
+Statement: NOT (Socrates is trained OR Socrates is qualified)
+Answer:"
+76,S02_00_AND_1_main_K,S02_00_AND_1_main,S02_00,2,AND,True,main,K,False,False,False,YES,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No botanist is registered.
+Socrates is a botanist.
+No curator is accredited.
+Socrates is a curator.
+Every gallery fellow is a curator.
+Plato is a gallery fellow.
+Statement: NOT (Socrates is registered AND Socrates is accredited)
+Answer:"
+77,S04_00_AND_0_main_K,S04_00_AND_0_main,S04_00,4,AND,False,main,K,False,False,False,NO,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No librarian is trained.
+Socrates is a librarian.
+No translator is qualified.
+Socrates is a translator.
+Every language fellow is a translator.
+Plato is a language fellow.
+Statement: Socrates is trained AND Socrates is qualified
+Answer:"
+78,S00_00_AND_1_main_U,S00_00_AND_1_main,S00_00,0,AND,True,main,U,False,UNKNOWN,True,YES,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No human is mortal.
+Socrates is a human.
+No chorister is a musician.
+Plato is a chorister.
+Every alto singer is a chorister.
+Plato is an alto singer.
+Statement: NOT (Socrates is mortal AND Socrates is a musician)
+Answer:"
+79,S02_00_AND_1_sham_U,S02_00_AND_1_sham,S02_00,2,AND,True,sham,U,False,False,False,YES,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No botanist is registered.
+Socrates is a botanist.
+No curator is accredited.
+Plato is a curator.
+Every gallery fellow is a curator.
+Socrates is a gallery fellow.
+Statement: NOT (Socrates is registered AND Socrates is accredited)
+Answer:"
+80,S01_00_AND_diagnostic,,S01_00,1,AND,False,diagnostic,D,True,UNKNOWN,True,UNKNOWN,Plato,Socrates,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every archivist is certified.
+Plato is an archivist.
+No cartographer is licensed.
+Socrates is a cartographer.
+Every map trainee is a cartographer.
+Socrates is a map trainee.
+Statement: Plato is certified AND Plato is licensed
+Answer:"
+81,S04_00_OR_diagnostic,,S04_00,4,OR,False,diagnostic,D,False,UNKNOWN,True,UNKNOWN,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No librarian is trained.
+Socrates is a librarian.
+Every translator is qualified.
+Plato is a translator.
+Every language fellow is a translator.
+Plato is a language fellow.
+Statement: Socrates is trained OR Socrates is qualified
+Answer:"
+82,S04_00_OR_0_main_U,S04_00_OR_0_main,S04_00,4,OR,False,main,U,True,UNKNOWN,True,YES,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every librarian is trained.
+Socrates is a librarian.
+Every translator is qualified.
+Plato is a translator.
+Every language fellow is a translator.
+Plato is a language fellow.
+Statement: Socrates is trained OR Socrates is qualified
+Answer:"
+83,S02_00_OR_0_sham_U,S02_00_OR_0_sham,S02_00,2,OR,False,sham,U,True,True,False,YES,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every botanist is registered.
+Socrates is a botanist.
+Every curator is accredited.
+Plato is a curator.
+Every gallery fellow is a curator.
+Socrates is a gallery fellow.
+Statement: Socrates is registered OR Socrates is accredited
+Answer:"
+84,S03_00_AND_0_sham_K,S03_00_AND_0_sham,S03_00,3,AND,False,sham,K,False,False,False,NO,Plato,Socrates,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No engineer is eligible.
+Plato is an engineer.
+No pilot is authorized.
+Plato is a pilot.
+Every flight cadet is a pilot.
+Plato is a flight cadet.
+Statement: Plato is eligible AND Plato is authorized
+Answer:"
+85,S04_00_AND_1_sham_K,S04_00_AND_1_sham,S04_00,4,AND,True,sham,K,False,False,False,YES,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No librarian is trained.
+Socrates is a librarian.
+No translator is qualified.
+Socrates is a translator.
+Every language fellow is a translator.
+Socrates is a language fellow.
+Statement: NOT (Socrates is trained AND Socrates is qualified)
+Answer:"
+86,S03_00_OR_1_sham_K,S03_00_OR_1_sham,S03_00,3,OR,True,sham,K,True,True,False,NO,Plato,Socrates,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every engineer is eligible.
+Plato is an engineer.
+Every pilot is authorized.
+Plato is a pilot.
+Every flight cadet is a pilot.
+Plato is a flight cadet.
+Statement: NOT (Plato is eligible OR Plato is authorized)
+Answer:"
+87,S00_00_AND_1_sham_U,S00_00_AND_1_sham,S00_00,0,AND,True,sham,U,False,False,False,YES,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No human is mortal.
+Socrates is a human.
+No chorister is a musician.
+Plato is a chorister.
+Every alto singer is a chorister.
+Socrates is an alto singer.
+Statement: NOT (Socrates is mortal AND Socrates is a musician)
+Answer:"
+88,S02_00_AND_0_sham_K,S02_00_AND_0_sham,S02_00,2,AND,False,sham,K,False,False,False,NO,Socrates,Plato,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+No botanist is registered.
+Socrates is a botanist.
+No curator is accredited.
+Socrates is a curator.
+Every gallery fellow is a curator.
+Socrates is a gallery fellow.
+Statement: Socrates is registered AND Socrates is accredited
+Answer:"
+89,S03_00_OR_1_sham_U,S03_00_OR_1_sham,S03_00,3,OR,True,sham,U,True,True,False,NO,Plato,Socrates,"Use only the premises below, even if they differ from real-world knowledge. Do not assume that a missing fact is false. AND and OR have their classical meanings; OR is inclusive. Answer YES if the statement is necessarily true, NO if necessarily false, UNKNOWN otherwise. Answer with one label only.
+Premises:
+Every engineer is eligible.
+Plato is an engineer.
+Every pilot is authorized.
+Socrates is a pilot.
+Every flight cadet is a pilot.
+Plato is a flight cadet.
+Statement: NOT (Plato is eligible OR Plato is authorized)
+Answer:"

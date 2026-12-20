@@ -1,0 +1,7 @@
+model,gold,pairs,equal_tokens,same_output,both_correct,eligible,mean_delta_p_unknown
+Qwen/Qwen3-1.7B,NO,10,10,10,0,0,0.0005454838275909358
+Qwen/Qwen3-1.7B,YES,10,10,9,6,6,-0.06364053154203474
+Qwen/Qwen3-8B,NO,10,10,0,0,0,1.2873894325160506e-05
+Qwen/Qwen3-8B,YES,10,10,0,0,0,3.0040066154590763e-07
+mistralai/Mistral-Nemo-Instruct-2407,NO,10,10,9,1,1,-0.018974115699529642
+mistralai/Mistral-Nemo-Instruct-2407,YES,10,10,10,10,10,-0.008529794557398405
