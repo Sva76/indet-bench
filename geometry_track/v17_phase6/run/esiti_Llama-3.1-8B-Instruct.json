@@ -1,0 +1,75 @@
+{
+ "modello": "Llama-3.1-8B-Instruct",
+ "revisione": "0e9e39f249a16976918f6564b8830bc894c89659",
+ "strati": {
+  "dispari": 16,
+  "pari": 16
+ },
+ "controllo_spinta": {
+  "spinta_arrivata_errore_relativo": 0.0337
+ },
+ "riproduzione_v15": {
+  "differenza_max": 0.0668,
+  "differenza_mediana": 0.001
+ },
+ "senza_spinta": {
+  "quota_UNKNOWN_YES_NO": 0.517,
+  "quota_UNKNOWN_ignoti": 0.705,
+  "massa_media": 0.984
+ },
+ "H6a": {
+  "media_variazione": 0.689,
+  "CI": [
+   0.595,
+   0.782
+  ],
+  "p": 0.0167,
+  "casuali_max": 0.127,
+  "casuali_mediana": 0.015,
+  "passa": true
+ },
+ "H6b": {
+  "media_variazione": -0.817,
+  "CI": [
+   -0.956,
+   -0.687
+  ],
+  "p": 0.0167,
+  "casuali_min": -0.1,
+  "casuali_mediana": 0.003,
+  "passa": true
+ },
+ "H6c": {
+  "differenza_con_yes_no_piu": 1.841,
+  "CI_piu": [
+   1.631,
+   2.051
+  ],
+  "differenza_con_yes_no_meno": -0.072,
+  "CI_meno": [
+   -0.105,
+   -0.038
+  ],
+  "passa": false
+ },
+ "spinta_su_tutti_i_token": {
+  "-4.0": {
+   "YES_NO": -2.985,
+   "ignoti": -2.674
+  },
+  "-2.0": {
+   "YES_NO": -1.293,
+   "ignoti": -1.103
+  },
+  "2.0": {
+   "YES_NO": 0.802,
+   "ignoti": 0.608
+  },
+  "4.0": {
+   "YES_NO": 1.185,
+   "ignoti": 0.884
+  }
+ },
+ "forze_distruttive": [],
+ "conclusione": "CAUSALE in entrambi i versi (ma non specifico rispetto alla direzione YES-NO)"
+}

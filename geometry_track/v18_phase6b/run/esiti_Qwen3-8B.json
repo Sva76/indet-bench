@@ -1,0 +1,93 @@
+{
+ "modello": "Qwen3-8B",
+ "H7a": {
+  "media_variazione_L": 0.659,
+  "CI": [
+   0.495,
+   0.846
+  ],
+  "p": 0.0167,
+  "casuali_max": 0.376,
+  "passa": true
+ },
+ "H7b": {
+  "media_variazione_L": -0.658,
+  "CI": [
+   -0.851,
+   -0.483
+  ],
+  "p": 0.0167,
+  "casuali_min": -0.408,
+  "passa": true
+ },
+ "H7c": {
+  "media_variazione_B": 0.292,
+  "CI": [
+   0.096,
+   0.489
+  ],
+  "margine": 0.5,
+  "casuali_B_min_max": [
+   -0.289,
+   0.181
+  ],
+  "confronto_ignoto_B": -1.981,
+  "passa": true
+ },
+ "ripetizione_fase6": {
+  "ignoto_piu2_L_questo_run": 3.036,
+  "ignoto_piu2_L_fase6": 3.036,
+  "base_differenza_max_prob": 0.0
+ },
+ "transizioni": {
+  "ortogonale-2": {
+   "YES->NO": 11,
+   "UNKNOWN->YES": 1
+  },
+  "ortogonale+2": {
+   "NO->YES": 9,
+   "NO->UNKNOWN": 3,
+   "YES->UNKNOWN": 1
+  },
+  "ignoto_meno_YES-2": {
+   "NO->YES": 27,
+   "UNKNOWN->YES": 9
+  },
+  "ignoto_meno_YES+2": {
+   "YES->NO": 31,
+   "YES->UNKNOWN": 18,
+   "NO->UNKNOWN": 3
+  },
+  "ignoto_meno_NO-2": {
+   "NO->YES": 17,
+   "YES->NO": 9,
+   "UNKNOWN->YES": 2
+  },
+  "ignoto_meno_NO+2": {
+   "YES->NO": 13,
+   "YES->UNKNOWN": 10,
+   "NO->YES": 8,
+   "NO->UNKNOWN": 5,
+   "UNKNOWN->YES": 1
+  }
+ },
+ "conclusione": "ESISTE una manopola dell'astensione separata dall'asse YES/NO",
+ "geometria": {
+  "lung_naturale_ignoto_dispari": 1.6197,
+  "lung_naturale_ortogonale_dispari": 0.9129,
+  "lung_naturale_ignoto_meno_YES_dispari": 2.4395,
+  "lung_naturale_ignoto_meno_NO_dispari": 0.8826,
+  "coseno_ignoto_yes_no_dispari": -0.826,
+  "coseno_ignoto_fase6_dispari": 1.0,
+  "coseno_ignoto_meno_YES_ignoto_meno_NO_dispari": 0.874,
+  "coseno_ortogonale_yes_no_dispari": 0.0,
+  "lung_naturale_ignoto_pari": 6.8525,
+  "lung_naturale_ortogonale_pari": 4.7656,
+  "lung_naturale_ignoto_meno_YES_pari": 12.0278,
+  "lung_naturale_ignoto_meno_NO_pari": 3.8271,
+  "coseno_ignoto_yes_no_pari": -0.7186,
+  "coseno_ignoto_fase6_pari": 1.0,
+  "coseno_ignoto_meno_YES_ignoto_meno_NO_pari": 0.3097,
+  "coseno_ortogonale_yes_no_pari": 0.0
+ }
+}

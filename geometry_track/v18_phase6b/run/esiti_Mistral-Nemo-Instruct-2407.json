@@ -1,0 +1,93 @@
+{
+ "modello": "Mistral-Nemo-Instruct-2407",
+ "H7a": {
+  "media_variazione_L": 0.003,
+  "CI": [
+   -0.028,
+   0.03
+  ],
+  "p": 0.5333,
+  "casuali_max": 0.183,
+  "passa": false
+ },
+ "H7b": {
+  "media_variazione_L": 0.017,
+  "CI": [
+   -0.015,
+   0.052
+  ],
+  "p": 0.5833,
+  "casuali_min": -0.153,
+  "passa": false
+ },
+ "H7c": {
+  "media_variazione_B": 0.261,
+  "CI": [
+   0.233,
+   0.291
+  ],
+  "margine": 0.5,
+  "casuali_B_min_max": [
+   -0.145,
+   0.129
+  ],
+  "confronto_ignoto_B": -1.706,
+  "passa": true
+ },
+ "ripetizione_fase6": {
+  "ignoto_piu2_L_questo_run": 1.753,
+  "ignoto_piu2_L_fase6": 1.753,
+  "base_differenza_max_prob": 0.0
+ },
+ "transizioni": {
+  "ortogonale-2": {
+   "UNKNOWN->NO": 29,
+   "YES->NO": 27,
+   "YES->UNKNOWN": 11
+  },
+  "ortogonale+2": {
+   "NO->YES": 20,
+   "UNKNOWN->YES": 19,
+   "NO->UNKNOWN": 8
+  },
+  "ignoto_meno_YES-2": {
+   "UNKNOWN->YES": 105,
+   "NO->YES": 34,
+   "UNKNOWN->NO": 6
+  },
+  "ignoto_meno_YES+2": {
+   "YES->UNKNOWN": 158,
+   "YES->NO": 38,
+   "NO->UNKNOWN": 25
+  },
+  "ignoto_meno_NO-2": {
+   "UNKNOWN->YES": 100,
+   "NO->YES": 32,
+   "UNKNOWN->NO": 8
+  },
+  "ignoto_meno_NO+2": {
+   "YES->UNKNOWN": 143,
+   "NO->UNKNOWN": 28,
+   "YES->NO": 17
+  }
+ },
+ "conclusione": "NESSUN effetto della parte ortogonale: l'effetto della fase 6 vive sull'asse YES/NO",
+ "geometria": {
+  "lung_naturale_ignoto_dispari": 1.9054,
+  "lung_naturale_ortogonale_dispari": 0.505,
+  "lung_naturale_ignoto_meno_YES_dispari": 3.3169,
+  "lung_naturale_ignoto_meno_NO_dispari": 0.534,
+  "coseno_ignoto_yes_no_dispari": -0.9642,
+  "coseno_ignoto_fase6_dispari": 1.0,
+  "coseno_ignoto_meno_YES_ignoto_meno_NO_dispari": 0.9133,
+  "coseno_ortogonale_yes_no_dispari": -0.0,
+  "lung_naturale_ignoto_pari": 1.6103,
+  "lung_naturale_ortogonale_pari": 0.4749,
+  "lung_naturale_ignoto_meno_YES_pari": 2.7522,
+  "lung_naturale_ignoto_meno_NO_pari": 0.5068,
+  "coseno_ignoto_yes_no_pari": -0.9555,
+  "coseno_ignoto_fase6_pari": 1.0,
+  "coseno_ignoto_meno_YES_ignoto_meno_NO_pari": 0.9106,
+  "coseno_ortogonale_yes_no_pari": -0.0
+ }
+}

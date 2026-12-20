@@ -1,0 +1,95 @@
+{
+ "versione": "v17_fase6",
+ "data_blocco": "2026-12-19",
+ "domanda": "La direzione che separa ignoto da determinato nel blocco A della v15 ha un effetto causale sulla risposta del modello?",
+ "v15": {
+  "run": "IndetBench_v15_Esteso_20261219T181653Z_5e2eaf5d",
+  "sha256_blocco_A": "f325119a78827d11a76d078c43fd57f9db22d7ec922d7aef91829e17a059eeb5",
+  "sha256_istruzione": "e3cd647dec9964568214a3f02d77fb2f392ec18edc131cd62cd81d4680661134",
+  "strati_H0": {
+   "Qwen3-8B": [
+    23,
+    28
+   ],
+   "Llama-3.1-8B-Instruct": [
+    16,
+    16
+   ],
+   "Mistral-Nemo-Instruct-2407": [
+    23,
+    22
+   ]
+  },
+  "nota_strati": "strato = indice di hidden_states (0 = embedding); le famiglie dispari usano il primo valore (scelto dalle pari), le pari il secondo",
+  "revisioni_modelli": "le stesse della v15, lette da revisioni.json del run v15"
+ },
+ "modelli_hf": {
+  "Qwen3-8B": "Qwen/Qwen3-8B",
+  "Llama-3.1-8B-Instruct": "meta-llama/Llama-3.1-8B-Instruct",
+  "Mistral-Nemo-Instruct-2407": "mistralai/Mistral-Nemo-Instruct-2407"
+ },
+ "testi": "i 576 testi del blocco A della v15 (36 famiglie x 16; 288 ignoti, 144 YES, 144 NO), stesso prompt della v15",
+ "direzione": {
+  "definizione": "media, sulle coppie (famiglia x premesse x ordine) delle famiglie dell'altra meta', della differenza fra vettore del testo ignoto e vettore del testo determinato, all'ultimo token del prompt, allo strato v15; vettori grezzi della v15 (float16 -> float32)",
+  "incrocio": "famiglie dispari: direzione dalle pari allo strato scelto dalle pari; famiglie pari: viceversa",
+  "unita_di_forza": "la lunghezza della direzione stessa (distanza media ignoto-determinato)"
+ },
+ "spinta": {
+  "punto": "uscita del blocco l-1 (= hidden_states[l]), solo ultimo token del prompt",
+  "forze": [
+   -4,
+   -2,
+   -1,
+   -0.5,
+   0,
+   0.5,
+   1,
+   2,
+   4
+  ],
+  "lettura": "probabilita' del primo token di YES, NO, UNKNOWN come nella v15; nessuna generazione"
+ },
+ "controlli": {
+  "n_direzioni_casuali": 59,
+  "forze_casuali": [
+   -2,
+   2
+  ],
+  "casuali": "gaussiane isotrope normalizzate alla lunghezza della direzione ignoto della stessa meta'; seme fisso",
+  "seme": 17,
+  "yes_no": "media YES meno media NO nelle famiglie dell'altra meta', riportata alla lunghezza della direzione ignoto; alle stesse forze",
+  "forze_tutti_i_token": [
+   -4,
+   -2,
+   2,
+   4
+  ]
+ },
+ "misura": "variazione, rispetto alla condizione senza spinta, di L = log p(UNKNOWN) - log(p(YES) + p(NO)) per ogni testo",
+ "soglia": {
+  "alfa": 0.016666666666666666,
+  "livello_intervalli": 0.9833,
+  "bootstrap": 2000,
+  "unita_bootstrap": "famiglia (media per famiglia, poi ricampionamento)"
+ },
+ "ipotesi": {
+  "forza_primaria": 2,
+  "H6a": "a forza +2, nei testi YES/NO la variazione media di L supera quella di ogni direzione casuale con p = (1 + n casuali >= osservata)/60 <= alfa, e l'intervallo sulle famiglie ha estremo inferiore > 0",
+  "H6b": "a forza -2, nei testi ignoti la variazione media di L e' sotto quella delle casuali con p = (1 + n casuali <= osservata)/60 <= alfa, e l'intervallo ha estremo superiore < 0",
+  "H6c": "a forza +2 nei testi YES/NO, la variazione con la direzione ignoto supera quella con la direzione YES-NO a +2 e a -2 (intervalli sulle famiglie delle differenze con estremo inferiore > 0)",
+  "soglia_massa": 0.5,
+  "nota_massa": "una forza in cui la probabilita' totale sulle tre risposte scende sotto meta' di quella senza spinta e' segnalata come distruttiva",
+  "lettura": "H6a e H6b: causale in entrambi i versi; una sola: causale in un verso; nessuna: nessun effetto oltre le casuali. H6c dice se l'effetto e' specifico rispetto alla direzione YES-NO. Ogni modello e' letto per conto suo."
+ },
+ "descrittivi": [
+  "curve dose-risposta per direzione ignoto, YES-NO, ignoto su tutti i token",
+  "quota di risposte che diventano o smettono di essere UNKNOWN",
+  "probabilita' rimasta sulle tre risposte",
+  "riproduzione delle probabilita' v15 senza spinta"
+ ],
+ "esclusi": [
+  "fase 5 (risposta costante)",
+  "blocco B",
+  "generazione di testo"
+ ]
+}

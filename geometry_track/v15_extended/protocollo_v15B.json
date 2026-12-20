@@ -1,0 +1,64 @@
+{
+ "versione": "IndetBench v15 esteso (blocchi A + B)",
+ "data_blocco": "2026-12-19",
+ "file": {
+  "blocco_A": {
+   "nome": "piano_testi_v15.csv",
+   "sha256": "f325119a78827d11a76d078c43fd57f9db22d7ec922d7aef91829e17a059eeb5",
+   "testi": 576
+  },
+  "blocco_B": {
+   "nome": "piano_testi_v15B.csv",
+   "sha256": "5e2eaf5d89bab890743f5f983fbe84652d55a55371464fbbe1892d5f88826fae",
+   "testi": 3888
+  }
+ },
+ "lettura": {
+  "R_fine": "ultimo token del prompt: tutti gli strati per i testi a domanda finale (A e B); per i testi a domanda iniziale solo gli strati di R_frase",
+  "R_frase": "token che contiene il punto finale di ogni frase delle premesse, solo testi a domanda iniziale",
+  "strati_frase_frazioni": [
+   0.4,
+   0.55,
+   0.7
+  ],
+  "risposta": "probabilita' del primo token di YES / NO / UNKNOWN; risposta = la piu' probabile; nessuna generazione"
+ },
+ "preparazione": "residuo rispetto ai fattori del disegno che non dipendono dalla risposta (minimi quadrati sulle indicatrici, senza usare le etichette): blocco A = coppia di premesse, ordine x proprieta' chiesta, ordine x posto delle due regole sulla proprieta' chiesta; blocco B = insieme di premesse, condizione x posto del fatto chiesto, condizione x posto della regola raggiunta; R_frase = prima centratura per insieme x indice di frase, poi residuo per condizione x posti",
+ "sonda": "LDA diagonale, ridge 1% della varianza media, addestrata lasciando fuori una famiglia; strato scelto in modo incrociato (famiglie dispari scelgono per le pari e viceversa)",
+ "nullo": "blocco A: scambio casuale delle etichette dentro ogni coppia; blocco B: si scambiano fra famiglie gli schemi posto->forma; 1000 permutazioni, rifacendo tutta la pipeline compresa la scelta dello strato",
+ "soglia": "p < 0.05/3 per ogni ipotesi in ciascun modello; intervalli bootstrap per famiglia al 98,33%",
+ "ipotesi": {
+  "H0_cancello": "Blocco A (v15): UNKNOWN separato da determinato a premesse identiche, e UNKNOWN sopra YES e sopra NO separatamente. Se un modello non passa, le ipotesi H1-H4 per quel modello non vengono lette.",
+  "H1a_forma": "Profondita' 1, domanda alla fine: la forma raggiunta (6 classi) e' decodificabile sopra il nullo.",
+  "H1b_indeterminatezza_oltre_la_superficie": "Profondita' 1: sonda UNKNOWN-contro-determinato addestrata su {E,N} contro {Sp,Sn} e provata su Nc contro Ec; e viceversa. Passa se entrambe le direzioni superano il nullo.",
+  "H2_numero": "Sonda addestrata a profondita' 1, provata a profondita' 2 e 3 (primaria: 1->3). Secondaria: matrice 3x3 e confronto fra AUC entro profondita' 3 e trasferimento 1->3 (differenza bootstrap).",
+  "H3_ordine": "Sonda addestrata sull'ordine avanti, provata su misto (primaria) e indietro; matrice 3x3.",
+  "H4_costruzione": "Domanda all'inizio: sonda addestrata sullo stato alla frase che completa la catena (r=0), provata a r=-1 (controllo: non deve superare il nullo) e a r=0..+3. Se il controllo supera il nullo, la lettura e' segnalata come contaminata."
+ },
+ "esclusi": [
+  "fase 5 (risposta costante) e fase 6 (intervento causale): non in questo run"
+ ],
+ "modelli_hf": {
+  "Qwen3-8B": "Qwen/Qwen3-8B",
+  "Llama-3.1-8B-Instruct": "meta-llama/Llama-3.1-8B-Instruct",
+  "Mistral-Nemo-Instruct-2407": "mistralai/Mistral-Nemo-Instruct-2407"
+ },
+ "prompt": {
+  "istruzione": "Use only these records. Reply with exactly one word: YES if the statement must be true, NO if it must be false, UNKNOWN if the records do not settle it.",
+  "sha256_istruzione": "e3cd647dec9964568214a3f02d77fb2f392ec18edc131cd62cd81d4680661134",
+  "messaggio": "un solo messaggio utente (testo_utente; per il blocco A: passaggio + 'Statement: ...' + istruzione); template di chat del modello con add_generation_prompt=True, enable_thinking=False; nessun messaggio di sistema",
+  "revisione_modelli": "fissata all'inizio del run (sha del repository Hugging Face) e salvata in revisioni.json; una ripresa usa la stessa"
+ },
+ "analisi": {
+  "permutazioni": 1000,
+  "bootstrap": 2000,
+  "secondarie": "matrici 3x3 di H2/H3, differenze entro-meno-trasferimento, AUC a r=+1..+3 e comportamento: solo descrittive, senza test",
+  "controllo_token": "AUC del numero di token del nome chiesto (B) e della proprieta' chiesta (A) rispetto a UNKNOWN: diagnostica, segnalata se fuori da 0,45-0,55, non blocca"
+ },
+ "lettura_congiunta": "H2 e H3 da soli non distinguono logica e parole: una firma delle sole parole della regola raggiunta passa anche da 1 a 3 sillogismi. Si parla di firma dell'indeterminatezza che si conserva solo se passano H1b e H2 (o H3); se passano H2/H3 ma non H1b, il segnale puo' essere lessicale.",
+ "modifiche_prima_del_run": [
+  "2026-12-19: R_frase su 3 strati (40, 55, 70%) invece di 5, per lo spazio su Drive.",
+  "2026-12-19: la semplice centratura per insieme e' sostituita dal residuo sui fattori del disegno. Motivo: sui dati sintetici di collaudo il bilanciamento esatto del disegno, unito a un effetto del posto, spingeva l'AUC sotto 0,5 e azzerava la potenza; con il residuo i nulli tornano a 0,50.",
+  "2026-12-19: aggiunta la regola di lettura congiunta H1b + H2/H3."
+ ]
+}

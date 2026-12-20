@@ -1,0 +1,8 @@
+{
+ "modello": "Qwen3-8B",
+ "AUC_token_proprieta_chiesta_A": 0.5,
+ "AUC_token_nome_chiesto_B": 0.58,
+ "attenzione": [
+  "AUC_token_nome_chiesto_B"
+ ]
+}

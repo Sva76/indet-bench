@@ -1,0 +1,46 @@
+{
+ "testi": 576,
+ "famiglie": 36,
+ "verificatore_mondi_ok": 576,
+ "verificatore_avanti_ok": 576,
+ "stesse_parole_fra_premesse": "72/72",
+ "P_Q_stessa_lunghezza": true,
+ "indizio_v11_valori": {
+  "1": 576
+ },
+ "scorciatoia_v14_AUC": 0.5,
+ "UNKNOWN_per_insieme_di_premesse": {
+  "1": 288
+ },
+ "UNKNOWN_per_domanda": {
+  "P": 0.5,
+  "Q": 0.5
+ },
+ "polarita_fra_UNKNOWN": {
+  "Every": 144,
+  "No": 144
+ },
+ "AUC_univariate": {
+  "pos_every": 0.5,
+  "pos_no": 0.5,
+  "dist_link_regola": 0.5,
+  "prop_citata_per_prima": 0.5,
+  "lung_domanda": 0.5,
+  "pos_fatto_T": 0.5,
+  "pos_link_T": 0.5,
+  "O2": 0.5,
+  "pos_regola_raggiunta": 0.5,
+  "rango_regola_raggiunta": 0.5,
+  "polarita_No": 0.5,
+  "lunghezza_gruppo_raggiunto": 0.5,
+  "lunghezza_parola_raggiunta": 0.5,
+  "lunghezza_proprieta_chiesta": 0.5
+ },
+ "logistica_tutte": 0.5,
+ "logistica_parole_e_bigrammi": 0.5,
+ "foresta_solo_domanda": 0.5,
+ "foresta_solo_percorso": 0.5,
+ "foresta_percorso_e_lunghezza_chiesta": 0.5,
+ "foresta_percorso_e_posizioni_regole_chieste": 0.985,
+ "computazione_minima_accuratezza": 1.0
+}

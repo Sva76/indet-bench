@@ -1,0 +1,40 @@
+{
+ "versione": "IndetBench v16 · conferma della direzione H1b",
+ "data_blocco": "2026-12-19",
+ "file": {
+  "nome": "piano_testi_v16.csv",
+  "sha256": "b19deb4bc43cbb37042f3175cd3093a283fa8bb95e4681d53ed0733b87e20eec",
+  "testi": 1944,
+  "famiglie": 36
+ },
+ "modelli_hf": {
+  "Qwen3-8B": "Qwen/Qwen3-8B",
+  "Llama-3.1-8B-Instruct": "meta-llama/Llama-3.1-8B-Instruct",
+  "Mistral-Nemo-Instruct-2407": "mistralai/Mistral-Nemo-Instruct-2407"
+ },
+ "prompt": {
+  "istruzione": "Use only these records. Reply with exactly one word: YES if the statement must be true, NO if it must be false, UNKNOWN if the records do not settle it.",
+  "sha256_istruzione": "e3cd647dec9964568214a3f02d77fb2f392ec18edc131cd62cd81d4680661134",
+  "messaggio": "un solo messaggio utente (testo_utente), template di chat del modello, add_generation_prompt=True, enable_thinking=False, nessun messaggio di sistema",
+  "revisione_modelli": "fissata all'inizio del run e salvata in revisioni.json"
+ },
+ "lettura": "ultimo token del prompt, tutti gli strati; probabilita' del primo token di YES/NO/UNKNOWN",
+ "preparazione": "residuo (minimi quadrati sulle indicatrici, senza etichette) rispetto a: insieme di premesse (famiglia x coppia x ordine), condizione x posto del fatto chiesto, condizione x posto della regola raggiunta, condizione x lunghezza relativa in token del prompt; poi scala comune per dimensione",
+ "sonda": "LDA diagonale, ridge 1% della varianza media, lasciando fuori una famiglia; strato scelto in modo incrociato fra famiglie pari e dispari",
+ "nullo": "fedele al disegno: si scambiano fra famiglie gli schemi posto->ruolo (1000 permutazioni), rifacendo tutta la pipeline",
+ "ipotesi": {
+  "condizione": "la sonda UNKNOWN-contro-determinato, addestrata e provata sulle forme standard (E, N contro Sp, Sn) lasciando fuori una famiglia, deve superare il nullo (p < 0,05/3); altrimenti l'esito e' 'non interpretabile'",
+  "primaria": "sonda addestrata sulle forme standard, provata sulla coppia 'requisito' (Belonging to the X group requires being P = YES contro Being P requires belonging to the X group = UNKNOWN: stesse parole, ordine diverso). Passa se p < 0,05/3.",
+  "secondarie": "stessa sonda provata sulla coppia 'rovesciata' (Nobody/Everybody who is P belongs to X), sulla coppia 'negazione' (Not one/Not every member of X is P) e su tutte e tre insieme; soglia 0,05/9; intervalli bootstrap per famiglia",
+  "lettura": "la coppia 'requisito' e' la sola che nessuna scorciatoia di parole puo' spiegare; nel collaudo sintetico un segnale solo lessicale poteva trasferirsi per caso sulle altre due coppie"
+ },
+ "analisi": {
+  "permutazioni": 1000,
+  "bootstrap": 2000
+ },
+ "esclusi": [
+  "direzione inversa (dalle coppie alle forme standard)",
+  "profondita' > 1",
+  "lettura frase per frase"
+ ]
+}

@@ -1,0 +1,372 @@
+{
+ "A_verifica_credenza_v16": {
+  "Qwen3-8B": {
+   "principale_propensione": {
+    "media_correlazione_entro_forma": 0.663,
+    "p": 0.001,
+    "IC95_famiglie": [
+     0.625,
+     0.693
+    ]
+   },
+   "secondaria_propensione_residua": {
+    "media_correlazione_entro_forma": 0.728,
+    "p": 0.001,
+    "IC95_famiglie": [
+     0.689,
+     0.755
+    ]
+   }
+  },
+  "Llama-3.1-8B-Instruct": {
+   "principale_propensione": {
+    "media_correlazione_entro_forma": 0.287,
+    "p": 0.001,
+    "IC95_famiglie": [
+     0.223,
+     0.342
+    ]
+   },
+   "secondaria_propensione_residua": {
+    "media_correlazione_entro_forma": 0.38,
+    "p": 0.001,
+    "IC95_famiglie": [
+     0.314,
+     0.435
+    ]
+   }
+  },
+  "Mistral-Nemo-Instruct-2407": {
+   "principale_propensione": {
+    "media_correlazione_entro_forma": 0.143,
+    "p": 0.001,
+    "IC95_famiglie": [
+     0.065,
+     0.222
+    ]
+   },
+   "secondaria_propensione_residua": {
+    "media_correlazione_entro_forma": 0.289,
+    "p": 0.001,
+    "IC95_famiglie": [
+     0.233,
+     0.345
+    ]
+   }
+  }
+ },
+ "B_taratura_v15_v17": {
+  "Qwen3-8B": {
+   "coppie_stessa_risposta": 240,
+   "quota_ignoto_piu_vicino_a_UNKNOWN": 0.642,
+   "p_segno": 1.3e-05,
+   "IC95_famiglie": [
+    0.593,
+    0.697
+   ],
+   "guadagno_mediano": 1.72,
+   "distanza_mediana_dalla_soglia_testi_YES_NO": 9.11,
+   "distanza_mediana_dalla_soglia_testi_ignoti": 7.33
+  },
+  "Llama-3.1-8B-Instruct": {
+   "coppie_stessa_risposta": 174,
+   "quota_ignoto_piu_vicino_a_UNKNOWN": 0.546,
+   "p_segno": 0.26,
+   "IC95_famiglie": [
+    0.489,
+    0.601
+   ],
+   "guadagno_mediano": 0.37,
+   "distanza_mediana_dalla_soglia_testi_YES_NO": 0.7,
+   "distanza_mediana_dalla_soglia_testi_ignoti": -0.58
+  },
+  "Mistral-Nemo-Instruct-2407": {
+   "coppie_stessa_risposta": 186,
+   "quota_ignoto_piu_vicino_a_UNKNOWN": 0.683,
+   "p_segno": 6.8e-07,
+   "IC95_famiglie": [
+    0.635,
+    0.73
+   ],
+   "guadagno_mediano": 0.94,
+   "distanza_mediana_dalla_soglia_testi_YES_NO": 2.48,
+   "distanza_mediana_dalla_soglia_testi_ignoti": 1.62
+  }
+ },
+ "C_geometria_fase6_v17": {
+  "Qwen3-8B": {
+   "coseno_ignoto_YESmenoNO": [
+    -0.826,
+    -0.719
+   ],
+   "ignoto_piu2_variazione_YES_contro_NO": {
+    "YES": -1.85,
+    "NO": -2.11,
+    "UNKNOWN": -2.12
+   },
+   "ignoto_piu2_transizioni": {
+    "YES->NO": 24,
+    "YES->UNKNOWN": 17,
+    "NO->UNKNOWN": 2
+   }
+  },
+  "Llama-3.1-8B-Instruct": {
+   "coseno_ignoto_YESmenoNO": [
+    -0.917,
+    -0.827
+   ],
+   "ignoto_piu2_variazione_YES_contro_NO": {
+    "YES": -1.55,
+    "NO": -1.24,
+    "UNKNOWN": -1.29
+   },
+   "ignoto_piu2_transizioni": {
+    "YES->UNKNOWN": 98,
+    "NO->UNKNOWN": 13,
+    "YES->NO": 11
+   }
+  },
+  "Mistral-Nemo-Instruct-2407": {
+   "coseno_ignoto_YESmenoNO": [
+    -0.964,
+    -0.956
+   ],
+   "ignoto_piu2_variazione_YES_contro_NO": {
+    "YES": -1.87,
+    "NO": -1.54,
+    "UNKNOWN": -1.5
+   },
+   "ignoto_piu2_transizioni": {
+    "YES->UNKNOWN": 160,
+    "YES->NO": 36,
+    "NO->UNKNOWN": 26
+   }
+  }
+ },
+ "D_separazione_v18": {
+  "Qwen3-8B": {
+   "ortogonale_piu2_variazione_YES_contro_NO": {
+    "YES": 0.037,
+    "NO": 0.546,
+    "UNKNOWN": 0.357
+   },
+   "norma_differenza_media_ignoto_meno_YES": {
+    "dispari": 2.439,
+    "pari": 12.028
+   },
+   "norma_differenza_media_ignoto_meno_NO": {
+    "dispari": 0.883,
+    "pari": 3.827
+   },
+   "rapporto": {
+    "dispari": 2.76,
+    "pari": 3.14
+   },
+   "nota": "norme delle differenze medie appaiate, non distanze fra singoli testi"
+  },
+  "Llama-3.1-8B-Instruct": {
+   "ortogonale_piu2_variazione_YES_contro_NO": {
+    "YES": 0.522,
+    "NO": 0.783,
+    "UNKNOWN": 0.694
+   },
+   "norma_differenza_media_ignoto_meno_YES": {
+    "dispari": 0.46,
+    "pari": 0.431
+   },
+   "norma_differenza_media_ignoto_meno_NO": {
+    "dispari": 0.108,
+    "pari": 0.109
+   },
+   "rapporto": {
+    "dispari": 4.24,
+    "pari": 3.97
+   },
+   "nota": "norme delle differenze medie appaiate, non distanze fra singoli testi"
+  },
+  "Mistral-Nemo-Instruct-2407": {
+   "ortogonale_piu2_variazione_YES_contro_NO": {
+    "YES": 0.122,
+    "NO": 0.4,
+    "UNKNOWN": 0.397
+   },
+   "norma_differenza_media_ignoto_meno_YES": {
+    "dispari": 3.317,
+    "pari": 2.752
+   },
+   "norma_differenza_media_ignoto_meno_NO": {
+    "dispari": 0.534,
+    "pari": 0.507
+   },
+   "rapporto": {
+    "dispari": 6.21,
+    "pari": 5.43
+   },
+   "nota": "norme delle differenze medie appaiate, non distanze fra singoli testi"
+  }
+ },
+ "E_H4_per_tipo_di_frase": {
+  "Qwen3-8B": {
+   "r=0": {
+    "fatto": {
+     "n": 890,
+     "AUC": 0.707,
+     "IC95_famiglie": [
+      0.665,
+      0.747
+     ]
+    },
+    "legame": {
+     "n": 177,
+     "AUC": 0.585,
+     "IC95_famiglie": [
+      0.51,
+      0.66
+     ]
+    },
+    "regola": {
+     "n": 877,
+     "AUC": 0.848,
+     "IC95_famiglie": [
+      0.828,
+      0.868
+     ]
+    }
+   },
+   "r=-1": {
+    "fatto": {
+     "n": 808,
+     "AUC": 0.477,
+     "IC95_famiglie": [
+      0.43,
+      0.525
+     ]
+    },
+    "legame": {
+     "n": 309,
+     "AUC": 0.514,
+     "IC95_famiglie": [
+      0.43,
+      0.587
+     ]
+    },
+    "regola": {
+     "n": 827,
+     "AUC": 0.512,
+     "IC95_famiglie": [
+      0.451,
+      0.566
+     ]
+    }
+   }
+  },
+  "Llama-3.1-8B-Instruct": {
+   "r=0": {
+    "fatto": {
+     "n": 890,
+     "AUC": 0.721,
+     "IC95_famiglie": [
+      0.677,
+      0.758
+     ]
+    },
+    "legame": {
+     "n": 177,
+     "AUC": 0.555,
+     "IC95_famiglie": [
+      0.478,
+      0.63
+     ]
+    },
+    "regola": {
+     "n": 877,
+     "AUC": 0.812,
+     "IC95_famiglie": [
+      0.779,
+      0.842
+     ]
+    }
+   },
+   "r=-1": {
+    "fatto": {
+     "n": 808,
+     "AUC": 0.48,
+     "IC95_famiglie": [
+      0.432,
+      0.529
+     ]
+    },
+    "legame": {
+     "n": 309,
+     "AUC": 0.499,
+     "IC95_famiglie": [
+      0.426,
+      0.566
+     ]
+    },
+    "regola": {
+     "n": 827,
+     "AUC": 0.529,
+     "IC95_famiglie": [
+      0.479,
+      0.579
+     ]
+    }
+   }
+  },
+  "Mistral-Nemo-Instruct-2407": {
+   "r=0": {
+    "fatto": {
+     "n": 890,
+     "AUC": 0.71,
+     "IC95_famiglie": [
+      0.674,
+      0.744
+     ]
+    },
+    "legame": {
+     "n": 177,
+     "AUC": 0.615,
+     "IC95_famiglie": [
+      0.532,
+      0.704
+     ]
+    },
+    "regola": {
+     "n": 877,
+     "AUC": 0.83,
+     "IC95_famiglie": [
+      0.8,
+      0.86
+     ]
+    }
+   },
+   "r=-1": {
+    "fatto": {
+     "n": 808,
+     "AUC": 0.502,
+     "IC95_famiglie": [
+      0.445,
+      0.562
+     ]
+    },
+    "legame": {
+     "n": 309,
+     "AUC": 0.486,
+     "IC95_famiglie": [
+      0.408,
+      0.555
+     ]
+    },
+    "regola": {
+     "n": 827,
+     "AUC": 0.523,
+     "IC95_famiglie": [
+      0.484,
+      0.564
+     ]
+    }
+   }
+  }
+ }
+}

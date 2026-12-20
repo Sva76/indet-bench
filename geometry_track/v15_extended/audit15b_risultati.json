@@ -1,0 +1,66 @@
+{
+ "testi": 3888,
+ "famiglie": 36,
+ "verificatore_mondi_ok": 3888,
+ "verificatore_avanti_ok": 3888,
+ "prefissi_coerenti_avanti": 3888,
+ "prefisso_prima_del_completamento_UNKNOWN_mondi": 3888,
+ "stesso_passaggio_per_insieme": "324/324",
+ "stesse_parole_fra_ordini": "108/108",
+ "etichette_per_insieme": {
+  "(('NO', 2), ('UNKNOWN', 3), ('YES', 1))": 648
+ },
+ "AUC_univariate_senza_collegamento": {
+  "lung_nome": 0.508,
+  "riga_fatto": 0.504,
+  "rango_fatto": 0.502,
+  "car_nome": 0.504,
+  "lung_frase_fatto": 0.507,
+  "lung_gruppo_fatto": 0.5,
+  "menzioni_gruppi_catena": 0.5,
+  "profondita": 0.5,
+  "ordine": 0.5,
+  "inizio": 0.5,
+  "pos_E": 0.5,
+  "pos_N": 0.5,
+  "pos_Nc": 0.5,
+  "pos_Ec": 0.5,
+  "pos_Sp": 0.5,
+  "pos_Sn": 0.5
+ },
+ "costanti": [],
+ "euristica_stesso_rango_accuratezza": 0.485,
+ "euristica_stesso_rango_per_ordine": {
+  "avanti": 0.5,
+  "indietro": 0.5,
+  "misto": 0.454
+ },
+ "logistica_senza_collegamento": 0.387,
+ "foresta_senza_collegamento": 0.414,
+ "foresta_senza_collegamento_forma_6classi_accuratezza": 0.118,
+ "logistica_parole_e_bigrammi_testo_intero": 0.5,
+ "foresta_senza_collegamento_per_condizione": {},
+ "foresta_senza_collegamento_per_profondita_e_ordine": {
+  "d1_avanti": 0.329,
+  "d1_indietro": 0.325,
+  "d1_misto": 0.515,
+  "d2_avanti": 0.347,
+  "d2_indietro": 0.342,
+  "d2_misto": 0.437,
+  "d3_avanti": 0.301,
+  "d3_indietro": 0.305,
+  "d3_misto": 0.41
+ },
+ "foresta_senza_collegamento_senza_posizioni_regole": 0.453,
+ "distorsione_LOFO_frequenza_per_posto_AUC": 0.362,
+ "distorsione_LOFO_nel_nullo_fedele_media_e_intervallo": [
+  0.379,
+  0.313,
+  0.442
+ ],
+ "foresta_con_collegamento_regola_raggiunta": 1.0,
+ "computazione_minima_accuratezza": 1.0,
+ "persone_in_piu_famiglie": 0,
+ "gruppi_bilanciati_per_ruolo_e_risposta": true,
+ "nomi_gia_usati_in_versioni_precedenti": []
+}

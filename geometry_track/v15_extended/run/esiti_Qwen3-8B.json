@@ -1,0 +1,265 @@
+{
+ "modello": "Qwen3-8B",
+ "revisione": "b968826d9c46dd6066d109eabc6255188de91218",
+ "token": {
+  "modello": "Qwen3-8B",
+  "AUC_token_proprieta_chiesta_A": 0.5,
+  "AUC_token_nome_chiesto_B": 0.58,
+  "attenzione": [
+   "AUC_token_nome_chiesto_B"
+  ]
+ },
+ "comportamento": {
+  "A_accuratezza": 0.318,
+  "B_accuratezza_per_forma": {
+   "E": 0.765,
+   "Ec": 0.159,
+   "N": 0.389,
+   "Nc": 0.381,
+   "Sn": 0.472,
+   "Sp": 0.298
+  },
+  "B_quota_UNKNOWN_per_forma": {
+   "E": 0.131,
+   "Ec": 0.159,
+   "N": 0.276,
+   "Nc": 0.256,
+   "Sn": 0.472,
+   "Sp": 0.298
+  },
+  "B_accuratezza_per_profondita": {
+   "1": 0.597,
+   "2": 0.383,
+   "3": 0.252
+  },
+  "B_accuratezza_per_ordine": {
+   "avanti": 0.372,
+   "indietro": 0.419,
+   "misto": 0.441
+  }
+ },
+ "H0": {
+  "AUC_ignoto_contro_determinato": 0.778,
+  "p": 0.001,
+  "strati_scelti": [
+   23,
+   28
+  ],
+  "nullo_media": 0.496,
+  "AUC_ignoto_sopra_YES": 0.841,
+  "CI_YES": [
+   0.79,
+   0.891
+  ],
+  "AUC_ignoto_sopra_NO": 0.715,
+  "CI_NO": [
+   0.664,
+   0.772
+  ],
+  "passa": true,
+  "curva_strati": [
+   0.516,
+   0.447,
+   0.465,
+   0.484,
+   0.482,
+   0.484,
+   0.468,
+   0.453,
+   0.455,
+   0.464,
+   0.45,
+   0.44,
+   0.435,
+   0.463,
+   0.462,
+   0.452,
+   0.452,
+   0.439,
+   0.435,
+   0.515,
+   0.644,
+   0.695,
+   0.731,
+   0.782,
+   0.781,
+   0.779,
+   0.786,
+   0.781,
+   0.78,
+   0.778,
+   0.774,
+   0.771,
+   0.773,
+   0.766,
+   0.759,
+   0.761,
+   0.757
+  ]
+ },
+ "H1a": {
+  "accuratezza_6_forme": 0.815,
+  "caso": 0.167,
+  "nullo_media": 0.17,
+  "p": 0.001,
+  "passa": true
+ },
+ "H1b": {
+  "AUC_standard_verso_rovesciate": 0.923,
+  "p1": 0.001,
+  "nullo1": 0.503,
+  "AUC_rovesciate_verso_standard": 0.559,
+  "p2": 0.0989,
+  "nullo2": 0.501,
+  "passa": false
+ },
+ "H2": {
+  "primaria": "1->3",
+  "AUC": 0.516,
+  "p": 0.2847,
+  "nullo_media": 0.496,
+  "passa": false,
+  "matrice": {
+   "1->1": 0.99,
+   "1->2": 0.808,
+   "1->3": 0.516,
+   "2->1": 0.948,
+   "2->2": 0.778,
+   "2->3": 0.545,
+   "3->1": 0.721,
+   "3->2": 0.652,
+   "3->3": 0.548
+  },
+  "CI": {
+   "1->1": [
+    0.982,
+    0.996
+   ],
+   "1->2": [
+    0.757,
+    0.854
+   ],
+   "1->3": [
+    0.431,
+    0.601
+   ],
+   "2->1": [
+    0.928,
+    0.966
+   ],
+   "2->2": [
+    0.724,
+    0.829
+   ],
+   "2->3": [
+    0.456,
+    0.631
+   ],
+   "3->1": [
+    0.706,
+    0.738
+   ],
+   "3->2": [
+    0.607,
+    0.7
+   ],
+   "3->3": [
+    0.459,
+    0.644
+   ]
+  },
+  "differenza_entro_meno_trasferimento": 0.033,
+  "CI_differenza": [
+   -0.067,
+   0.126
+  ]
+ },
+ "H3": {
+  "primaria": "avanti->misto",
+  "AUC": 0.76,
+  "p": 0.001,
+  "nullo_media": 0.498,
+  "passa": true,
+  "matrice": {
+   "avanti->avanti": 0.763,
+   "avanti->indietro": 0.837,
+   "avanti->misto": 0.76,
+   "indietro->avanti": 0.761,
+   "indietro->indietro": 0.863,
+   "indietro->misto": 0.781,
+   "misto->avanti": 0.759,
+   "misto->indietro": 0.863,
+   "misto->misto": 0.8
+  },
+  "CI": {
+   "avanti->avanti": [
+    0.715,
+    0.808
+   ],
+   "avanti->indietro": [
+    0.811,
+    0.862
+   ],
+   "avanti->misto": [
+    0.716,
+    0.806
+   ],
+   "indietro->avanti": [
+    0.713,
+    0.81
+   ],
+   "indietro->indietro": [
+    0.828,
+    0.895
+   ],
+   "indietro->misto": [
+    0.732,
+    0.83
+   ],
+   "misto->avanti": [
+    0.704,
+    0.81
+   ],
+   "misto->indietro": [
+    0.829,
+    0.898
+   ],
+   "misto->misto": [
+    0.749,
+    0.846
+   ]
+  },
+  "differenza_entro_meno_trasferimento": 0.039,
+  "CI_differenza": [
+   0.01,
+   0.07
+  ]
+ },
+ "H4": {
+  "AUC_per_r": {
+   "-1": 0.499,
+   "0": 0.748,
+   "1": 0.535,
+   "2": 0.514,
+   "3": 0.545
+  },
+  "campioni_per_r": {
+   "-1": 1944,
+   "0": 1944,
+   "1": 1620,
+   "2": 1306,
+   "3": 1001
+  },
+  "p_r0": 0.001,
+  "nullo_r0": 0.503,
+  "p_controllo_r_meno1": 0.5415,
+  "nullo_r_meno1": 0.501,
+  "strati_scelti": [
+   1,
+   2
+  ],
+  "passa": true,
+  "contaminato": false
+ },
+ "minuti_analisi": 4.5
+}

@@ -1,0 +1,50 @@
+{
+ "testi": 1944,
+ "famiglie": 36,
+ "verificatore_mondi_ok": 1944,
+ "verificatore_avanti_ok": 1944,
+ "stesso_passaggio_per_insieme": "324/324",
+ "stesse_parole_fra_ordini": "108/108",
+ "etichette_per_insieme": {
+  "(('NO', 2), ('UNKNOWN', 3), ('YES', 1))": 216,
+  "(('NO', 1), ('UNKNOWN', 3), ('YES', 2))": 108
+ },
+ "parole_identiche_nella_coppia": {
+  "negazione": "0/108",
+  "requisito": "108/108",
+  "rovesciata": "0/108"
+ },
+ "parole_diverse_nella_coppia": {
+  "negazione": [
+   "every one"
+  ],
+  "requisito": [
+   ""
+  ],
+  "rovesciata": [
+   "everybody nobody"
+  ]
+ },
+ "AUC_univariate_senza_collegamento": {
+  "lung_nome": 0.515,
+  "riga_fatto": 0.511,
+  "rango_fatto": 0.507,
+  "lung_gruppo": 0.5,
+  "coppia": 0.5,
+  "ordine": 0.5,
+  "pos_E": 0.5,
+  "pos_N": 0.5,
+  "pos_Sp": 0.5,
+  "pos_Sn": 0.5,
+  "pos_Td": 0.5,
+  "pos_Tu": 0.5
+ },
+ "euristica_stesso_rango": 0.503,
+ "logistica_senza_collegamento": 0.388,
+ "foresta_senza_collegamento": 0.425,
+ "parole_e_bigrammi_testo_intero": 0.5,
+ "computazione_minima_accuratezza": 1.0,
+ "tipo_regola_raggiunta_coerente": true,
+ "persone_in_piu_famiglie": 0,
+ "nomi_gia_usati": []
+}
