@@ -29,12 +29,12 @@ Models: Qwen3-8B, Llama-3.1-8B-Instruct, Mistral-Nemo-Instruct-2407, at the revi
 | [`v18_phase6b/`](v18_phase6b/) | Push along the part of the "unknown" direction orthogonal to YES−NO, and along unknown−YES and unknown−NO; `run/` results | confirmatory, decided after v17 |
 | [`audit_v15_cpu/`](audit_v15_cpu/) | Independent CPU audit of the v15 activations: integrity, replication, new frozen-probe H4 test | post-hoc audit |
 | [`a1_behaviour_proposal/`](a1_behaviour_proposal/) | A1: behavioural pilot on the conjunction with B false (12 families, 2 instructions, 3 models), with an audit of v10–v11.9; prepared and tested on CPU with simulated answers; no run results in these files | proposal |
-| [`zenodo_archive/`](zenodo_archive/) | Colab notebook that archives the Drive folders (vectors, blocks, complete ZIPs) to a Zenodo draft | tool |
+| [`data_archive/`](data_archive/) | Colab notebooks that archive the Drive folders (vectors, blocks, complete ZIPs) to a private Hugging Face dataset, or to a Zenodo draft | tool |
 | [`posthoc/`](posthoc/) | Script that recomputes every post-hoc number in the status report from the files above | post-hoc, exploratory |
 
 ## What is not here
 
-- **Activation vectors and per-item blocks** of all runs (several GB; about 6.4 GB for v15 alone): on the owner's Google Drive, and to be archived on Zenodo with a DOI by [`zenodo_archive/IndetBench_Zenodo_Archivio_Colab.ipynb`](zenodo_archive/IndetBench_Zenodo_Archivio_Colab.ipynb), which packs each Drive folder, uploads it to a Zenodo draft, checks the MD5 returned by Zenodo and writes `MANIFEST_SHA256.json`. The DOI will be added here once the record is published. Their SHA-256 values are also in each run's `SHA256.json`, and the CPU audit verified all 72 v15 blocks against them.
+- **Activation vectors and per-item blocks** of all runs (36.2 GB in 29 archives; about 6.4 GB for v15 alone): on the owner's Google Drive, and being archived as a Hugging Face dataset by [`data_archive/IndetBench_HF_Archivio_Colab.ipynb`](data_archive/IndetBench_HF_Archivio_Colab.ipynb), which packs each Drive folder, uploads it to a private dataset, checks the SHA-256 reported by the Hub and writes `MANIFEST_SHA256.json`; the owner makes the dataset public and requests its DOI. The link and DOI will be added here. A Zenodo version of the notebook is kept in the same folder: Zenodo refused uploads from Colab (HTTP 403, "unusual traffic"), so it can only be used from another machine. The SHA-256 values are also in each run's `SHA256.json`, and the CPU audit verified all 72 v15 blocks against them.
 - **Model weights**: not distributed; the revisions are pinned.
 - **v11.1 and v11.6 result archives:** not included; their notebooks keep the printed results.
 - **Exploratory notebooks without results** (`Sillogismi_Geometria_Layer` v1–v2, `IndetBench_SVD_Colab`): left out by the owner's decision.
