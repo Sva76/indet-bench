@@ -15,3 +15,15 @@ keywords:
   - answerability
   - abstention
   - benchmark
+references:
+  - type: dataset
+    title: "IndetBench: activation vectors and run archives (v10–v18, November–December 2026)"
+    authors:
+      - family-names: Vargiu
+        given-names: Simona
+    doi: "10.57967/hf/12630"
+    url: "https://huggingface.co/datasets/Simo76/indetbench-geometry-archive"
+    year: 2026
+    publisher:
+      name: Hugging Face
+    license: CC-BY-4.0

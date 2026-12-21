@@ -7,6 +7,7 @@ This is the official status of the IndetBench geometry track (v10–v18) on 20 D
 - **Status** distinguishes *confirmed* results (preregistered rule passed), *negative* results (preregistered rule failed, or no evidence found) and *exploratory* observations (decided after seeing the data; to be confirmed independently).
 - **Novelty** is one of *new* (not found in the works we searched), *partly new* (an extension of known results to a new setting) or *known*. It comes from a **targeted, non-systematic search**; a systematic review is still to be done, so a "new" label may fall.
 - Sources marked **(not read in full)** were consulted only through their abstract or an automatic summary of the page. Read them in full before citing them for a specific claim.
+- Activation vectors and complete run archives: Hugging Face dataset [Simo76/indetbench-geometry-archive](https://huggingface.co/datasets/Simo76/indetbench-geometry-archive), DOI [10.57967/hf/12630](https://doi.org/10.57967/hf/12630).
 - Numbers in §3–5a are read from the result and audit files of each run, named in each section. All post-hoc numbers below are recomputed by [`geometry_track/posthoc/posthoc_analyses.py`](../geometry_track/posthoc/posthoc_analyses.py) into `posthoc_results.json`.
 - Models: Qwen3-8B, Llama-3.1-8B-Instruct, Mistral-Nemo-Instruct-2407. Numbers are given in this order.
 
