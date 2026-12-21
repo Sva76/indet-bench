@@ -16,7 +16,7 @@ keywords:
   - abstention
   - benchmark
 references:
-  - type: dataset
+  - type: data
     title: "IndetBench: activation vectors and run archives (v10–v18, November–December 2026)"
     authors:
       - family-names: Vargiu
