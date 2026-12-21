@@ -18,7 +18,7 @@ This is the official status of the IndetBench geometry track (v10–v18) on 20 D
 | IndetBench three-answer tasks (YES / NO / UNKNOWN) on syllogistic chains, with determined and undetermined versions | method | partly new: three-valued logical datasets exist ([Tafjord et al. 2021](https://doi.org/10.18653/v1/2021.findings-acl.317); [Han et al. 2024](https://doi.org/10.18653/v1/2024.emnlp-main.1229)); the minimal-pair design with identical words is ours |
 | Models rarely recognise missing information: in the v13 pilot only Qwen3-8B with reasoning on separated "C unknown" from "C false"; on v15 block A, without intervention, the share of UNKNOWN answers on undetermined texts is 2.1% / 70.5% / 26.4% (and 3.1% / 51.7% / 12.5% on determined texts) | confirmed (descriptive) | known in general |
 | Conversion error: the models answer YES both to "Belonging to X requires being P" and to its converse (accuracy on the converse 0.10 / 0.12 / 0.04) (v16) | confirmed (descriptive) | known (classic error) |
-| Internal state and final answer dissociate (see §11) | exploratory | partly new |
+| The propensity to answer UNKNOWN and the chosen answer dissociate (see §11) | exploratory | partly new |
 
 ## 2. Geometric analysis methods
 
@@ -35,6 +35,7 @@ One quintet of syllogisms A–E (stories S119, S130, S141, S147, S171) in all 32
 - **Result:** composition changes the geometry a lot, and almost equally in the control. With all five syllogisms, the composed change lies 96.9% outside the space spanned by the individual changes (control: 95.9%), and its relative distance from the sum of the individual changes is 0.757 (control: 0.743); the corresponding position-based distance is 0.618 (control: 0.610) (`audit/dati/progressione.csv`). Over the ten order inversions the mean angle is 86.5° with the original subject and 87.2° in the control (descriptive; retrospective check of 19 December).
 - **Limits:** a single quintet; the 120 orders, the layers and the masks are not independent replicates; all measures are descriptive.
 - **Status:** negative for specificity. It is **not shown** that the effect is specific to indeterminacy. The composition law is kept as a separate line of research until its logical specificity is shown.
+- **Novelty: not assessed.** No targeted literature search was made for this point; the logically irrelevant control is part of our design.
 
 ## 4. Stability of the individual fingerprint (v12.0 and v12.1, Qwen3-8B)
 
@@ -45,6 +46,7 @@ Reordering (P), paraphrase and reordering (Q), the same with new person names (N
 - **v12.0 (66 families, 197 minimal problems, preregistered tests G1 and G2):** both pass with small effects. G1, the original configuration among 8 after paraphrase: 0.140 against 0.125 by chance, 95% CI [0.128, 0.153], Holm-corrected p = 0.014. G2, the subject's correct link among 2 in N: 0.558 against 0.5, [0.528, 0.588], p = 0.0002. The control that swaps two other people stays at chance (0.47–0.50), and the subject's advantage is smaller for UNKNOWN items than for YES and NO items (`audit/dati/diagnostica_R.csv`). Descriptively, a minimal problem is recognised first among its candidates in 46.7% (P), 27.9% (Q) and 12.2% (N) of cases against 6.1% by chance, but a plain word-count comparison recognises them at least as well (100%, 100%, 85%), so this recognition is lexical, not evidence of a logical signature.
 - **v12.1 (72 new families, preregistered test T3):** after the group names change, the configuration that keeps all three people's relations is chosen in 0.489 of cases against 0.5 by chance, [0.475, 0.503], p = 0.93: **failed**. Descriptively, in layers 21–36 the original is first among 12 in 8.37% (N), 7.91% (P) and 8.02% (Q) of cases, against 8.33% by chance; first in all three in 96 of 2,592 (3.7%) (`verification_12_1_1/analisi/fasce_sintesi.csv`). A word-pair method recovers every original, so these first places are descriptive only.
 - **Status:** negative overall. A unique signature that survives paraphrase and a change of names is **not demonstrated**: a small preregistered effect in v12.0 was not confirmed by the stricter v12.1 test.
+- **Novelty: not assessed.** A specific hypothesis, explored and not confirmed; no targeted literature search was made.
 
 ## 5. Geometric resonance (v11.8, Qwen3-8B)
 
@@ -54,6 +56,7 @@ How the signature of an undetermined (I) versus determined (D) syllogism changes
 
 - **Result:** the primary test, the slope of the I−D gap against log₂ k, is 0.0011, 95% CI [−0.0031, 0.0053], p = 0.60: **no statistically significant evidence** of a resonance specific to indeterminacy. Of six Holm-corrected secondary tests only the slope of I alone is significant (0.019, [0.006, 0.032], p = 0.035): the undetermined case depends on context, but not differently from the determined one. This does not show that the phenomenon is absent.
 - **Status:** negative (no evidence).
+- **Novelty: not assessed.** An exploratory hypothesis without statistically significant evidence; no targeted literature search was made.
 
 ## 5a. A frozen UNKNOWN axis on new families (v12.0 → v12.1, preregistered, Qwen3-8B)
 
@@ -61,6 +64,7 @@ How the signature of an undetermined (I) versus determined (D) syllogism changes
 - **v12.1** removes the cue (every group appears in the rules, and the same words allow all three answers). The axis frozen in v12.0 puts UNKNOWN first more often than chance in both preregistered tests. T1, same words with different links between groups: 0.440 against 1/3, 95% CI [0.376, 0.503], Holm-corrected p = 0.0017. T2, one token of the question changed: 0.402 against 1/3, [0.375, 0.430], p = 0.00015.
 - **But** the advantage comes almost entirely from YES. Head to head, UNKNOWN beats YES in 0.67 (T1) and 0.63 (T2) of comparisons, but beats NO in only 0.55, [0.49, 0.61], and 0.52, [0.49, 0.54]: not distinguishable from chance (`verification_12_1_1/analisi/testa_a_testa.csv`). The model's first token is UNKNOWN in 12.2% of undetermined texts in version N.
 - **Status:** confirmed against chance (one model, one band of layers); the separation from NO is weak, consistent with the UNKNOWN–NO asymmetry of §10–11.
+- **Novelty: partly new.** An "unanswerable" direction is known in reading comprehension ([Slobodkin et al. 2023](https://doi.org/10.18653/v1/2023.emnlp-main.220); [Lavi et al. 2026](https://doi.org/10.18653/v1/2026.eacl-long.29)); here an axis frozen on one set of logical families transfers to new families with the textual cue removed (one model).
 
 ## 6. Confounds identified and removed
 
@@ -94,7 +98,7 @@ The risk that probes read format or wording instead of reasoning is documented (
 
 - Recognising a syllogistic *form* is not the same as identifying each single syllogism uniquely (see §4).
 - Transfer of the probe across orders does not imply that the geometries are identical.
-- **H4 in the CPU audit.** The audit's stricter test with a frozen probe and separate families gives 0.92 / 0.88 / 0.85 at r = 0 (p = 0.0012 after Holm correction) but **does not pass its own criterion**. At r = −1 the score is *below* chance (0.42 / 0.41 / 0.43; 98.3% CI entirely below 0.48); the criterion required it to stay within 0.45–0.55. This test uses raw vectors and does not remove the content of the sentence being read, which the original analysis removes by centring across the texts that read the same sentence. The audit does not overturn the original result. The interpretation of H4 remains partly open.
+- **H4 in the CPU audit.** The audit's stricter test with a frozen probe and separate families gives 0.92 / 0.88 / 0.85 at r = 0 (p = 0.0012 after Holm correction) but **does not pass its own criterion**. At r = −1 the score is *below* chance (0.42 / 0.41 / 0.43; 98.3% CI entirely below 0.48); the criterion required it to stay within 0.45–0.55. This test removes the position of the sentence and its type (fact, link or rule), but not its content, which the original analysis removes by centring across the texts that read the same sentence. The audit does not overturn the original result. The interpretation of H4 remains partly open.
 
 ## 8. Geometry and the model's answer (v16, exploratory)
 
@@ -133,7 +137,7 @@ The component of the "unknown" direction shared with YES−NO was removed. The p
 |---|---|---|
 | Alignment of the UNKNOWN direction with the YES/NO axis | cosine −0.72 to −0.96; pushing "unknown" moves YES towards both UNKNOWN and NO | new: the closest work compares abstention with *refusal* (cosine 0.25–0.68), not with an answer axis ([Lim et al. 2026](https://doi.org/10.48550/arXiv.2611.35741) (not read in full)); for refusal, different directions acting as one control knob have been reported ([Joad et al. 2026](https://doi.org/10.48550/arXiv.2602.02132) (not read in full)) |
 | Geometric asymmetry of the unknown | unknown−YES vs unknown−NO: ratio 2.8–3.1 (Qwen), 4.0–4.2 (Llama), 5.4–6.2 (Mistral) | new; **metric:** norms of the *mean paired difference vectors* (unknown − YES, unknown − NO) at the v15 layer, not distances between individual texts; partly a consequence of how the direction is defined |
-| Internal state moves while the answer stays the same | in pairs with the same answer, the undetermined text is closer to UNKNOWN in 64% (Qwen, p = 1.3e−5) and 68% (Mistral, p = 6.8e−7) of cases; Llama 55%, not distinguishable from chance (p = 0.26) | partly new: internal states containing more than the output is known ([Orgad et al. 2025](https://proceedings.iclr.cc/paper_files/paper/2025/hash/a712d461e57201efe35d429a6f1731c1-Abstract-Conference.html); [Gekhman et al. 2025](https://doi.org/10.48550/arXiv.2503.15299) (not read in full)) |
+| The UNKNOWN propensity moves while the chosen answer stays the same | in pairs with the same chosen answer, the undetermined text has the higher UNKNOWN log-odds, log p(UNKNOWN) − log(p(YES) + p(NO)), in 64% (Qwen, p = 1.3e−5) and 68% (Mistral, p = 6.8e−7) of cases; Llama 55%, not distinguishable from chance (p = 0.26). **Measure:** the model's output probabilities (v15 block A, no intervention), not a geometric distance; the link to the internal state comes from §8, where the probe tracks this propensity | partly new: internal states containing more than the output is known ([Orgad et al. 2025](https://proceedings.iclr.cc/paper_files/paper/2025/hash/a712d461e57201efe35d429a6f1731c1-Abstract-Conference.html); [Gekhman et al. 2025](https://doi.org/10.48550/arXiv.2503.15299) (not read in full)) |
 | Different calibration per model | dead zone, threshold and gain differ: median distance from threshold for YES/NO texts 9.1 / 0.7 / 2.5 pushes; gain 1.72 / 0.37 / 0.94 | new (not found) |
 | Related: three-way probes (true / false / neither) | — | known for entities without a definite truth value ([Savcisens & Eliassi-Rad 2025](https://doi.org/10.48550/arXiv.2506.23921) (not read in full)); truth directions mediate inference ([Schouten et al. 2024](https://doi.org/10.48550/arXiv.2404.18865) (not read in full)) |
 
@@ -167,7 +171,7 @@ The component of the "unknown" direction shared with YES−NO was removed. The p
 
 1. Geometric specificity of indeterminacy.
 2. Geometric asymmetry UNKNOWN–NO (including distances between individual texts).
-3. Dissociation between internal state and observable answer.
+3. Dissociation between the propensity to answer UNKNOWN (output probabilities, tracked by the probe, §8) and the chosen answer.
 4. Different geometric and functional calibration of the models.
 
 Phase 5 of the v15 plan (constant answer) is excluded: after the v16 belief check and v17 it adds little.
