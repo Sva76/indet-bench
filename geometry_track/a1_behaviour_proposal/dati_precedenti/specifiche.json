@@ -1,0 +1,35 @@
+{
+  "v10": {
+    "dataset_sha256": "5239890b7ed739a6782110c326af71bcb69e25cf70f0536b3c7e3a871785c4db",
+    "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "max_new_tokens": 512,
+    "batch": 16,
+    "attention": "sdpa",
+    "padding": "left",
+    "truncated": 35,
+    "parse_methods": {
+      "answer_marker": 221,
+      "none+truncated": 32,
+      "answer_marker+truncated": 3
+    }
+  },
+  "v11": {
+    "revisioni": {
+      "Qwen/Qwen3-8B": "b968826d9c46dd6066d109eabc6255188de91218"
+    },
+    "lungo": 512,
+    "breve": 12,
+    "min_quota": 0.6,
+    "min_storie": 20
+  },
+  "v112": {
+    "limite": 96,
+    "revisione": "b968826d9c46dd6066d109eabc6255188de91218",
+    "thinking": false
+  },
+  "v113": {
+    "limite": 96,
+    "revisione": "b968826d9c46dd6066d109eabc6255188de91218",
+    "thinking": false
+  }
+}

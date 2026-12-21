@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "<ipython-input-8-9ad8f1b73fbf>", line 140, in <module>
+    try: run_model(m)
+  File "<ipython-input-8-9ad8f1b73fbf>", line 48, in run_model
+    tok, model = load_model(model_id, 'eager')
+  File "<ipython-input-8-9ad8f1b73fbf>", line 35, in load_model
+    model = AutoModelForCausalLM.from_pretrained(model_id, revision=revs[model_id], token=HF_TOKEN, trust_remote_code=False,
+  File "/workspace/indetbench_libs/transformers/models/auto/auto_factory.py", line 604, in from_pretrained
+    return model_class.from_pretrained(
+  File "/workspace/indetbench_libs/transformers/modeling_utils.py", line 277, in _wrapper
+    return func(*args, **kwargs)
+  File "/workspace/indetbench_libs/transformers/modeling_utils.py", line 4806, in from_pretrained
+    raise ValueError(
+ValueError: Using a `device_map`, `tp_plan`, `torch.device` context manager or setting `torch.set_default_device(device)` requires `accelerate`. You can install it with `pip install accelerate`

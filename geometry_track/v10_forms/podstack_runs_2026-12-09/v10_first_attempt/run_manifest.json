@@ -1,0 +1,39 @@
+{
+  "dataset_sha256": "bdf7508396fa3f51a7634b50d7ddbb47d2bb5f27d4fd71113bd666f2dc83f8e9",
+  "models": [
+    "Qwen/Qwen3-1.7B",
+    "Qwen/Qwen3-8B",
+    "mistralai/Mistral-Nemo-Instruct-2407"
+  ],
+  "revisions": {
+    "Qwen/Qwen3-1.7B": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+    "Qwen/Qwen3-8B": "b968826d9c46dd6066d109eabc6255188de91218",
+    "mistralai/Mistral-Nemo-Instruct-2407": "04d8a90549d23fc6bd7f642064003592df51e9b3"
+  },
+  "seed": 20261208,
+  "smoke": true,
+  "torch": "2.13.0+cu126",
+  "transformers": "4.57.3",
+  "transformers_path": "/workspace/indetbench_libs/transformers",
+  "torch_disable_native_jit": "1",
+  "huggingface_hub": "0.36.2",
+  "accelerate": "1.15.0",
+  "sklearn": "1.7.2",
+  "numpy": "2.2.6",
+  "python": "3.10.12",
+  "gpu": "NVIDIA A100-SXM4-80GB",
+  "dtype": "bfloat16",
+  "attention": "eager",
+  "batch_size": 1,
+  "max_tokens": 768,
+  "layer_convention": "hidden_states tuple index 0=embedding; last=final normalized state",
+  "token_position": "last prompt token",
+  "human_review": false,
+  "design": "v10: 4 forme x 8 versioni",
+  "long_gen_models": [
+    "Qwen/Qwen3-8B"
+  ],
+  "long_max_new": 512,
+  "gen_batch": 16,
+  "long_gen_attention": "sdpa"
+}

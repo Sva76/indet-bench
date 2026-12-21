@@ -1,0 +1,10 @@
+kind,side,gold,NO,UNKNOWN,YES
+diagnostic,D,UNKNOWN,3,0,7
+main,K,NO,2,3,5
+main,K,YES,0,0,10
+main,U,NO,1,4,5
+main,U,YES,0,0,10
+sham,K,NO,1,4,5
+sham,K,YES,0,0,10
+sham,U,NO,0,5,5
+sham,U,YES,0,0,10

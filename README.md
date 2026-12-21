@@ -62,7 +62,7 @@ Details and sources: [Scientific status](docs/SCIENTIFIC_STATUS.md), [new-model 
 
 ## Geometry track (December 2026)
 
-A second line of research studies how logical indeterminacy is represented inside the models, on syllogistic chains with YES / NO / UNKNOWN answers (Qwen3-8B, Llama-3.1-8B-Instruct, Mistral-Nemo-Instruct-2407): decodability, timing, causal steering and its separation from the YES/NO axis. Data, notebooks and protocols are in [`geometry_track/`](geometry_track/README.md); the frozen scientific status, with what is new, partly new or known and the sources, is in [docs/GEOMETRY_TRACK_STATUS_2026-12-20.md](docs/GEOMETRY_TRACK_STATUS_2026-12-20.md).
+A second line of research studies how logical indeterminacy is represented inside the models, on syllogistic chains with YES / NO / UNKNOWN answers (Qwen3-8B, Llama-3.1-8B-Instruct, Mistral-Nemo-Instruct-2407): decodability, timing, causal steering and its separation from the YES/NO axis. Data, notebooks and protocols are in [`geometry_track/`](geometry_track/README.md); the frozen scientific status, with what is new, partly new or known and the sources, is in [docs/GEOMETRY_TRACK_STATUS_2026-12-20.md](docs/GEOMETRY_TRACK_STATUS_2026-12-20.md). The activation vectors and complete run archives (26.1 GB) are in the Hugging Face dataset [Simo76/indetbench-geometry-archive](https://huggingface.co/datasets/Simo76/indetbench-geometry-archive), DOI [10.57967/hf/12630](https://doi.org/10.57967/hf/12630).
 
 ## Documentation
 

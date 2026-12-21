@@ -10,7 +10,7 @@ Models: Qwen3-8B, Llama-3.1-8B-Instruct, Mistral-Nemo-Instruct-2407, at the revi
 
 | Folder | What it is | Type |
 |---|---|---|
-| [`v10_forms/`](v10_forms/) | "C unknown" vs "C true/false" and logical forms, layer by layer; notebook and outputs of the test run (Qwen3-1.7B, Qwen3-8B, Mistral-Nemo) | exploratory |
+| [`v10_forms/`](v10_forms/) | "C unknown" vs "C true/false" and logical forms, layer by layer; notebook and outputs of the test run (Qwen3-1.7B, Qwen3-8B, Mistral-Nemo); `podstack_runs_2026-12-09/` = the earlier Podstack attempts (a Qwen3-1.7B smoke run, and a v10 run that stopped with a model-loading error) | exploratory |
 | [`v11_context/`](v11_context/) | Same answer, different vectors? A question alone and inside a set; notebook, exploration outputs, and the retrospective specificity check of 19 December (textual cue) | exploratory; confounded by a textual cue |
 | [`v11_1_fifty_pairs/`](v11_1_fifty_pairs/) | Fifty pairs alone and in the same text; notebook with its printed results (the results ZIP stayed on Drive) | exploratory |
 | [`v11_2_calibration/`](v11_2_calibration/), [`v11_3_B_C_diagnosis/`](v11_3_B_C_diagnosis/) | Answer-format calibration and whether Qwen understands B and C separately; notebooks and outputs | exploratory; calibration checks not passed |
@@ -20,7 +20,7 @@ Models: Qwen3-8B, Llama-3.1-8B-Instruct, Mistral-Nemo-Instruct-2407, at the revi
 | [`v12_0_single_signature/`](v12_0_single_signature/) | Signature of a single syllogism under reordering, paraphrase and renaming; notebook, results, audit | preregistered; small effects, textual cue found |
 | [`v12_1_relations/`](v12_1_relations/) | Does the signal follow the logic of the question? Transfer of the frozen v12.0 axis to 72 new families; notebook, results, the 12.1.1 verification | preregistered; T1 and T2 passed, T3 failed |
 | [`v13_pilot/`](v13_pilot/) | Behavioural pilot: "C unknown" vs "C false"; plan, protocol, notebook, outputs | exploratory |
-| [`v14_geometry/`](v14_geometry/) | First geometric test on 36 new families with a distractor-swap control; plan, protocol, notebook, figure | preregistered; signal confounded by a structural shortcut |
+| [`v14_geometry/`](v14_geometry/) | First geometric test on 36 new families with a distractor-swap control; plan, protocol, notebook, figure; `independent_check/` = independent recomputation of 19 December (audit report and scripts) | preregistered; signal confounded by a structural shortcut |
 | [`v15_blockA_plan/`](v15_blockA_plan/) | Block A: 576 texts with identical words in each pair (P/Q design); generator and CPU audit | dataset |
 | [`v15_extended/`](v15_extended/) | Block B: 3,888 texts (6 forms, depth 1–3, 3 orders, question first or last); generator, audit, protocol H0–H4, Colab notebook; `run/` = results of the run; `token_check/` = post-hoc token-length control | preregistered |
 | [`v16_H1b_confirmation/`](v16_H1b_confirmation/) | Confirmation of H1b with new sentence pairs (1,944 texts); `run/` = results | preregistered; primary test failed |
@@ -28,13 +28,14 @@ Models: Qwen3-8B, Llama-3.1-8B-Instruct, Mistral-Nemo-Instruct-2407, at the revi
 | [`v17_phase6/`](v17_phase6/) | Causal push along the "unknown" direction, 59 random directions, YES−NO direction; protocol, notebook, `run/` results, `drive/` per-text probabilities and directions | preregistered |
 | [`v18_phase6b/`](v18_phase6b/) | Push along the part of the "unknown" direction orthogonal to YES−NO, and along unknown−YES and unknown−NO; `run/` results | confirmatory, decided after v17 |
 | [`audit_v15_cpu/`](audit_v15_cpu/) | Independent CPU audit of the v15 activations: integrity, replication, new frozen-probe H4 test | post-hoc audit |
+| [`a1_behaviour_proposal/`](a1_behaviour_proposal/) | A1: behavioural pilot on the conjunction with B false (12 families, 2 instructions, 3 models), with an audit of v10–v11.9; prepared and tested on CPU with simulated answers; no run results in these files | proposal |
+| [`data_archive/`](data_archive/) | Colab notebooks that archive the Drive folders (vectors, blocks, complete ZIPs) to a private Hugging Face dataset, or to a Zenodo draft | tool |
 | [`posthoc/`](posthoc/) | Script that recomputes every post-hoc number in the status report from the files above | post-hoc, exploratory |
 
 ## What is not here
 
-- **Activation vectors** (about 6.4 GB for v15, plus v16): they stay on the owner's Google Drive. Their SHA-256 values are in each run's `SHA256.json`, and the CPU audit verified all 72 v15 blocks against them.
+- **Activation vectors and per-item blocks** of all runs are **not in this repository**: they are archived in the Hugging Face dataset [Simo76/indetbench-geometry-archive](https://huggingface.co/datasets/Simo76/indetbench-geometry-archive), DOI [10.57967/hf/12630](https://doi.org/10.57967/hf/12630) (revision `a738aee`, 21 December 2026; CC-BY-4.0 for the author's material). It holds 34 ZIP archives (26.1 GB compressed; 36.2 GB of original files: every Drive folder of v10–v18 and of the November 2026 runs, with v11.9 and v12.1 split into parts) and `MANIFEST_SHA256.json`, which gives for each archive its SHA-256, size, original Drive folder and contents. They were uploaded by [`data_archive/IndetBench_HF_Archivio_Colab.ipynb`](data_archive/IndetBench_HF_Archivio_Colab.ipynb), which checked every archive against the SHA-256 reported by the Hub. A Zenodo version of the notebook is kept in the same folder: Zenodo refused uploads from Colab (HTTP 403, "unusual traffic"), so it can only be used from another machine. The per-file SHA-256 values are also in each run's `SHA256.json`, and the CPU audit verified all 72 v15 blocks against them.
 - **Model weights**: not distributed; the revisions are pinned.
-- **Large files of v10–v12** (over 5 MB: per-layer tables, token lists, some stimulus tables): listed with their size and SHA-256 in [`EXCLUDED_LARGE_FILES_v10_v12.json`](EXCLUDED_LARGE_FILES_v10_v12.json); they stay in the original ZIP archives on the owner's Google Drive. Activation vectors of v10–v12 also stay there.
 - **v11.1 and v11.6 result archives:** not included; their notebooks keep the printed results.
 - **Exploratory notebooks without results** (`Sillogismi_Geometria_Layer` v1–v2, `IndetBench_SVD_Colab`): left out by the owner's decision.
 
