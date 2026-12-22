@@ -24,7 +24,7 @@ Use `--model-key qwen` for Qwen3 (thinking off, as in the original runs) and a 4
 
 ## Main results
 
-W = share of pairs in which C scores above B, averaged within stories (ties count one half).
+W = share of pairs in which C scores above B, averaged within stories (ties count one half). "Preregistered" means that the protocol was approved by the owner before the run; the protocols were added to this repository after the runs and were not deposited in a public registry, so their timing cannot be verified externally ([Protocol](docs/PROTOCOL.md)).
 
 | Setting | Model | W of p(UNKNOWN) [95% CI] | Status |
 |---|---|---|---|

@@ -2,9 +2,12 @@
 
 This is the official status of the IndetBench geometry track (v10–v18) on 20 December 2026, as approved by the owner. Data, notebooks, protocols and the post-hoc script are in [`geometry_track/`](../geometry_track/README.md).
 
+> **Correction of 22 December 2026 (labels, interpretation and disclosure only; no number changed).** (1) H3 (§7) passed its own test, but the joint reading rule of the v15 protocol, which was not cited here, forbids reading it as a preserved signature of indeterminacy, because H1b failed. Its novelty label is withdrawn. (2) v18 (§10) is relabelled from *confirmatory* to *exploratory*: it reuses the texts and the random directions of v17, and one of its margins was chosen after v17. (3) The meaning and limits of *preregistered* on this page are now stated below. The run files keep their original wording.
+
 **How to read it.**
 
 - **Status** distinguishes *confirmed* results (preregistered rule passed), *negative* results (preregistered rule failed, or no evidence found) and *exploratory* observations (decided after seeing the data; to be confirmed independently).
+- **Preregistered** on this page means that the protocol was fixed before the run according to the project's own records (dates in the protocol files, SHA-256 checked by the notebooks). It was **not** deposited in a public registry, and its timing **cannot be verified externally**: the protocols and results of v10–v18 were added to this repository together, on 20 December 2026, after the runs (for example, v15 ran on 19 December), and no git tag was created. This departs from the rule in [PROTOCOL.md](PROTOCOL.md) that a protocol is committed and tagged before its run.
 - **Novelty** is one of *new* (not found in the works we searched), *partly new* (an extension of known results to a new setting) or *known*. It comes from a **targeted, non-systematic search**; a systematic review is still to be done, so a "new" label may fall.
 - Sources marked **(not read in full)** were consulted only through their abstract or an automatic summary of the page. Read them in full before citing them for a specific claim.
 - Activation vectors and complete run archives: Hugging Face dataset [Simo76/indetbench-geometry-archive](https://huggingface.co/datasets/Simo76/indetbench-geometry-archive), DOI [10.57967/hf/12630](https://doi.org/10.57967/hf/12630).
@@ -89,7 +92,7 @@ The risk that probes read format or wording instead of reasoning is documented (
 | H1a: the six syllogistic forms are decodable | **confirmed** | accuracy 0.82 / 0.88 / 0.81 (chance 0.17) | partly new: logical structure has been probed before ([Manigrasso et al. 2024](https://doi.org/10.1007/978-3-031-71167-1_14) (not read in full); [Sudheendra & Srivastava 2026](https://doi.org/10.48550/arXiv.2609.02438) (not read in full), valid/invalid only) |
 | H1b: an abstract axis common to the forms | **negative** (v15 one direction only; v16 confirmation: primary test failed, AUC 0.55 / 0.58 / 0.56) | | — |
 | H2: the fingerprint is kept from one to three steps | **negative** | within depth 0.97–0.99 (1), 0.66–0.78 (2), 0.46–0.58 (3); transfer 1→3 ≈ 0.5 | known pattern: limits of latent multi-step reasoning ([Yang et al. 2024](https://doi.org/10.18653/v1/2024.acl-long.550); [Biran et al. 2024](https://doi.org/10.18653/v1/2024.emnlp-main.781)) |
-| H3: the probe transfers when the order of the premises changes | **confirmed** | 0.76 / 0.72 / 0.70 | new: behaviour is known to depend strongly on premise order, with accuracy drops above 30% in deductive tasks ([Chen et al. 2024](https://doi.org/10.48550/arXiv.2402.08939)); an internal signature robust to order was not found in the works searched |
+| H3: the probe transfers when the order of the premises changes | **test passed; possibly lexical** (joint reading rule, see notes) | 0.76 / 0.72 / 0.70 | not claimed: the transfer cannot be attributed to logic. Context: behaviour is known to depend strongly on premise order, with accuracy drops above 30% in deductive tasks ([Chen et al. 2024](https://doi.org/10.48550/arXiv.2402.08939)) |
 | H4: the signal emerges at the sentence that closes the chain | **protocol passed** | r = 0: 0.73–0.75; r = −1: ≈ 0.50 | new (not found) |
 | Logical specificity of H4, beyond wording | **partial** (exploratory) | closing sentence = plain fact: 0.71 / 0.72 / 0.71, 95% CI 0.67–0.76; r = −1 ≈ 0.48–0.53, CIs include 0.5; closing sentence = rule: 0.85 / 0.81 / 0.83 | — |
 | Robustness to token length | **confirmed** (post-hoc control) | H0 0.81 / 0.78 / 0.84; H3 0.76 / 0.72 / 0.69 | — |
@@ -97,6 +100,7 @@ The risk that probes read format or wording instead of reasoning is documented (
 **Notes.**
 
 - Recognising a syllogistic *form* is not the same as identifying each single syllogism uniquely (see §4).
+- **Joint reading rule for H2 and H3** (`protocollo_v15B.json`, field `lettura_congiunta`, added before the run): a signature of indeterminacy that is preserved may be claimed only if H1b passes together with H2 or H3; if H2 or H3 passes without H1b, the signal may be lexical. H1b failed in v15 and again in v16, and H2 failed. H3 therefore shows that the probe transfers from forward to mixed premise order, **not** that a logical signature of indeterminacy is robust to order.
 - Transfer of the probe across orders does not imply that the geometries are identical.
 - **H4 in the CPU audit.** The audit's stricter test with a frozen probe and separate families gives 0.92 / 0.88 / 0.85 at r = 0 (p = 0.0012 after Holm correction) but **does not pass its own criterion**. At r = −1 the score is *below* chance (0.42 / 0.41 / 0.43; 98.3% CI entirely below 0.48); the criterion required it to stay within 0.45–0.55. This test removes the position of the sentence and its type (fact, link or rule), but not its content, which the original analysis removes by centring across the texts that read the same sentence. The audit does not overturn the original result. The interpretation of H4 remains partly open.
 
@@ -116,7 +120,9 @@ The risk that probes read format or wording instead of reasoning is documented (
 - H6c failed: the effect is **not separated** from the YES/NO axis, because pushing from YES towards NO raises UNKNOWN as much.
 - **Novelty: partly new.** Activation steering is a known tool ([Turner et al. 2023](https://doi.org/10.48550/arXiv.2308.10248) (not read in full); [Rimsky et al. 2024](https://doi.org/10.18653/v1/2024.acl-long.828) (not read in full); [Arditi et al. 2024](https://doi.org/10.48550/arXiv.2406.11717) (not read in full)), and steering abstention has been shown for unanswerable questions ([Lavi et al. 2026](https://doi.org/10.18653/v1/2026.eacl-long.29); [Lim et al. 2026](https://doi.org/10.48550/arXiv.2611.35741) (not read in full)). New here: logical deduction.
 
-## 10. Separation from polarity (v18, confirmatory, decided after v17)
+## 10. Separation from polarity (v18, exploratory, designed after seeing v17)
+
+**Why exploratory.** The protocol was written after v17 and its post-hoc analysis. v18 uses the same 576 texts and 36 families, the same activations and the same 59 random directions as v17. The ±0.5 margin of H7c was chosen after seeing v17. The protocol file calls the experiment "confermativo"; that label is not kept here. Directions are cross-fitted between the two halves of the families, which limits circularity but does not replace new data.
 
 The component of the "unknown" direction shared with YES−NO was removed. The push was then applied along the remainder, at the same length as the random directions.
 
@@ -126,10 +132,12 @@ The component of the "unknown" direction shared with YES−NO was removed. The p
 | Llama | not detected: −0.03 |
 | Mistral | not detected: +0.00 |
 
-- **Qwen** formally passes H7a–c. The ±0.5 margin of H7c was chosen after seeing v17.
+- **Qwen** meets the criteria H7a–c, H7c narrowly: the YES/NO shift is +0.292, 98.33% CI [0.096, 0.489], against the ±0.5 margin. The interval excludes 0, so a shift along YES/NO remains.
+- p = 0.0167 for H7a and H7b is the minimum possible with 59 random directions. These are isotropic; directions matched to the covariance of the activations would be a stricter control and were not run.
+- **Llama and Mistral** fail H7a and H7b: no residual effect was detected beyond the random directions.
 - The YES/NO shift differs by subgroup in Qwen: +0.04 on YES texts and +0.55 on NO texts. The interference with polarity is therefore not absent.
-- This is a **candidate** for a separable abstention component, not a demonstration of functional independence.
-- **Novelty: new (not found).**
+- This is a **candidate** in one model for a separable abstention component, not a demonstration of functional independence. It needs confirmation on new text families, with a protocol deposited before the run.
+- **Novelty: partly new at most.** Separate, linearly decodable directions for solvability knowledge and its verbalisation, with steering of abstention, have been reported for mathematical problems ([Xiros et al. 2026](https://doi.org/10.48550/arXiv.2607.05013) (not read in full)). New here, as far as we found: syllogistic deduction and the removal of the YES/NO component.
 
 ## 11. Exploratory phenomena to develop (post-hoc; to be confirmed independently)
 
@@ -163,7 +171,8 @@ The component of the "unknown" direction shared with YES−NO was removed. The p
 | Mathematical law of composition | to be tested (separate line) |
 | Reversibility of composition | to be tested |
 | Causal modulation of the UNKNOWN propensity | verified |
-| Causality independent of polarity | partial (Qwen only, candidate) |
+| Causality independent of polarity | exploratory (candidate in Qwen only; not detected in Llama and Mistral) |
+| Signature of indeterminacy preserved across premise orders | not demonstrated (H3 passed, H1b failed: possibly lexical) |
 | Generalisation across models | partial |
 | Novelty with respect to the literature | to be verified with a systematic review |
 
@@ -178,4 +187,4 @@ Phase 5 of the v15 plan (constant answer) is excluded: after the v16 belief chec
 
 ## References
 
-Full entries in [REFERENCES.bib](REFERENCES.bib). Keys of the entries cited here: `tafjord2021proofwriter`, `han2024folio`, `hewitt2019controltasks`, `marks2024geometry`, `sahoo2026probesformat`, `slobodkin2023curious`, `lavi2026unanswerability`, `manigrasso2024probing`, `sudheendra2026decodability`, `yang2024latentmultihop`, `biran2024hopping`, `chen2024premiseorder`, `orgad2025llmsknowmore`, `gekhman2025insideout`, `turner2023actadd`, `rimsky2024caa`, `arditi2024refusal`, `lim2026abstention`, `joad2026refusal`, `savcisens2025trilemma`, `schouten2024truthvalue`. Bibliographic data were checked on 20 December 2026 against Crossref (published papers) and the arXiv API (preprints).
+Full entries in [REFERENCES.bib](REFERENCES.bib). Keys of the entries cited here: `tafjord2021proofwriter`, `han2024folio`, `hewitt2019controltasks`, `marks2024geometry`, `sahoo2026probesformat`, `slobodkin2023curious`, `lavi2026unanswerability`, `manigrasso2024probing`, `sudheendra2026decodability`, `yang2024latentmultihop`, `biran2024hopping`, `chen2024premiseorder`, `orgad2025llmsknowmore`, `gekhman2025insideout`, `turner2023actadd`, `rimsky2024caa`, `arditi2024refusal`, `lim2026abstention`, `joad2026refusal`, `savcisens2025trilemma`, `schouten2024truthvalue`, `xiros2026solvability`. Bibliographic data were checked on 20 December 2026 against Crossref (published papers) and the arXiv API (preprints); `xiros2026solvability` was added on 22 December 2026 from its arXiv abstract page.
