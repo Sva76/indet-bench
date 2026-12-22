@@ -8,7 +8,7 @@ This page states what the research behind IndetBench has shown, what it has not 
 |---|---|---|
 | Models | Qwen3-8B, Mistral-Nemo-Instruct-2407, OLMo-2-1124-7B-Instruct, Llama-3.1-8B-Instruct (7–12B), pinned revisions in [`hf_revisions_verified.json`](../research_originals/hf_revisions_verified.json) | SmolLM2-360M, SmolLM2-1.7B, Qwen2.5-0.5B, Qwen2.5-1.5B, OLMo-2-0425-1B, TinyLlama-1.1B (all Instruct/Chat) |
 | Data | Frozen logic stories (Tests U/U2/M, 800 B/C pairs per format) and synthetic passages (Test C, 600 + 200 pairs) | New 240-pair set `data/smol_stat_v01_frozen.jsonl`, created on 13 Nov, not yet human-reviewed |
-| Protocols | Preregistered, owner-approved before each run | Preregistration written minutes before the run |
+| Protocols | Preregistered, owner-approved before each run (added to this repository after the runs; timing not externally verifiable) | Preregistration written minutes before the run |
 | Status | Completed and reported; numeric results reproduced from archives with 0 differences | Exploratory; one model evaluable under the competence rule |
 
 The two must not be merged into one conclusion.

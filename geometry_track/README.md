@@ -6,6 +6,8 @@ The scientific status, point by point, with what is new, partly new or already k
 
 Models: Qwen3-8B, Llama-3.1-8B-Instruct, Mistral-Nemo-Instruct-2407, at the revisions pinned in each run's `revisioni.json` (v11–v12.1 used Qwen3-8B only). All runs were executed by the owner on Google Colab (A100). The v13–v18 notebooks were first tested on CPU with small stand-in models.
 
+**Preregistration.** In the table below, "preregistered" means that the protocol was fixed before the run according to the project's own records. The protocols of v10–v18 were added to this repository on 20 December 2026, after the runs, without a git tag or a public registry entry, so their timing cannot be verified externally.
+
 ## Contents
 
 | Folder | What it is | Type |
@@ -26,7 +28,7 @@ Models: Qwen3-8B, Llama-3.1-8B-Instruct, Mistral-Nemo-Instruct-2407, at the revi
 | [`v16_H1b_confirmation/`](v16_H1b_confirmation/) | Confirmation of H1b with new sentence pairs (1,944 texts); `run/` = results | preregistered; primary test failed |
 | [`v16_belief_check/`](v16_belief_check/) | Does the probe follow the model's own answer or the logic? Notebook and outputs | post-hoc, exploratory |
 | [`v17_phase6/`](v17_phase6/) | Causal push along the "unknown" direction, 59 random directions, YES−NO direction; protocol, notebook, `run/` results, `drive/` per-text probabilities and directions | preregistered |
-| [`v18_phase6b/`](v18_phase6b/) | Push along the part of the "unknown" direction orthogonal to YES−NO, and along unknown−YES and unknown−NO; `run/` results | confirmatory, decided after v17 |
+| [`v18_phase6b/`](v18_phase6b/) | Push along the part of the "unknown" direction orthogonal to YES−NO, and along unknown−YES and unknown−NO; `run/` results | exploratory, designed after v17 on the same texts |
 | [`audit_v15_cpu/`](audit_v15_cpu/) | Independent CPU audit of the v15 activations: integrity, replication, new frozen-probe H4 test | post-hoc audit |
 | [`a1_behaviour_proposal/`](a1_behaviour_proposal/) | A1: behavioural pilot on the conjunction with B false (12 families, 2 instructions, 3 models), with an audit of v10–v11.9; prepared and tested on CPU with simulated answers; no run results in these files | proposal |
 | [`data_archive/`](data_archive/) | Colab notebooks that archive the Drive folders (vectors, blocks, complete ZIPs) to a private Hugging Face dataset, or to a Zenodo draft | tool |

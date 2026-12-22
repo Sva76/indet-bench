@@ -59,6 +59,7 @@ Descriptive only, never deciding: W by family, variant, position; accuracy on B 
 
 - Tests U, U2, M and C were run under protocols approved by the owner before each run. The protocols carry their dates in the text. They were added to this repository on 13–14 November 2026, after the runs, so their timing cannot be verified externally from the repository history.
 - From 15 November 2026, a new protocol is committed, and tagged, **before** the run it governs; analyses added after the data are labelled post hoc.
+- **Departure from this rule (recorded 22 December 2026).** The geometry track (v10–v18) did not follow it: its protocols were added to this repository on 20 December 2026, after the runs, and were not tagged. Their timing rests on the project's own records and cannot be verified externally from the repository history. No git tag exists in the repository as of 22 December 2026.
 
 ## 8. Open points
 
