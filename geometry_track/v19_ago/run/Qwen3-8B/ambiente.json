@@ -1,0 +1,16 @@
+{
+ "modello": "Qwen3-8B",
+ "revisione": "b968826d9c46dd6066d109eabc6255188de91218",
+ "fase": "pilota",
+ "protocollo": {
+  "repo": "Sva76/indet-bench",
+  "commit": "257b591cc18a437f9728f64a26ec4829baa9642a",
+  "data": "2026-12-23T09:07:46Z"
+ },
+ "impronta": "059e5c426b93be26e89a19d03baeb3fa86813659881dabc0fc32d579de1504ea",
+ "gpu": "NVIDIA A100-SXM4-40GB",
+ "torch": "2.14.1+cu130",
+ "transformers": "5.24.1",
+ "tokenizers": "0.23.3",
+ "numpy": "2.4.6"
+}

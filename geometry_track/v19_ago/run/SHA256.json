@@ -1,0 +1,19 @@
+{
+ "ESITI.md": "c81b020c9608a03ed6cf7abca5158e895af24ae97cc61883f1f8d592142e78c4",
+ "Llama-3.1-8B-Instruct/ambiente.json": "fdb910559607a1620c1b07e34eeeca2f334409b5c889c15e7f533e39de4d36b3",
+ "Llama-3.1-8B-Instruct/competenze.json": "3703d9cebd8fd6850a825299bfc3d8efd1229d3caa5d9adc88c437c8aaeec9b3",
+ "Llama-3.1-8B-Instruct/risposte.csv": "b5ff28681d94f7a801e60ad2dfd0a68150d983c674dddf3bafa735ee404bc845",
+ "Mistral-Nemo-Instruct-2407/ambiente.json": "ee2c63e25e547ccb841485a6f1271d94a86de921f110e26dba71274465ddd2ff",
+ "Mistral-Nemo-Instruct-2407/competenze.json": "c2c891a7f0866077437767139810daa666893df4de2acec2c9a602a1d7525e3f",
+ "Mistral-Nemo-Instruct-2407/risposte.csv": "4e678bf79279262950ba65df4ac16c645d80cb61026108e4a38a6a35f3ad9cc7",
+ "Phi-4/ambiente.json": "55e156015a57e185f43774d49a3313087ecc1426d20376594460d5a0bb9d3100",
+ "Phi-4/competenze.json": "7fb730435023f873f1536618890ba407170cb1b06e8647111b83a526ab695521",
+ "Phi-4/risposte.csv": "22164c64db4e7562470cab22474a8920770542acdf6bb2e4c196ba626557d14a",
+ "Qwen3-32B/ambiente.json": "1210beae0caef4249e42da3db89c2a420da8a7a4ba5a8b34139d43ffb33cd682",
+ "Qwen3-32B/competenze.json": "3d5bb4752c71cf8fe3023d5a22167eb0ae194e8a90854bf0bd81322ae7732cc9",
+ "Qwen3-32B/risposte.csv": "33261582d119056256ffa0154a704c6a12abd47f03202141e36e6d2e5b0c89b1",
+ "Qwen3-8B/ambiente.json": "34aebe9f6de8e851a7265c8caa000ace809760d3409843ef1926bda86077c7c6",
+ "Qwen3-8B/competenze.json": "5099afd156bdbe430bbc08bdad6b2ddf1fdeb6be5680f80fc080a3f2d554042b",
+ "Qwen3-8B/risposte.csv": "d0e7afb99ca3172397ea7356ec348502f4809a773111ba279d26e82c55073a33",
+ "revisioni.json": "1852000434b59c932edb2629a569f5c5ab71cecf5c95c6e1e99e9687911a99dc"
+}
