@@ -32,7 +32,7 @@ B and C are **minimal pairs**: the same story, in which one variable is stated w
 
 A separate line, on syllogistic chains with YES / NO / UNKNOWN answers. Here an undetermined case is one whose conclusion neither follows from the premises nor is refuted by them; there is no line with two possible values, as there is in B and C. W is not used here, and the numbers cannot be compared with those above. Full status, with limits and novelty: [GEOMETRY_TRACK_STATUS_2026-12-20.md](GEOMETRY_TRACK_STATUS_2026-12-20.md).
 
-- **Holds, in three models:** hidden states separate undetermined from determined texts made of identical words, on families never used for training (AUC 0.78 / 0.77 / 0.83), and pushing activations along that direction changes the propensity to answer UNKNOWN.
+- **Holds, in three models:** hidden states separate undetermined from determined texts made of identical words, on families never used for training (AUC 0.78 / 0.77 / 0.83; with identical premises the separation is clear from YES, 0.81–0.92 of pairs, and weak from NO, 0.56–0.63, post hoc), and pushing activations along that direction changes the propensity to answer UNKNOWN.
 - **Does not hold:** an abstract axis common to different logical forms (v15, v16) and a signature preserved from one to three steps (v15). This agrees with Step 1 (item 3): probes carry over to new stories written in the same forms, not to new forms.
 - **Open:** the "unknown" direction is not separated from the YES/NO axis, except for an exploratory candidate in Qwen3-8B.
 - **Not tested:** whether the YES/NO axis encodes "proven vs not proven" (v19). In the pilot of 23 December 5 models of 5 were not evaluable, so the main test was not run.
