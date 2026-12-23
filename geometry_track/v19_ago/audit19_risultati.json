@@ -1,0 +1,52 @@
+{
+ "testi": {
+  "pilota": 768,
+  "principale": 4608
+ },
+ "id_unici": true,
+ "testi_unici": true,
+ "etichette_confermate_dal_testo": "5376/5376",
+ "gruppi_di_4_premesse": 1344,
+ "stessa_domanda_nei_4": true,
+ "stesse_parole_nei_4": true,
+ "stesse_premesse_per_domande_diverse": true,
+ "parole_nuove_gia_usate_v10_v15": [],
+ "bersagli_e_proprieta_in_una_sola_famiglia": true,
+ "attese_principale": {
+  "verifica": {
+   "YES": 768,
+   "NO": 768,
+   "UNKNOWN": 1536
+  },
+  "decidibile": {
+   "YES": 768,
+   "NO": 768
+  }
+ },
+ "posto_regola_raggiunta": {
+  "F": {
+   "0": 24,
+   "1": 24,
+   "2": 24,
+   "3": 24
+  },
+  "T": {
+   "0": 24,
+   "1": 24,
+   "2": 24,
+   "3": 24
+  },
+  "Ue": {
+   "0": 24,
+   "1": 24,
+   "2": 24,
+   "3": 24
+  },
+  "Un": {
+   "0": 24,
+   "1": 24,
+   "2": 24,
+   "3": 24
+  }
+ }
+}

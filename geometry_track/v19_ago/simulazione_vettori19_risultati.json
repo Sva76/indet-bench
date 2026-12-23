@@ -1,0 +1,52 @@
+{
+ "forza 3.0": {
+  "capisce il not": {
+   "stesso verso": 100
+  },
+  "ignora il not": {
+   "verso opposto": 100
+  },
+  "due direzioni": {
+   "perpendicolari": 100
+  },
+  "si gira lungo gli strati: primo": {
+   "verso opposto": 100
+  },
+  "si gira lungo gli strati: ultimo": {
+   "stesso verso": 100
+  },
+  "nessun segnale": {
+   "instabile": 100
+  }
+ },
+ "forza 1.5": {
+  "capisce il not": {
+   "stesso verso": 71,
+   "instabile": 9,
+   "inconcludente": 20
+  },
+  "ignora il not": {
+   "verso opposto": 70,
+   "inconcludente": 28,
+   "instabile": 2
+  },
+  "due direzioni": {
+   "inconcludente": 77,
+   "perpendicolari": 16,
+   "instabile": 7
+  },
+  "si gira lungo gli strati: primo": {
+   "verso opposto": 71,
+   "inconcludente": 24,
+   "instabile": 5
+  },
+  "si gira lungo gli strati: ultimo": {
+   "stesso verso": 67,
+   "inconcludente": 28,
+   "instabile": 5
+  },
+  "nessun segnale": {
+   "instabile": 100
+  }
+ }
+}

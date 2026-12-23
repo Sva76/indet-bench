@@ -1,0 +1,625 @@
+{
+ "magnete dimostrato/non dimostrato | forza 3.0": {
+  "D0": {
+   "ago presente": 100
+  },
+  "H1": {
+   "passa": 100
+  },
+  "H2": {
+   "passa": 100
+  },
+  "H3": {
+   "passa": 100
+  },
+  "H4": {
+   "passa": 100
+  },
+  "magnete": {
+   "SI": 100
+  }
+ },
+ "segue la risposta YES | forza 3.0": {
+  "D0": {
+   "ago presente": 100
+  },
+  "H1": {
+   "passa": 100
+  },
+  "H2": {
+   "passa": 100
+  },
+  "H3": {
+   "fallisce": 88,
+   "inconcludente": 12
+  },
+  "H4": {
+   "passa": 100
+  },
+  "magnete": {
+   "NO/NON DIMOSTRATO": 100
+  }
+ },
+ "segue la verita' della proprieta' (ignora 'not') | forza 3.0": {
+  "D0": {
+   "ago presente": 100
+  },
+  "H1": {
+   "contrario": 100
+  },
+  "H2": {
+   "non letta": 100
+  },
+  "H3": {
+   "passa": 100
+  },
+  "H4": {
+   "non passa": 100
+  },
+  "magnete": {
+   "NO/NON DIMOSTRATO": 100
+  }
+ },
+ "solo parola della regola | forza 3.0": {
+  "D0": {
+   "nessun ago": 91,
+   "ago presente": 9
+  },
+  "H1": {
+   "non letta": 91,
+   "inconcludente": 9
+  },
+  "H2": {
+   "non letta": 100
+  },
+  "H3": {
+   "non letta": 91,
+   "inconcludente": 9
+  },
+  "H4": {
+   "non letta": 91,
+   "non passa": 9
+  },
+  "magnete": {
+   "non letta": 91,
+   "NO/NON DIMOSTRATO": 9
+  }
+ },
+ "ignoto a meta' | forza 3.0": {
+  "D0": {
+   "ago presente": 100
+  },
+  "H1": {
+   "passa": 100
+  },
+  "H2": {
+   "inconcludente": 97,
+   "fallisce": 3
+  },
+  "H3": {
+   "passa": 100
+  },
+  "H4": {
+   "non passa": 100
+  },
+  "magnete": {
+   "NO/NON DIMOSTRATO": 100
+  }
+ },
+ "ignoto dalla parte del YES | forza 3.0": {
+  "D0": {
+   "ago presente": 100
+  },
+  "H1": {
+   "passa": 100
+  },
+  "H2": {
+   "fallisce": 100
+  },
+  "H3": {
+   "passa": 100
+  },
+  "H4": {
+   "non passa": 100
+  },
+  "magnete": {
+   "NO/NON DIMOSTRATO": 100
+  }
+ },
+ "magnete solo nella struttura S1 | forza 3.0": {
+  "D0": {
+   "ago presente": 100
+  },
+  "H1": {
+   "passa": 100
+  },
+  "H2": {
+   "passa": 100
+  },
+  "H3": {
+   "passa": 100
+  },
+  "H4": {
+   "fallisce": 96,
+   "non passa": 4
+  },
+  "magnete": {
+   "NO/NON DIMOSTRATO": 100
+  }
+ },
+ "meta' stato, meta' risposta | forza 3.0": {
+  "D0": {
+   "ago presente": 100
+  },
+  "H1": {
+   "passa": 100
+  },
+  "H2": {
+   "passa": 100
+  },
+  "H3": {
+   "passa": 94,
+   "inconcludente": 6
+  },
+  "H4": {
+   "passa": 100
+  },
+  "magnete": {
+   "SI": 94,
+   "NO/NON DIMOSTRATO": 6
+  }
+ },
+ "nessun segnale | forza 3.0": {
+  "D0": {
+   "nessun ago": 96,
+   "ago presente": 4
+  },
+  "H1": {
+   "non letta": 96,
+   "inconcludente": 4
+  },
+  "H2": {
+   "non letta": 100
+  },
+  "H3": {
+   "non letta": 96,
+   "inconcludente": 4
+  },
+  "H4": {
+   "non letta": 96,
+   "non passa": 4
+  },
+  "magnete": {
+   "non letta": 96,
+   "NO/NON DIMOSTRATO": 4
+  }
+ },
+ "magnete dimostrato/non dimostrato | forza 2.0": {
+  "D0": {
+   "ago presente": 100
+  },
+  "H1": {
+   "passa": 100
+  },
+  "H2": {
+   "passa": 100
+  },
+  "H3": {
+   "passa": 100
+  },
+  "H4": {
+   "passa": 100
+  },
+  "magnete": {
+   "SI": 100
+  }
+ },
+ "segue la risposta YES | forza 2.0": {
+  "D0": {
+   "ago presente": 100
+  },
+  "H1": {
+   "passa": 100
+  },
+  "H2": {
+   "passa": 100
+  },
+  "H3": {
+   "inconcludente": 89,
+   "fallisce": 11
+  },
+  "H4": {
+   "passa": 100
+  },
+  "magnete": {
+   "NO/NON DIMOSTRATO": 100
+  }
+ },
+ "segue la verita' della proprieta' (ignora 'not') | forza 2.0": {
+  "D0": {
+   "ago presente": 100
+  },
+  "H1": {
+   "contrario": 100
+  },
+  "H2": {
+   "non letta": 100
+  },
+  "H3": {
+   "passa": 100
+  },
+  "H4": {
+   "non passa": 100
+  },
+  "magnete": {
+   "NO/NON DIMOSTRATO": 100
+  }
+ },
+ "solo parola della regola | forza 2.0": {
+  "D0": {
+   "ago presente": 9,
+   "nessun ago": 91
+  },
+  "H1": {
+   "inconcludente": 9,
+   "non letta": 91
+  },
+  "H2": {
+   "non letta": 100
+  },
+  "H3": {
+   "inconcludente": 9,
+   "non letta": 91
+  },
+  "H4": {
+   "non passa": 9,
+   "non letta": 91
+  },
+  "magnete": {
+   "NO/NON DIMOSTRATO": 9,
+   "non letta": 91
+  }
+ },
+ "ignoto a meta' | forza 2.0": {
+  "D0": {
+   "ago presente": 100
+  },
+  "H1": {
+   "passa": 100
+  },
+  "H2": {
+   "inconcludente": 99,
+   "fallisce": 1
+  },
+  "H3": {
+   "passa": 100
+  },
+  "H4": {
+   "non passa": 100
+  },
+  "magnete": {
+   "NO/NON DIMOSTRATO": 100
+  }
+ },
+ "ignoto dalla parte del YES | forza 2.0": {
+  "D0": {
+   "ago presente": 100
+  },
+  "H1": {
+   "passa": 100
+  },
+  "H2": {
+   "fallisce": 100
+  },
+  "H3": {
+   "passa": 100
+  },
+  "H4": {
+   "non passa": 100
+  },
+  "magnete": {
+   "NO/NON DIMOSTRATO": 100
+  }
+ },
+ "magnete solo nella struttura S1 | forza 2.0": {
+  "D0": {
+   "ago presente": 100
+  },
+  "H1": {
+   "passa": 100
+  },
+  "H2": {
+   "passa": 100
+  },
+  "H3": {
+   "passa": 100
+  },
+  "H4": {
+   "fallisce": 46,
+   "non passa": 54
+  },
+  "magnete": {
+   "NO/NON DIMOSTRATO": 100
+  }
+ },
+ "meta' stato, meta' risposta | forza 2.0": {
+  "D0": {
+   "ago presente": 100
+  },
+  "H1": {
+   "passa": 100
+  },
+  "H2": {
+   "passa": 100
+  },
+  "H3": {
+   "inconcludente": 56,
+   "passa": 44
+  },
+  "H4": {
+   "passa": 100
+  },
+  "magnete": {
+   "NO/NON DIMOSTRATO": 56,
+   "SI": 44
+  }
+ },
+ "nessun segnale | forza 2.0": {
+  "D0": {
+   "nessun ago": 93,
+   "ago presente": 7
+  },
+  "H1": {
+   "non letta": 93,
+   "inconcludente": 7
+  },
+  "H2": {
+   "non letta": 100
+  },
+  "H3": {
+   "non letta": 93,
+   "inconcludente": 7
+  },
+  "H4": {
+   "non letta": 93,
+   "non passa": 7
+  },
+  "magnete": {
+   "non letta": 93,
+   "NO/NON DIMOSTRATO": 7
+  }
+ },
+ "magnete dimostrato/non dimostrato | forza 1.5": {
+  "D0": {
+   "ago presente": 100
+  },
+  "H1": {
+   "passa": 92,
+   "inconcludente": 8
+  },
+  "H2": {
+   "passa": 90,
+   "non letta": 8,
+   "inconcludente": 2
+  },
+  "H3": {
+   "passa": 95,
+   "inconcludente": 5
+  },
+  "H4": {
+   "passa": 89,
+   "non passa": 11
+  },
+  "magnete": {
+   "SI": 82,
+   "NO/NON DIMOSTRATO": 18
+  }
+ },
+ "segue la risposta YES | forza 1.5": {
+  "D0": {
+   "ago presente": 99,
+   "nessun ago": 1
+  },
+  "H1": {
+   "passa": 91,
+   "inconcludente": 8,
+   "non letta": 1
+  },
+  "H2": {
+   "passa": 91,
+   "non letta": 9
+  },
+  "H3": {
+   "inconcludente": 99,
+   "non letta": 1
+  },
+  "H4": {
+   "passa": 83,
+   "non passa": 16,
+   "non letta": 1
+  },
+  "magnete": {
+   "NO/NON DIMOSTRATO": 99,
+   "non letta": 1
+  }
+ },
+ "segue la verita' della proprieta' (ignora 'not') | forza 1.5": {
+  "D0": {
+   "ago presente": 100
+  },
+  "H1": {
+   "contrario": 95,
+   "inconcludente": 5
+  },
+  "H2": {
+   "non letta": 100
+  },
+  "H3": {
+   "passa": 95,
+   "inconcludente": 5
+  },
+  "H4": {
+   "non passa": 100
+  },
+  "magnete": {
+   "NO/NON DIMOSTRATO": 100
+  }
+ },
+ "solo parola della regola | forza 1.5": {
+  "D0": {
+   "nessun ago": 93,
+   "ago presente": 7
+  },
+  "H1": {
+   "non letta": 93,
+   "inconcludente": 7
+  },
+  "H2": {
+   "non letta": 100
+  },
+  "H3": {
+   "non letta": 93,
+   "inconcludente": 7
+  },
+  "H4": {
+   "non letta": 93,
+   "non passa": 7
+  },
+  "magnete": {
+   "non letta": 93,
+   "NO/NON DIMOSTRATO": 7
+  }
+ },
+ "ignoto a meta' | forza 1.5": {
+  "D0": {
+   "ago presente": 99,
+   "nessun ago": 1
+  },
+  "H1": {
+   "passa": 90,
+   "inconcludente": 9,
+   "non letta": 1
+  },
+  "H2": {
+   "inconcludente": 89,
+   "fallisce": 1,
+   "non letta": 10
+  },
+  "H3": {
+   "passa": 98,
+   "inconcludente": 1,
+   "non letta": 1
+  },
+  "H4": {
+   "non passa": 99,
+   "non letta": 1
+  },
+  "magnete": {
+   "NO/NON DIMOSTRATO": 99,
+   "non letta": 1
+  }
+ },
+ "ignoto dalla parte del YES | forza 1.5": {
+  "D0": {
+   "ago presente": 100
+  },
+  "H1": {
+   "passa": 94,
+   "inconcludente": 6
+  },
+  "H2": {
+   "fallisce": 94,
+   "non letta": 6
+  },
+  "H3": {
+   "passa": 93,
+   "inconcludente": 7
+  },
+  "H4": {
+   "non passa": 100
+  },
+  "magnete": {
+   "NO/NON DIMOSTRATO": 100
+  }
+ },
+ "magnete solo nella struttura S1 | forza 1.5": {
+  "D0": {
+   "ago presente": 100
+  },
+  "H1": {
+   "passa": 94,
+   "inconcludente": 6
+  },
+  "H2": {
+   "passa": 94,
+   "non letta": 6
+  },
+  "H3": {
+   "passa": 97,
+   "inconcludente": 3
+  },
+  "H4": {
+   "non passa": 79,
+   "fallisce": 21
+  },
+  "magnete": {
+   "NO/NON DIMOSTRATO": 100
+  }
+ },
+ "meta' stato, meta' risposta | forza 1.5": {
+  "D0": {
+   "ago presente": 99,
+   "nessun ago": 1
+  },
+  "H1": {
+   "passa": 91,
+   "inconcludente": 8,
+   "non letta": 1
+  },
+  "H2": {
+   "passa": 91,
+   "non letta": 9
+  },
+  "H3": {
+   "inconcludente": 83,
+   "passa": 16,
+   "non letta": 1
+  },
+  "H4": {
+   "passa": 82,
+   "non passa": 17,
+   "non letta": 1
+  },
+  "magnete": {
+   "NO/NON DIMOSTRATO": 85,
+   "SI": 14,
+   "non letta": 1
+  }
+ },
+ "nessun segnale | forza 1.5": {
+  "D0": {
+   "nessun ago": 94,
+   "ago presente": 6
+  },
+  "H1": {
+   "non letta": 94,
+   "inconcludente": 6
+  },
+  "H2": {
+   "non letta": 100
+  },
+  "H3": {
+   "non letta": 94,
+   "inconcludente": 6
+  },
+  "H4": {
+   "non letta": 94,
+   "non passa": 5,
+   "fallisce": 1
+  },
+  "magnete": {
+   "non letta": 94,
+   "NO/NON DIMOSTRATO": 6
+  }
+ }
+}
