@@ -58,6 +58,7 @@ Decise dopo aver visto i dati, descrittive, su 8 famiglie. Non sostituiscono il 
 | *decidibile*, frase falsa: giusta | 24/64 | 9/64 | 11/64 | 0/64 | 24/64 |
 
 - Phi-4 tratta quasi sempre l'ignoto come falso; Qwen3-32B lo fa nelle negate e in parte nelle affermative.
+- **L'ignoto segue il falso, non resta fermo** (Phi-4 e Qwen3-32B). Con «X è P» la risposta più frequente all'ignoto è NO (112/128 e 79/128), con «X non è P» è YES (119/128 e 124/128): la stessa coppia di risposte che i modelli danno quando P è falsa. È il comportamento dell'assunzione di mondo chiuso («non è dimostrato, quindi è falso»), un concetto noto in logica. **È il contrario della tabella delle previsioni** (§1 del protocollo), dove l'ignoto sta al polo NO in entrambi i versi. Vale per le risposte di due modelli: non dice dove sta l'ignoto nei vettori, che non sono stati letti. Negli altri tre modelli non si può leggere così: Mistral e Qwen3-8B rispondono quasi sempre YES alle negate anche quando è sbagliato, e Llama non mostra questo schema.
 - Mistral risponde YES a tutte le frasi negate, qualunque sia la risposta giusta.
 - La domanda *decidibile* non funziona come previsto sulle frasi false: i modelli rispondono spesso che non si può decidere.
 

@@ -1,0 +1,116 @@
+{
+ "Qwen3-8B": {
+  "probe_unknown_vs_YES": {
+   "share": 0.806,
+   "ci95": [
+    0.736,
+    0.868
+   ],
+   "pairs": 144,
+   "families": 36
+  },
+  "output_logodds_unknown_vs_YES": {
+   "share": 0.729,
+   "ci95": [
+    0.653,
+    0.799
+   ],
+   "pairs": 144,
+   "families": 36
+  },
+  "probe_unknown_vs_NO": {
+   "share": 0.625,
+   "ci95": [
+    0.569,
+    0.688
+   ],
+   "pairs": 144,
+   "families": 36
+  },
+  "output_logodds_unknown_vs_NO": {
+   "share": 0.535,
+   "ci95": [
+    0.472,
+    0.597
+   ],
+   "pairs": 144,
+   "families": 36
+  }
+ },
+ "Llama-3.1-8B-Instruct": {
+  "probe_unknown_vs_YES": {
+   "share": 0.84,
+   "ci95": [
+    0.785,
+    0.896
+   ],
+   "pairs": 144,
+   "families": 36
+  },
+  "output_logodds_unknown_vs_YES": {
+   "share": 0.729,
+   "ci95": [
+    0.674,
+    0.785
+   ],
+   "pairs": 144,
+   "families": 36
+  },
+  "probe_unknown_vs_NO": {
+   "share": 0.562,
+   "ci95": [
+    0.507,
+    0.618
+   ],
+   "pairs": 144,
+   "families": 36
+  },
+  "output_logodds_unknown_vs_NO": {
+   "share": 0.521,
+   "ci95": [
+    0.486,
+    0.556
+   ],
+   "pairs": 144,
+   "families": 36
+  }
+ },
+ "Mistral-Nemo-Instruct-2407": {
+  "probe_unknown_vs_YES": {
+   "share": 0.924,
+   "ci95": [
+    0.889,
+    0.958
+   ],
+   "pairs": 144,
+   "families": 36
+  },
+  "output_logodds_unknown_vs_YES": {
+   "share": 0.861,
+   "ci95": [
+    0.806,
+    0.91
+   ],
+   "pairs": 144,
+   "families": 36
+  },
+  "probe_unknown_vs_NO": {
+   "share": 0.576,
+   "ci95": [
+    0.528,
+    0.632
+   ],
+   "pairs": 144,
+   "families": 36
+  },
+  "output_logodds_unknown_vs_NO": {
+   "share": 0.542,
+   "ci95": [
+    0.493,
+    0.59
+   ],
+   "pairs": 144,
+   "families": 36
+  }
+ }
+}

@@ -6,7 +6,7 @@ The scientific status, point by point, with what is new, partly new or already k
 
 Models: Qwen3-8B, Llama-3.1-8B-Instruct, Mistral-Nemo-Instruct-2407, at the revisions pinned in each run's `revisioni.json` (v11–v12.1 used Qwen3-8B only). The v19 pilot adds Phi-4 and Qwen3-32B. All runs were executed by the owner on Google Colab (A100). The v13–v19 notebooks were first tested on CPU with small stand-in models.
 
-**Preregistration.** In the table below, "preregistered" means that the protocol was fixed before the run according to the project's own records. The protocols of v10–v18 were added to this repository on 20 December 2026, after the runs, without a git tag or a public registry entry, so their timing cannot be verified externally. **v19 is the exception:** its protocol, texts and code were published (commit `257b591`) and tagged (`v19-protocollo`) on 23 December 2026, before the pilot; the notebook refuses to start otherwise. The date rests on GitHub, in a repository managed by the author, which is weaker evidence than an independent registry.
+**Preregistration.** In the table below, "preregistered" means that the protocol was fixed before the run according to the project's own records. The protocols of v10–v18 were added to this repository on 20 December 2026, after the runs, without a git tag or a public registry entry, so their timing cannot be verified externally. **v19 is the exception:** its protocol, texts and code were published (commit `257b591`) and tagged (`v19-protocollo`) on 23 December 2026, before the pilot; the notebook refuses to start unless the same files are published on `main` (it does not check the tag). The date rests on GitHub, in a repository managed by the author, which is weaker evidence than an independent registry.
 
 The files of each run keep their original wording. Where they differ from the status page, the status page prevails (for example, the v18 files call the experiment confirmatory; it is exploratory).
 
@@ -35,7 +35,7 @@ The files of each run keep their original wording. Where they differ from the st
 | [`audit_v15_cpu/`](audit_v15_cpu/) | Independent CPU audit of the v15 activations: integrity, replication, new frozen-probe H4 test | post-hoc audit |
 | [`a1_behaviour_proposal/`](a1_behaviour_proposal/) | A1: behavioural pilot on the conjunction with B false (12 families, 2 instructions, 3 models), with an audit of v10–v11.9; prepared and tested on CPU with simulated answers; no run results in these files | proposal |
 | [`data_archive/`](data_archive/) | Colab notebooks that archive the Drive folders (vectors, blocks, complete ZIPs) to a Hugging Face dataset (created private, public since 21 December 2026), or to a Zenodo draft | tool |
-| [`posthoc/`](posthoc/) | Script that recomputes every post-hoc number in the status report from the files above | post-hoc, exploratory |
+| [`posthoc/`](posthoc/) | Scripts that recompute the post-hoc numbers of v10–v18 in the status report from the files above; `v15_identical_premises.py` compares UNKNOWN with YES and with NO at identical premises | post-hoc, exploratory |
 
 ## What is not here
 
@@ -47,7 +47,7 @@ The files of each run keep their original wording. Where they differ from the st
 
 ## How to verify
 
-- `python geometry_track/posthoc/posthoc_analyses.py` (CPU, a few minutes) recomputes the post-hoc numbers into `posthoc/posthoc_results.json`.
+- `python geometry_track/posthoc/posthoc_analyses.py` (CPU, a few minutes) recomputes the post-hoc numbers into `posthoc/posthoc_results.json`; `python geometry_track/posthoc/v15_identical_premises.py` (a few seconds) writes `posthoc/v15_identical_premises.json`.
 - Each Colab notebook checks the SHA-256 of its plan and protocol before running; plans are frozen in the CSV files listed above.
 - The v11.8, v11.9, v12.0 and v12.1 audit packages each contain a verification script (`verifica.py`; v11.8: `verifica_v118.py`; v12.1: `verifica_cpu.py` and `riesame.py`) that recomputes the tables from the original ZIP on CPU; see the `LEGGIMI.txt` in each package.
 - The CPU audit notebook re-reads the original vectors from Drive and compares 198 statistics with the original run (194 within 0.002; the other 4 are at chance level).
