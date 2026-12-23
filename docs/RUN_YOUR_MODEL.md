@@ -18,7 +18,9 @@ python -m indetbench.hf_runner --model-id Qwen/Qwen3-8B --revision YOUR_40_CHARA
 python -m indetbench --scores my_scores.csv --bootstrap 2000
 ```
 
-Replace YOUR_40_CHARACTER_COMMIT_SHA with a full immutable commit SHA from the model provider's revision history. Branch names such as `main` are not accepted; this also enables safe supply-chain auditing. The runner currently requires `safetensors` weights and refuses pickle-only models.\n\nFor restricted model repositories, obtain access from the model provider and set `HF_TOKEN` in your own environment (do not store it in the repository). The runner **requires** `--revision` to be a full 40-character commit SHA for every execution.
+Replace YOUR_40_CHARACTER_COMMIT_SHA with a full immutable commit SHA from the model provider's revision history. Branch names such as `main` are not accepted; this also enables safe supply-chain auditing. The runner currently requires `safetensors` weights and refuses pickle-only models.
+
+For restricted model repositories, obtain access from the model provider and set `HF_TOKEN` in your own environment (do not store it in the repository). The runner **requires** `--revision` to be a full 40-character commit SHA for every execution.
 
 ## What gets measured
 

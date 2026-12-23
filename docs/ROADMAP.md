@@ -6,7 +6,7 @@
 - Minimal B/C pair scoring with ties as half a win.
 - Block-weighted W(C>B); paired delta-W on *common complete pairs*, block-level bootstrap, AUROC helper.
 - Strict CSV validation and six unit tests.
-- **Archived CPU comparisons:** 508 Test C metric checks, 176 Test M notebook B metric checks and 400 individually compared Test M notebook A scalar fields matched the original scores. The `--kind M-A` CLI was run on the full original archive on 14 November 2026 (498 values, 0 differences); the HF runner has run on six small CPU models and, from the Colab notebook, on five 7–14B models ([results](NEW_MODELS_RESULTS_2026-11-14.md)).
+- **Archived CPU comparisons:** 508 Test C metric checks, 176 Test M notebook B metric checks and 400 individually compared Test M notebook A scalar fields matched the original scores. The `--kind M-A` CLI was run on the full original archive on 14 November 2026 (498 values, 0 differences); the HF runner has run on six small CPU models and, from the Colab notebook, on five 7–14B models ([results](NEW_MODELS_RESULTS_2026-11-14.md)), four 27–70B models ([results](LARGER_MODELS_RESULTS_2026-11-15.md)) and three models with reasoning on ([results](REASONING_PART_B_RESULTS_2026-11-16.md)).
 
 ## Alpha criteria (owner decision, 15 November 2026)
 
@@ -16,7 +16,7 @@
 2. **Software that cannot silently give wrong numbers.** Strict input checks and the coverage rule in `report` (done 15 Nov); a normal install that runs the benchmark, checked in CI (done 15 Nov); an independent human review of the metric and replay code (pending).
 3. **One protocol and a clear scope.** [PROTOCOL.md](PROTOCOL.md) (done 15 Nov); p(UNKNOWN) requires token probabilities; other methods are reported separately; W is ranking, not abstention.
 
-Not required for alpha, planned for the preprint: a preregistered experiment that can falsify the claim that p(UNKNOWN) is specific to indeterminacy rather than generic answer uncertainty. New models are paused until then, except the reasoning-model run already in progress.
+Not required for alpha, planned for the preprint: a preregistered experiment that can falsify the claim that p(UNKNOWN) is specific to indeterminacy rather than generic answer uncertainty. New models are paused until then, except the reasoning-model run already in progress. *(Note added 23 December 2026: that run was completed on 16 November. The geometry track, below, is a separate line and does not run the B/C benchmark.)*
 
 ## Version 0.1 acceptance (earlier list, kept for history)
 
@@ -40,9 +40,19 @@ Specification: [V2_GENERATOR_SPEC.md](V2_GENERATOR_SPEC.md). A separate set: v1 
 - [ ] Preregistered protocol, frozen files with SHA-256 and a git tag.
 - [ ] Generation-only runner for D controls and black-box measures (track B).
 
+## Geometry track (December 2026)
+
+Status and priorities: [GEOMETRY_TRACK_STATUS_2026-12-20.md](GEOMETRY_TRACK_STATUS_2026-12-20.md). It is not part of the alpha criteria.
+
+- [x] v10–v18 run, archived and reported (status frozen 20 December 2026).
+- [x] v19 protocol published and tagged before the run; pilot run on 23 December 2026.
+- [ ] v19 main test: **not run**, because no model was evaluable in the pilot. A revised design would need a new version; none is scheduled.
+- [ ] Independent confirmation, on new text families, of the exploratory findings (v18 candidate in Qwen3-8B; alignment and asymmetry of the unknown direction).
+- [ ] Systematic literature review for the novelty labels.
+
 ## Scientific cautions
 
-Four English-language mid-size open-weight models, mostly template-generated data; baseline ceiling; strong operator/format effects. HC4 within B cannot be evaluated with zero wrong B answers; within C is confounded by family and annotation uncertainty. Natural DUE sample human review was not fully documented. Exploratory subgroup findings require independent replication.
+Original research: four English-language mid-size open-weight models, mostly template-generated data; baseline ceiling; strong operator/format effects. HC4 within B cannot be evaluated with zero wrong B answers; within C is confounded by family and annotation uncertainty. Natural DUE sample human review was not fully documented. Exploratory subgroup findings require independent replication.
 
 ## External-model execution checkpoint
 

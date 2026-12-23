@@ -1,0 +1,26 @@
+{
+ "celle": {
+  "S1 verifica pos YES": 1.0,
+  "S1 verifica pos NO": 0.8125,
+  "S1 verifica pos UNKNOWN": 0.171875,
+  "S1 verifica neg YES": 1.0,
+  "S1 verifica neg NO": 0.8125,
+  "S1 verifica neg UNKNOWN": 0.0,
+  "S1 decidibile T": 1.0,
+  "S1 decidibile F": 0.34375,
+  "S1 decidibile U": 0.828125,
+  "S2 verifica pos YES": 1.0,
+  "S2 verifica pos NO": 0.8125,
+  "S2 verifica pos UNKNOWN": 0.28125,
+  "S2 verifica neg YES": 1.0,
+  "S2 verifica neg NO": 0.8125,
+  "S2 verifica neg UNKNOWN": 0.0,
+  "S2 decidibile T": 1.0,
+  "S2 decidibile F": 0.40625,
+  "S2 decidibile U": 0.765625
+ },
+ "valutabile": false,
+ "H3_valutabile": false,
+ "H4_valutabile": false,
+ "massa_mediana_sulle_etichette": 0.989400508837889
+}

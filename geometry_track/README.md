@@ -1,12 +1,14 @@
-# Geometry track (v10–v18, December 2026)
+# Geometry track (v10–v19, December 2026)
 
 This folder holds the second line of IndetBench research: **how logical indeterminacy is represented inside language models**, studied on syllogistic chains with three answers (YES, NO, UNKNOWN). It is separate from the B/C determinability benchmark described in the main [README](../README.md).
 
 The scientific status, point by point, with what is new, partly new or already known and the sources, is in [docs/GEOMETRY_TRACK_STATUS_2026-12-20.md](../docs/GEOMETRY_TRACK_STATUS_2026-12-20.md).
 
-Models: Qwen3-8B, Llama-3.1-8B-Instruct, Mistral-Nemo-Instruct-2407, at the revisions pinned in each run's `revisioni.json` (v11–v12.1 used Qwen3-8B only). All runs were executed by the owner on Google Colab (A100). The v13–v18 notebooks were first tested on CPU with small stand-in models.
+Models: Qwen3-8B, Llama-3.1-8B-Instruct, Mistral-Nemo-Instruct-2407, at the revisions pinned in each run's `revisioni.json` (v11–v12.1 used Qwen3-8B only). The v19 pilot adds Phi-4 and Qwen3-32B. All runs were executed by the owner on Google Colab (A100). The v13–v19 notebooks were first tested on CPU with small stand-in models.
 
-**Preregistration.** In the table below, "preregistered" means that the protocol was fixed before the run according to the project's own records. The protocols of v10–v18 were added to this repository on 20 December 2026, after the runs, without a git tag or a public registry entry, so their timing cannot be verified externally.
+**Preregistration.** In the table below, "preregistered" means that the protocol was fixed before the run according to the project's own records. The protocols of v10–v18 were added to this repository on 20 December 2026, after the runs, without a git tag or a public registry entry, so their timing cannot be verified externally. **v19 is the exception:** its protocol, texts and code were published (commit `257b591`) and tagged (`v19-protocollo`) on 23 December 2026, before the pilot; the notebook refuses to start otherwise. The date rests on GitHub, in a repository managed by the author, which is weaker evidence than an independent registry.
+
+The files of each run keep their original wording. Where they differ from the status page, the status page prevails (for example, the v18 files call the experiment confirmatory; it is exploratory).
 
 ## Contents
 
@@ -29,14 +31,16 @@ Models: Qwen3-8B, Llama-3.1-8B-Instruct, Mistral-Nemo-Instruct-2407, at the revi
 | [`v16_belief_check/`](v16_belief_check/) | Does the probe follow the model's own answer or the logic? Notebook and outputs | post-hoc, exploratory |
 | [`v17_phase6/`](v17_phase6/) | Causal push along the "unknown" direction, 59 random directions, YES−NO direction; protocol, notebook, `run/` results, `drive/` per-text probabilities and directions | preregistered |
 | [`v18_phase6b/`](v18_phase6b/) | Push along the part of the "unknown" direction orthogonal to YES−NO, and along unknown−YES and unknown−NO; `run/` results | exploratory, designed after v17 on the same texts |
+| [`v19_ago/`](v19_ago/) | Does the YES/NO axis encode "proven vs not proven"? Protocol, texts, audit, simulations, decision code, notebook (in Italian); `run/` = answers and results of the pilot (8 families, 768 texts, 5 models) | preregistered and tagged before the run; **5 of 5 models not evaluable, main test not run, hypothesis untested** |
 | [`audit_v15_cpu/`](audit_v15_cpu/) | Independent CPU audit of the v15 activations: integrity, replication, new frozen-probe H4 test | post-hoc audit |
 | [`a1_behaviour_proposal/`](a1_behaviour_proposal/) | A1: behavioural pilot on the conjunction with B false (12 families, 2 instructions, 3 models), with an audit of v10–v11.9; prepared and tested on CPU with simulated answers; no run results in these files | proposal |
-| [`data_archive/`](data_archive/) | Colab notebooks that archive the Drive folders (vectors, blocks, complete ZIPs) to a private Hugging Face dataset, or to a Zenodo draft | tool |
+| [`data_archive/`](data_archive/) | Colab notebooks that archive the Drive folders (vectors, blocks, complete ZIPs) to a Hugging Face dataset (created private, public since 21 December 2026), or to a Zenodo draft | tool |
 | [`posthoc/`](posthoc/) | Script that recomputes every post-hoc number in the status report from the files above | post-hoc, exploratory |
 
 ## What is not here
 
 - **Activation vectors and per-item blocks** of all runs are **not in this repository**: they are archived in the Hugging Face dataset [Simo76/indetbench-geometry-archive](https://huggingface.co/datasets/Simo76/indetbench-geometry-archive), DOI [10.57967/hf/12630](https://doi.org/10.57967/hf/12630) (revision `a738aee`, 21 December 2026; CC-BY-4.0 for the author's material). It holds 34 ZIP archives (26.1 GB compressed; 36.2 GB of original files: every Drive folder of v10–v18 and of the November 2026 runs, with v11.9 and v12.1 split into parts) and `MANIFEST_SHA256.json`, which gives for each archive its SHA-256, size, original Drive folder and contents. They were uploaded by [`data_archive/IndetBench_HF_Archivio_Colab.ipynb`](data_archive/IndetBench_HF_Archivio_Colab.ipynb), which checked every archive against the SHA-256 reported by the Hub. A Zenodo version of the notebook is kept in the same folder: Zenodo refused uploads from Colab (HTTP 403, "unusual traffic"), so it can only be used from another machine. The per-file SHA-256 values are also in each run's `SHA256.json`, and the CPU audit verified all 72 v15 blocks against them.
+- **v19:** no activation vectors exist, because the pilot reads only answers. Its probability blocks (`.npz`) repeat `risposte.csv` and are not included; v19 is not in the Hugging Face dataset.
 - **Model weights**: not distributed; the revisions are pinned.
 - **v11.1 and v11.6 result archives:** not in this repository. The complete v11.1 folder is in the Hugging Face dataset (`archives/IndetBench_v11_1.zip`, DOI [10.57967/hf/12630](https://doi.org/10.57967/hf/12630)); no separate v11.6 archive was found on Drive, and its notebook keeps the printed results.
 - **Exploratory notebooks without results** (`Sillogismi_Geometria_Layer` v1–v2, `IndetBench_SVD_Colab`): left out by the owner's decision.

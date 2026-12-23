@@ -60,8 +60,8 @@ The replay command returns nonzero when a statistic differs from its archived ta
 2. Test U and Test U2: closed on 2026-11-15 (table above).
 3. Test C **HC4**: reproducibility closed on 2026-11-15 — the frozen classifier gives the archived label for all 21,582 answers and the HC4 statistics follow (table above). Still open: whether the labels are right. The classifier agreed with the owner's blind classification of 100 answers in 0.680 of cases (threshold 0.90, kappa 0.619), so HC4 carries the protocol's warning (recomputed from the published labels, `research_originals/step2/test_c_controls/etichette_Simona_campione_C.csv`, with `--kind C-HC4 --annotations`); a second, independent human annotation has not been done. HC4 within C is also confounded with passage family.
 4. Classification sample and natural-language semantic review were partly AI assisted; do not describe them as independently double-blind.
-5. An optional first-token p(UNKNOWN) Hugging Face runner has been implemented and unit tested; a real-model inference smoke test with an immutable model SHA is still required.
-6. A fresh run of the code committed to GitHub and CI validation should be captured before a v0.1 release; this table records local parity checks from the development process.
+5. Hugging Face runner: closed on 2026-11-13 — the first-token p(UNKNOWN) runner passed a real-model smoke test at a pinned 40-character revision ([SmolLM2-360M](SMOLLM2_EXTERNAL_SMOKE.md)) and has since run on five more small models. Still open: a human check that the parsed label matches the meaning of the generated text.
+6. CI has run the six replays on the published archives since 2026-11-15 (`tests/test_original_archives.py`). The first table on this page records earlier local parity checks. The independent human review of the replay code is pending ([Roadmap](ROADMAP.md)).
 
 ## Safeguards
 

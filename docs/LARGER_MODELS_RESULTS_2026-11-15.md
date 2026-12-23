@@ -115,7 +115,7 @@ The "Basis" column says whether the category is **supported by the data** (the e
   - that p(UNKNOWN) is better than the output baselines (in OLMo-32B and Llama-70B it is worse);
   - that the increase in W is an effect of size: small and large models also differ in version and training data (e.g. OLMo-2-1124 vs OLMo-2-0325, Llama-3.1 vs 3.3), and there is no between-model test;
   - anything about Llama-70B at full precision: the result is "70B quantised to 4-bit";
-  - anything about reasoning models (part B, protocol in [`docs/REASONING_PART_B_PROTOCOL.md`](REASONING_PART_B_PROTOCOL.md), not yet run).
+  - anything about reasoning models (part B, protocol in [`docs/REASONING_PART_B_PROTOCOL.md`](REASONING_PART_B_PROTOCOL.md), not yet run when this report was approved; run on 16 November 2026, [results](REASONING_PART_B_RESULTS_2026-11-16.md)).
 - **General uncertainties:** one run per model; one format and one set of stories; dependence on family, variant and position.
 
 ## 6. Owner's decisions

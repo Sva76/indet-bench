@@ -2,7 +2,7 @@
 
 This page is the single normative description of how IndetBench computes and reads its results. Each rule names the code or report it comes from. When this page and the code disagree, the code is what ran, and the disagreement is a bug to report.
 
-Version: 15 November 2026 (commit that adds this file). Rules marked *original* come from the preregistered protocols of Tests U, U2, M and C (`research_originals/step2/protocols/`). Rules marked *new models* were fixed by the owner on 14 November 2026, before any new-model data.
+Version: 15 November 2026 (commit that adds this file); §7 updated on 22 and 23 December 2026. It covers the B/C benchmark; each geometry-track run has its own protocol in [`geometry_track/`](../geometry_track/README.md). Rules marked *original* come from the preregistered protocols of Tests U, U2, M and C (`research_originals/step2/protocols/`). Rules marked *new models* were fixed by the owner on 14 November 2026, before any new-model data.
 
 ## 1. Data
 
@@ -59,7 +59,8 @@ Descriptive only, never deciding: W by family, variant, position; accuracy on B 
 
 - Tests U, U2, M and C were run under protocols approved by the owner before each run. The protocols carry their dates in the text. They were added to this repository on 13–14 November 2026, after the runs, so their timing cannot be verified externally from the repository history.
 - From 15 November 2026, a new protocol is committed, and tagged, **before** the run it governs; analyses added after the data are labelled post hoc.
-- **Departure from this rule (recorded 22 December 2026).** The geometry track (v10–v18) did not follow it: its protocols were added to this repository on 20 December 2026, after the runs, and were not tagged. Their timing rests on the project's own records and cannot be verified externally from the repository history. No git tag exists in the repository as of 22 December 2026.
+- **Departure from this rule (recorded 22 December 2026).** The geometry track (v10–v18) did not follow it: its protocols were added to this repository on 20 December 2026, after the runs, and were not tagged. Their timing rests on the project's own records and cannot be verified externally from the repository history. No git tag existed in the repository on 22 December 2026.
+- **First protocol committed and tagged before its run (23 December 2026).** The protocol, texts and code of v19 were committed (`257b591`) and tagged (`v19-protocollo`) before its pilot. The date rests on GitHub, in a repository managed by the author: it can be checked by anyone, but it is weaker evidence than an independent registry.
 
 ## 8. Open points
 

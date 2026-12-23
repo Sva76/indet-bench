@@ -1,6 +1,6 @@
 # CodeQL eligibility and activation plan
 
-**Current status (2026-11-14): NOT ENABLED, now eligible.**
+**Current status (checked 2026-12-23): NOT ENABLED; eligible since 2026-11-14.**
 
 IndetBench became a **public repository** on 14 November 2026. GitHub CodeQL code scanning is available for public repositories, so the owner can now enable it as described below. Until then no CodeQL result is claimed.
 

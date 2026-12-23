@@ -1,6 +1,6 @@
 # Third-party components, licences and distribution boundaries
 
-*Checked 15 November 2026. Model licences were checked against each model's Hugging Face model card. Library licences were checked against the package metadata or the repository's LICENSE file. Bibliographic references for every component are in [REFERENCES.bib](REFERENCES.bib).*
+*Checked 15 November 2026; geometry-track uses and the four larger models (terms as recorded in [`results/larger_models_2026-11-15/`](../results/larger_models_2026-11-15/README.md)) added 23 December 2026. Model licences were checked against each model's Hugging Face model card. Library licences were checked against the package metadata or the repository's LICENSE file. Bibliographic references for every component are in [REFERENCES.bib](REFERENCES.bib).*
 
 The GNU Affero General Public License v3.0 or later (AGPL-3.0-or-later) in [`LICENSE`](../LICENSE) and [`NOTICE`](../NOTICE) covers **original IndetBench material only**. It does not relicense, and cannot relicense, any third-party model, tokenizer, probe, dataset, library or publication. Each of those remains under its own terms, listed below.
 
@@ -30,16 +30,20 @@ All models are downloaded at run time, by whoever runs the code, from the provid
 
 | Model (Hugging Face ID) | Used for | Pinned revision | Licence declared on the model card | Gated |
 |---|---|---|---|---|
-| `Qwen/Qwen3-8B` | generator, Tests U/U2/M/C; positive control, 14 Nov run; geometry track v10–v18 | `b968826d9c46` | Apache-2.0 | no |
+| `Qwen/Qwen3-8B` | generator, Tests U/U2/M/C; positive control, 14 Nov run; geometry track v10–v19 | `b968826d9c46` | Apache-2.0 | no |
 | `Qwen/Qwen3-1.7B` | geometry track, v10 test run | `70d244cc86cc` | Apache-2.0 | no |
 | `Qwen/Qwen3-4B` | zero-shot judge (SIRIN M3) | `1cfa9a720891` | Apache-2.0 | no |
-| `mistralai/Mistral-Nemo-Instruct-2407` | generator, Tests U/U2/M/C; geometry track v10, v13–v18 | `04d8a90549d2` | Apache-2.0 | no |
+| `mistralai/Mistral-Nemo-Instruct-2407` | generator, Tests U/U2/M/C; geometry track v10, v13–v19 | `04d8a90549d2` | Apache-2.0 | no |
 | `allenai/OLMo-2-1124-7B-Instruct` | generator, Tests U/U2/M/C | `470b1fba1ae0` | Apache-2.0 | no |
-| `meta-llama/Llama-3.1-8B-Instruct` | generator, Tests U/U2/M/C; base model of the Obeso et al. probes; geometry track v13–v18 | `0e9e39f249a1` | Llama 3.1 Community License and Acceptable Use Policy | yes (manual approval) |
+| `meta-llama/Llama-3.1-8B-Instruct` | generator, Tests U/U2/M/C; base model of the Obeso et al. probes; geometry track v13–v19 | `0e9e39f249a1` | Llama 3.1 Community License and Acceptable Use Policy | yes (manual approval) |
 | `google/gemma-2-9b-it` | new-model run, 14 Nov 2026 | `11c9b309abf7` | Gemma Terms of Use and Gemma Prohibited Use Policy | yes |
 | `01-ai/Yi-1.5-9B-Chat` | new-model run, 14 Nov 2026 | `1a0fc698cf88` | Apache-2.0 (with a NOTICE file from 01.AI) | no |
 | `tiiuae/Falcon3-7B-Instruct` | new-model run, 14 Nov 2026 | `1e57a0ecd176` | TII Falcon-LLM License 2.0 (`falcon-llm-license`) | no |
-| `microsoft/phi-4` | new-model run, 14 Nov 2026 | `2db69c1c3e91` | MIT | no |
+| `microsoft/phi-4` | new-model run, 14 Nov 2026; geometry track v19 (pilot) | `2db69c1c3e91` | MIT | no |
+| `Qwen/Qwen3-32B` | larger-model run, 15 Nov 2026; geometry track v19 (pilot) | `9216db5781bf` | Apache-2.0 | no |
+| `allenai/OLMo-2-0325-32B-Instruct` | larger-model run, 15 Nov 2026 | `b96024342a77` | Apache-2.0 | no |
+| `google/gemma-2-27b-it` | larger-model run, 15 Nov 2026 | `aaf20e6b9f4c` | Gemma Terms of Use and Gemma Prohibited Use Policy | yes |
+| `meta-llama/Llama-3.3-70B-Instruct` | larger-model run, 15 Nov 2026 (4-bit nf4) | `6f6073b42301` | Llama 3.3 Community License and Acceptable Use Policy | yes (manual approval) |
 | `microsoft/Phi-4-reasoning` | reasoning run (part B), 16 Nov 2026 | `1de18ec97600` | MIT | no |
 | `deepseek-ai/DeepSeek-R1-Distill-Llama-8B` | reasoning run (part B), 16 Nov 2026 | `6a6f4aa41979` | MIT; derived from Llama-3.1-8B, so the Llama 3.1 Community License also applies | no |
 | `HuggingFaceTB/SmolLM2-360M-Instruct` | CPU smoke test and 240-pair study | `c15f933c7343` | Apache-2.0 | no |
@@ -53,7 +57,7 @@ The full 40-character revisions are in the sources named in [REFERENCES.md](REFE
 
 ### Notes on specific terms
 
-- **Llama 3.1.** The licence's attribution and naming requirements apply when Llama Materials, or products or models that contain them, are distributed. This repository distributes neither. Anyone running the code must accept the licence and comply with the Acceptable Use Policy.
+- **Llama 3.1 and 3.3.** Each licence's attribution and naming requirements apply when Llama Materials, or products or models that contain them, are distributed. This repository distributes neither. Anyone running the code must accept the licence of the model used and comply with the Acceptable Use Policy.
 - **Gemma 2.** The Gemma Terms of Use impose notice and use-restriction obligations on distributions of Gemma or of Model Derivatives. This repository distributes neither. The Gemma Prohibited Use Policy applies to anyone who runs the model through this code.
 - **Falcon 3.** The TII Falcon-LLM License 2.0 and its acceptable use policy apply to anyone who downloads and runs the model: <https://falconllm.tii.ae/falcon-terms-and-conditions.html>.
 - **Yi-1.5.** The NOTICE file in the model repository asks for attribution in derivative works of the model. IndetBench does not distribute a derivative model. It acknowledges anyway that the results labelled Yi-1.5-9B-Chat were obtained with Yi-1.5-9B-Chat by 01.AI, used under the Apache License 2.0.
@@ -61,7 +65,7 @@ The full 40-character revisions are in the sources named in [REFERENCES.md](REFE
 
 ## Model outputs
 
-Some files under `results/` contain text generated by the models above: the `generated` column of `punteggi.csv`, the `parsed` column derived from it and, for the reasoning run, the `ragionamento` columns of `ragionamenti.csv` and `ripetibilita.csv`. The archives in `research_originals/step2/outputs/` contain more model outputs (generated answers, samples, judge and probe scores) from Qwen3-8B, Mistral-Nemo, OLMo-2, Llama-3.1-8B and Qwen3-4B. The run outputs in `geometry_track/` contain answer probabilities, first tokens and short generated answers from Qwen3-8B, Qwen3-1.7B, Mistral-Nemo and Llama-3.1-8B.
+Some files under `results/` contain text generated by the models above: the `generated` column of `punteggi.csv`, the `parsed` column derived from it and, for the reasoning run, the `ragionamento` columns of `ragionamenti.csv` and `ripetibilita.csv`. The archives in `research_originals/step2/outputs/` contain more model outputs (generated answers, samples, judge and probe scores) from Qwen3-8B, Mistral-Nemo, OLMo-2, Llama-3.1-8B and Qwen3-4B. The run outputs in `geometry_track/` contain answer probabilities, first tokens and short generated answers from Qwen3-8B, Qwen3-1.7B, Mistral-Nemo and Llama-3.1-8B and, for the v19 pilot, Phi-4 and Qwen3-32B (probabilities and first tokens only).
 
 - These outputs are **not original IndetBench material**, and the AGPL licence of this repository does not apply to them.
 - They are published only as part of the research record, so that the reported scores can be audited.
