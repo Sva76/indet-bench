@@ -1,6 +1,6 @@
 # Related work
 
-*Version 1, 14 November 2026. Complements the [literature and originality audit of 13 November](NOVELTY_AND_RELATED_WORK_2026.md).*
+*Version 1, 14 November 2026; §7–8 added on 15 November, comparison with baselines and model range updated on 23 December 2026. It covers the B/C benchmark; the sources for the geometry track are in its [status page](GEOMETRY_TRACK_STATUS_2026-12-20.md). Complements the [literature and originality audit of 13 November](NOVELTY_AND_RELATED_WORK_2026.md).*
 
 This page places IndetBench among published work. For each area it says what has already been done, how IndetBench relates to it, and what IndetBench does **not** claim.
 
@@ -56,7 +56,7 @@ This page places IndetBench among published work. For each area it says what has
 *Relation to IndetBench.*
 - The C cases are an instance of an "Unknown" conclusion under a closed set of facts.
 - Ling et al. (EMNLP 2026) bear directly on the reference signal. p(UNKNOWN) depends on the instruction that offers UNKNOWN, and IndetBench's own Test U2 found that an explanatory sentence raised generated UNKNOWN answers on the determined B cases too. p(UNKNOWN) should therefore be read as a prompt-dependent score, not as a pure measure of uncertainty.
-- The repeated observation that p(UNKNOWN) orders C above B while the models almost never generate UNKNOWN is in line with the internal/output gaps reported by Yan et al. and by Orgad et al. (§5).
+- The repeated observation that p(UNKNOWN) orders C above B while the models often answer YES or NO on C (generated UNKNOWN on 19–55% of the C cases in the evaluable new and larger models) is in line with the internal/output gaps reported by Yan et al. and by Orgad et al. (§5).
 
 *Not claimed:* a new logical-reasoning task.
 
@@ -72,7 +72,7 @@ This page places IndetBench among published work. For each area it says what has
 *Relation to IndetBench.*
 - IndetBench reaches the same conceptual conclusion as Wagner (2026) on different data. Estimators of uncertainty *about the answer* are not detectors of an answer that *cannot be determined*. The sharpest case is Mistral-Nemo in Test M, where a confident UNKNOWN is read as low uncertainty (W ≈ 0.30). This explanation is an interpretation, not a test.
 - The equal-length pairs are a direct response to the length and lexical confounds documented by Agnimo et al., Santilli et al. and Wagner: by construction they remove those confounds from the B/C comparison.
-- The reference p(UNKNOWN) is the probability of an offered abstention label. It is a close relative of maximum probability and P(True), not a new estimator. Whether it carries information beyond generic output uncertainty (entropy, maximum probability) computed on the same outputs is **not established**. The exploratory new-model run of 14 November 2026 points the other way: entropy or maximum probability does about as well as p(UNKNOWN) on Falcon3-7B and Phi-4 and better on Gemma-2-9B (descriptive ΔW −0.074 [−0.099, −0.050]; [report](NEW_MODELS_RESULTS_2026-11-14.md)).
+- The reference p(UNKNOWN) is the probability of an offered abstention label. It is a close relative of maximum probability and P(True), not a new estimator. Whether it carries information beyond generic output uncertainty (entropy, maximum probability) computed on the same outputs is **not established**. In the exploratory runs of 14–15 November 2026, p(UNKNOWN) is above the better of the two in four models, below it in three and inconclusive in one (descriptive, [intervals added post hoc](../results/baseline_intervals_2026-11-15/README.md)).
 
 *Not claimed:* that uncertainty estimators failing under indeterminacy is a new finding, or that p(UNKNOWN) is a superior detector.
 
@@ -157,5 +157,5 @@ Language models are weak on negation ([Truong et al. 2023, arXiv 2306.08189](htt
 
 - A new abstention task, metric or detector.
 - That p(UNKNOWN) is better than generic output uncertainty, or that it works outside the prose format.
-- Validity beyond the tested open-weights models of 7–12B parameters, English, and template texts.
+- Validity beyond the tested open-weights models (7–12B parameters in the original tests, up to 70B in exploratory runs), English, and template texts.
 - That any tested method detects contextual hallucinations.

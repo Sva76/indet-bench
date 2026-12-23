@@ -77,6 +77,8 @@ Running one of these four models again at its pinned revision should give a clos
 
 First exploratory run with this procedure (14 November 2026): [`NEW_MODELS_RESULTS_2026-11-14.md`](NEW_MODELS_RESULTS_2026-11-14.md). It also shows a case the rule above does not catch: a model can pass the gate and get CONFIRMED while its YES/NO/UNKNOWN probability mass at the first token is near zero (Yi-1.5-9B-Chat); the owner classified it as NOT EVALUABLE for a technical reason. In that notebook (N-notebook-3) low label mass was only a caution flag. Since the larger-model notebook (N-notebook-4, 15 November 2026) a median label mass below 0.5 makes the model NOT MEASURABLE, and rows below 0.9 are flagged. `report` does not apply the mass rule, so read `mass_total` before reading W ([Protocol §5](PROTOCOL.md#5-decision-rules-set-pn)).
 
+Later exploratory runs: [larger models](LARGER_MODELS_RESULTS_2026-11-15.md) (15 November 2026) and [models with reasoning on](REASONING_PART_B_RESULTS_2026-11-16.md) (16 November 2026).
+
 ## What a result on a new model can and cannot show
 
 - A confirmed W supports the original finding for that model, in this prose format only.

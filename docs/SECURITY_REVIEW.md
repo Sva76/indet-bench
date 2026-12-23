@@ -29,6 +29,6 @@ At the time of this checkpoint the repository was private on a personal account 
 - Model inference can still consume substantial CPU, GPU memory or disk space; run untrusted model files in a constrained environment.
 - The ZIP bounds are guardrails, not malware scanning and not a substitute for source integrity.
 - AI-assisted code and automated suggested patches still require human security review.
-- The exact main-branch state is not updated until this draft pull request is merged by the owner.
+- The exact main-branch state is not updated until this draft pull request is merged by the owner. *(Note added 23 December 2026: this described the state at the time of the checkpoint; the code has since been merged into `main`.)*
 
 **Result:** static lint and unit tests are protective measures, **not proof of vulnerability-free code**.

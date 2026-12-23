@@ -1,8 +1,10 @@
-# Geometry track: scientific status (frozen 20 December 2026)
+# Geometry track: scientific status (v10–v18 frozen 20 December 2026; updated 23 December 2026)
 
 This is the official status of the IndetBench geometry track (v10–v18) on 20 December 2026, as approved by the owner. Data, notebooks, protocols and the post-hoc script are in [`geometry_track/`](../geometry_track/README.md).
 
 > **Correction of 22 December 2026 (labels, interpretation and disclosure only; no number changed).** (1) H3 (§7) passed its own test, but the joint reading rule of the v15 protocol, which was not cited here, forbids reading it as a preserved signature of indeterminacy, because H1b failed. Its novelty label is withdrawn. (2) v18 (§10) is relabelled from *confirmatory* to *exploratory*: it reuses the texts and the random directions of v17, and one of its margins was chosen after v17. (3) The meaning and limits of *preregistered* on this page are now stated below. The run files keep their original wording.
+
+> **Correction of 23 December 2026 (sources and completeness; no conclusion changed).** The main result values in §1 and §3–11 were compared again with the archived files, and the post-hoc script reproduces `posthoc_results.json` with no difference. Four points were corrected: (1) §1, the UNKNOWN shares came from the v17 baseline, not from the v15 run; both are now given. (2) §3, a rounding (87.2° → 87.1°). (3) §7, H1b: the v15 outcome is now given per model and the secondary pairs of v16 are stated (in `v16_H1b_confirmation/run/ESITI.md` the AUC printed next to the primary verdict is that of all pairs together, not of the primary test). (4) §7, the weaker H4 result for a closing *link* sentence, already in `posthoc_results.json`, had been left out. The v19 pilot is added in §13.
 
 **How to read it.**
 
@@ -19,7 +21,7 @@ This is the official status of the IndetBench geometry track (v10–v18) on 20 D
 | Result | Status | Novelty |
 |---|---|---|
 | IndetBench three-answer tasks (YES / NO / UNKNOWN) on syllogistic chains, with determined and undetermined versions | method | partly new: three-valued logical datasets exist ([Tafjord et al. 2021](https://doi.org/10.18653/v1/2021.findings-acl.317); [Han et al. 2024](https://doi.org/10.18653/v1/2024.emnlp-main.1229)); the minimal-pair design with identical words is ours |
-| Models rarely recognise missing information: in the v13 pilot only Qwen3-8B with reasoning on separated "C unknown" from "C false"; on v15 block A, without intervention, the share of UNKNOWN answers on undetermined texts is 2.1% / 70.5% / 26.4% (and 3.1% / 51.7% / 12.5% on determined texts) | confirmed (descriptive) | known in general |
+| Models rarely recognise missing information: in the v13 pilot only Qwen3-8B with reasoning on separated "C unknown" from "C false"; on the 576 texts of v15 block A, the share of UNKNOWN answers on undetermined texts is 2.1% / 70.5% / 26.0% (and 3.5% / 52.1% / 12.2% on determined texts) in the v15 run; the baseline of the v17 run, on the same texts and without a push, gives 2.1% / 70.5% / 26.4% (and 3.1% / 51.7% / 12.5%), a difference of one text per cell at most | confirmed (descriptive) | known in general |
 | Conversion error: the models answer YES both to "Belonging to X requires being P" and to its converse (accuracy on the converse 0.10 / 0.12 / 0.04) (v16) | confirmed (descriptive) | known (classic error) |
 | The propensity to answer UNKNOWN and the chosen answer dissociate (see §11) | exploratory | partly new |
 
@@ -35,7 +37,7 @@ Files: [`geometry_track/v11_9_composition/`](../geometry_track/v11_9_composition
 
 One quintet of syllogisms A–E (stories S119, S130, S141, S147, S171) in all 325 ordered sequences without repetition (5 + 20 + 60 + 120 + 120), 25,320 requests, layers 21–36. The analyses covered pair-level changes, AB vs BA, different pairs, the 120 permutations of the quintet, the distance from the sum of the individual representations, higher-order interactions, position and number of syllogisms, and a logically irrelevant control L (the question asks about another person, so the changed facts do not matter).
 
-- **Result:** composition changes the geometry a lot, and almost equally in the control. With all five syllogisms, the composed change lies 96.9% outside the space spanned by the individual changes (control: 95.9%), and its relative distance from the sum of the individual changes is 0.757 (control: 0.743); the corresponding position-based distance is 0.618 (control: 0.610) (`audit/dati/progressione.csv`). Over the ten order inversions the mean angle is 86.5° with the original subject and 87.2° in the control (descriptive; retrospective check of 19 December).
+- **Result:** composition changes the geometry a lot, and almost equally in the control. With all five syllogisms, the composed change lies 96.9% outside the space spanned by the individual changes (control: 95.9%), and its relative distance from the sum of the individual changes is 0.757 (control: 0.743); the corresponding position-based distance is 0.618 (control: 0.610) (`audit/dati/progressione.csv`). Over the ten order inversions the mean angle is 86.5° with the original subject and 87.1° in the control (descriptive; retrospective check of 19 December).
 - **Limits:** a single quintet; the 120 orders, the layers and the masks are not independent replicates; all measures are descriptive.
 - **Status:** negative for specificity. It is **not shown** that the effect is specific to indeterminacy. The composition law is kept as a separate line of research until its logical specificity is shown.
 - **Novelty: not assessed.** No targeted literature search was made for this point; the logically irrelevant control is part of our design.
@@ -90,11 +92,11 @@ The risk that probes read format or wording instead of reasoning is documented (
 |---|---|---|---|
 | H0: UNKNOWN separated from determined with identical words, and above both YES and NO | **confirmed** | AUC 0.78 / 0.77 / 0.83 | partly new: the "unanswerable" direction is known in reading comprehension ([Slobodkin et al. 2023](https://doi.org/10.18653/v1/2023.emnlp-main.220); [Lavi et al. 2026](https://doi.org/10.18653/v1/2026.eacl-long.29)); new here: deduction from premises, minimal pairs |
 | H1a: the six syllogistic forms are decodable | **confirmed** | accuracy 0.82 / 0.88 / 0.81 (chance 0.17) | partly new: logical structure has been probed before ([Manigrasso et al. 2024](https://doi.org/10.1007/978-3-031-71167-1_14) (not read in full); [Sudheendra & Srivastava 2026](https://doi.org/10.48550/arXiv.2609.02438) (not read in full), valid/invalid only) |
-| H1b: an abstract axis common to the forms | **negative** (v15 one direction only; v16 confirmation: primary test failed, AUC 0.55 / 0.58 / 0.56) | | — |
+| H1b: an abstract axis common to the forms | **negative** (v15: passes in one of the two directions in Qwen and Llama, in neither in Mistral; v16 confirmation: the primary test, on the "requisite" pair, failed in all three models, AUC 0.55 / 0.58 / 0.56. The secondary pairs, reversed and negation, passed in Qwen, 0.88 and 0.99, and Llama, 0.95 and 1.00, not in Mistral, 0.57 and 0.63; by the protocol only the requisite pair rules out word shortcuts) | | — |
 | H2: the fingerprint is kept from one to three steps | **negative** | within depth 0.97–0.99 (1), 0.66–0.78 (2), 0.46–0.58 (3); transfer 1→3 ≈ 0.5 | known pattern: limits of latent multi-step reasoning ([Yang et al. 2024](https://doi.org/10.18653/v1/2024.acl-long.550); [Biran et al. 2024](https://doi.org/10.18653/v1/2024.emnlp-main.781)) |
 | H3: the probe transfers when the order of the premises changes | **test passed; possibly lexical** (joint reading rule, see notes) | 0.76 / 0.72 / 0.70 | not claimed: the transfer cannot be attributed to logic. Context: behaviour is known to depend strongly on premise order, with accuracy drops above 30% in deductive tasks ([Chen et al. 2024](https://doi.org/10.48550/arXiv.2402.08939)) |
 | H4: the signal emerges at the sentence that closes the chain | **protocol passed** | r = 0: 0.73–0.75; r = −1: ≈ 0.50 | new (not found) |
-| Logical specificity of H4, beyond wording | **partial** (exploratory) | closing sentence = plain fact: 0.71 / 0.72 / 0.71, 95% CI 0.67–0.76; r = −1 ≈ 0.48–0.53, CIs include 0.5; closing sentence = rule: 0.85 / 0.81 / 0.83 | — |
+| Logical specificity of H4, beyond wording | **partial** (exploratory) | closing sentence = plain fact: 0.71 / 0.72 / 0.71, 95% CI 0.67–0.76; r = −1 ≈ 0.48–0.53, CIs include 0.5; closing sentence = rule: 0.85 / 0.81 / 0.83; closing sentence = link between groups: weaker, 0.59 / 0.56 / 0.62 (177 comparisons; the Llama interval, 0.48–0.63, includes 0.5) | — |
 | Robustness to token length | **confirmed** (post-hoc control) | H0 0.81 / 0.78 / 0.84; H3 0.76 / 0.72 / 0.69 | — |
 
 **Notes.**
@@ -157,6 +159,31 @@ The component of the "unknown" direction shared with YES−NO was removed. The p
 - Last v15 audit: **194/198 statistics reproduced** within 0.002 (the other 4 are at chance level) and **72/72 vector hashes** matching.
 - Critical review of the conclusions and a first targeted literature search.
 
+## 13. Update of 23 December 2026: v19 pilot
+
+Files: [`geometry_track/v19_ago/`](../geometry_track/v19_ago/) (protocol, texts and code) and [`run/ESITI.md`](../geometry_track/v19_ago/run/ESITI.md) (results, in Italian).
+
+**Question.** In v15, v17 and v18 the "unknown" direction was almost opposite to YES−NO, with the unknown on the NO side (§11, post-hoc). v19 was designed to test on new texts whether that axis encodes *proven vs not proven*: it should swap with negation, and the unknown should stay on the "not proven" side whether the sentence is "X is P" or "X is not P".
+
+**Preregistration.** Protocol, texts and code were committed (`257b591`) and tagged (`v19-protocollo`) before the pilot. This is the first run of the track for which that can be checked in the repository history.
+
+**Pilot.** 8 families, 768 texts per model; only answers are read, no activations. A model is evaluable if its accuracy is at least 0.50 in each of six cells (YES, NO, UNKNOWN × affirmative, negated). With fewer than two evaluable models the main test does not start.
+
+| Accuracy, structure S1 | Qwen3-8B | Llama-3.1-8B | Mistral-Nemo | Phi-4 | Qwen3-32B |
+|---|---:|---:|---:|---:|---:|
+| affirmative, YES | 0.969 | 1.000 | 1.000 | 1.000 | 1.000 |
+| affirmative, NO | **0.375** | **0.281** | 0.625 | 1.000 | 0.813 |
+| affirmative, UNKNOWN | **0.313** | 0.703 | **0.453** | **0.078** | **0.172** |
+| negated, YES | 0.781 | **0.469** | 1.000 | 1.000 | 1.000 |
+| negated, NO | **0.063** | 0.688 | **0.000** | 0.719 | 0.813 |
+| negated, UNKNOWN | **0.141** | **0.281** | **0.000** | **0.078** | **0.000** |
+
+- **Outcome:** 5 models of 5 are **not evaluable**, so the main test was not run and D0 and H1–H4 were not measured. The hypothesis is **untested: neither confirmed nor refuted**. "Not evaluable" is not a negative result about the axis.
+- **Post-hoc, descriptive:** Phi-4 and Qwen3-32B pass every YES and NO cell and fail only on undetermined cases; Phi-4 mostly treats the unknown as false. Mistral answers YES to every negated sentence. In affirmative sentences the UNKNOWN log-odds are higher when the correct answer is UNKNOWN than in the matched determined text in 0.78–0.94 of comparisons (64 per model and structure, five models); in negated sentences the share is 0.44–0.84.
+- **Consequence for §11:** the alignment and the asymmetry of the unknown direction remain exploratory. They have not been confirmed on new texts.
+- **Limits:** 8 families, artificial English texts, one logical step, reasoning off for Qwen3. A revised design would need a new version; none is scheduled.
+- **Novelty:** not assessed.
+
 ## Status of the scientific goals
 
 | Goal | Status |
@@ -173,6 +200,7 @@ The component of the "unknown" direction shared with YES−NO was removed. The p
 | Causal modulation of the UNKNOWN propensity | verified |
 | Causality independent of polarity | exploratory (candidate in Qwen only; not detected in Llama and Mistral) |
 | Signature of indeterminacy preserved across premise orders | not demonstrated (H3 passed, H1b failed: possibly lexical) |
+| YES/NO axis as "proven vs not proven" (v19) | not tested: no model evaluable in the pilot |
 | Generalisation across models | partial |
 | Novelty with respect to the literature | to be verified with a systematic review |
 
